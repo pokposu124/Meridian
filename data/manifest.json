@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T19:34:27+00:00",
+  "generatedAt": "2026-12-02T15:47:53+00:00",
   "source": "Yahoo Finance public chart endpoint",
   "refreshMinutes": 30,
   "instruments": {
@@ -13,8 +13,8 @@
       "name": "S&P IPSA",
       "symbol": "^IPSA",
       "status": "unavailable",
-      "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-01T19:31:57+00:00"
+      "error": "데이터 제공처의 호출 한도로 수집을 중단했습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:COLCAP": {
       "country": "콜롬비아",
@@ -25,8 +25,8 @@
       "name": "MSCI COLCAP",
       "symbol": "^COLCAP",
       "status": "unavailable",
-      "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-01T19:31:57+00:00"
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:SPBLPGPT": {
       "country": "페루",
@@ -37,8 +37,8 @@
       "name": "S&P/BVL 페루 종합",
       "symbol": "^SPBLPGPT",
       "status": "unavailable",
-      "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-01T19:31:57+00:00"
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:QSI": {
       "country": "카타르",
@@ -49,8 +49,8 @@
       "name": "QE 종합",
       "symbol": "^QSI",
       "status": "unavailable",
-      "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-01T19:31:57+00:00"
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "ATH:OPAP": {
       "country": "그리스",
@@ -61,8 +61,8 @@
       "name": "OPAP",
       "symbol": "OPAP.AT",
       "status": "unavailable",
-      "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-01T19:31:57+00:00"
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "PSE:SM": {
       "country": "필리핀",
@@ -73,8 +73,8 @@
       "name": "SM인베스트먼트",
       "symbol": "SM.PS",
       "status": "unavailable",
-      "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-01T19:31:57+00:00"
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "PSE:BDO": {
       "country": "필리핀",
@@ -85,8 +85,8 @@
       "name": "BDO은행",
       "symbol": "BDO.PS",
       "status": "unavailable",
-      "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-01T19:31:57+00:00"
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BVC:CIB": {
       "country": "콜롬비아",
@@ -97,8 +97,8 @@
       "name": "방콜롬비아",
       "symbol": "CIB.CL",
       "status": "unavailable",
-      "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-01T19:31:57+00:00"
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "PSE:AC": {
       "country": "필리핀",
@@ -109,8 +109,8 @@
       "name": "아얄라",
       "symbol": "AC.PS",
       "status": "unavailable",
-      "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-01T19:31:57+00:00"
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "PSE:ICT": {
       "country": "필리핀",
@@ -121,8 +121,8 @@
       "name": "인터내셔널컨테이너터미널",
       "symbol": "ICT.PS",
       "status": "unavailable",
-      "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-01T19:31:57+00:00"
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "GSPC": {
       "country": "글로벌",
@@ -133,7 +133,7 @@
       "file": "445c1ca83303f85ae372a50f.json",
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:31:58+00:00",
       "quoteTime": 1796153517,
       "currency": "USD",
@@ -145,7 +145,9 @@
         "timestamp": 1796153517,
         "date": "2026-12-01 19:31 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:GSPC": {
       "country": "미국",
@@ -156,7 +158,7 @@
       "file": "b95f28182d87fb13306151b5.json",
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:31:58+00:00",
       "quoteTime": 1796153517,
       "currency": "USD",
@@ -168,7 +170,9 @@
         "timestamp": 1796153517,
         "date": "2026-12-01 19:31 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:GSPTSE": {
       "country": "캐나다",
@@ -179,7 +183,7 @@
       "file": "44e82260afd0b54d1876ca74.json",
       "name": "S&P/TSX 종합",
       "symbol": "^GSPTSE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:31:58+00:00",
       "quoteTime": 1796153506,
       "currency": "CAD",
@@ -191,7 +195,9 @@
         "timestamp": 1796153506,
         "date": "2026-12-01 19:31 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:MXX": {
       "country": "멕시코",
@@ -202,7 +208,7 @@
       "file": "b9a9c3df01069066a4b6c8c5.json",
       "name": "IPC",
       "symbol": "^MXX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:31:59+00:00",
       "quoteTime": 1796152317,
       "currency": "MXN",
@@ -214,7 +220,9 @@
         "timestamp": 1796152317,
         "date": "2026-12-01 19:11 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:STOXX50E": {
       "country": "유로존",
@@ -225,7 +233,7 @@
       "file": "db2848865919ad09875b3657.json",
       "name": "EURO STOXX 50",
       "symbol": "^STOXX50E",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:31:59+00:00",
       "quoteTime": 1796144400,
       "currency": "EUR",
@@ -237,7 +245,9 @@
         "timestamp": 1796144400,
         "date": "2026-12-01 17:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:STOXX": {
       "country": "유럽",
@@ -248,7 +258,7 @@
       "file": "4a0f88a7b32079b7a06dcd19.json",
       "name": "STOXX 유럽 600",
       "symbol": "^STOXX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:00+00:00",
       "quoteTime": 1796144400,
       "currency": "EUR",
@@ -260,7 +270,9 @@
         "timestamp": 1796144400,
         "date": "2026-12-01 17:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:GDAXI": {
       "country": "독일",
@@ -271,7 +283,7 @@
       "file": "593ee71c39a1e6a949592100.json",
       "name": "DAX",
       "symbol": "^GDAXI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:00+00:00",
       "quoteTime": 1796144400,
       "currency": "EUR",
@@ -283,7 +295,9 @@
         "timestamp": 1796144400,
         "date": "2026-12-01 17:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:FCHI": {
       "country": "프랑스",
@@ -294,7 +308,7 @@
       "file": "795ced26420e1eb839d5ca49.json",
       "name": "CAC 40",
       "symbol": "^FCHI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:00+00:00",
       "quoteTime": 1796144702,
       "currency": "EUR",
@@ -306,7 +320,9 @@
         "timestamp": 1796144702,
         "date": "2026-12-01 17:05 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:FTSE": {
       "country": "영국",
@@ -317,7 +333,7 @@
       "file": "6276770c72978977bebbb6ad.json",
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:01+00:00",
       "quoteTime": 1796142930,
       "currency": "GBP",
@@ -329,7 +345,9 @@
         "timestamp": 1796142930,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:SSMI": {
       "country": "스위스",
@@ -340,7 +358,7 @@
       "file": "94ff5444449f337c63fefbec.json",
       "name": "SMI",
       "symbol": "^SSMI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:01+00:00",
       "quoteTime": 1796142618,
       "currency": "CHF",
@@ -352,7 +370,9 @@
         "timestamp": 1796142618,
         "date": "2026-12-01 16:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:FTSEMIB": {
       "country": "이탈리아",
@@ -363,7 +383,7 @@
       "file": "5f896ca00dbd490c3985ffad.json",
       "name": "FTSE MIB",
       "symbol": "FTSEMIB.MI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:02+00:00",
       "quoteTime": 1796142929,
       "currency": "EUR",
@@ -375,7 +395,9 @@
         "timestamp": 1796142929,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:IBEX": {
       "country": "스페인",
@@ -386,7 +408,7 @@
       "file": "7ff9a2e2e66dbf5ededab6a2.json",
       "name": "IBEX 35",
       "symbol": "^IBEX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:02+00:00",
       "quoteTime": 1796143046,
       "currency": "EUR",
@@ -398,7 +420,9 @@
         "timestamp": 1796143046,
         "date": "2026-12-01 16:37 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:AEX": {
       "country": "네덜란드",
@@ -409,7 +433,7 @@
       "file": "6f29e88fabd741996013a4ea.json",
       "name": "AEX",
       "symbol": "^AEX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:03+00:00",
       "quoteTime": 1796144702,
       "currency": "EUR",
@@ -421,7 +445,9 @@
         "timestamp": 1796144702,
         "date": "2026-12-01 17:05 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:BFX": {
       "country": "벨기에",
@@ -432,7 +458,7 @@
       "file": "6d55cd526cb91564d1ffd4a5.json",
       "name": "BEL 20",
       "symbol": "^BFX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:03+00:00",
       "quoteTime": 1796144702,
       "currency": "EUR",
@@ -444,7 +470,9 @@
         "timestamp": 1796144702,
         "date": "2026-12-01 17:05 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:OMX": {
       "country": "스웨덴",
@@ -455,7 +483,7 @@
       "file": "3a8acef17a03eff313dfa3b4.json",
       "name": "OMX 스톡홀름 30",
       "symbol": "^OMX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:04+00:00",
       "quoteTime": 1796142900,
       "currency": "SEK",
@@ -467,7 +495,9 @@
         "timestamp": 1796142900,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:OSEBX": {
       "country": "노르웨이",
@@ -478,7 +508,7 @@
       "file": "7acbfe457d9a2b27324bf191.json",
       "name": "오슬로 벤치마크",
       "symbol": "OSEBX.OL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:04+00:00",
       "quoteTime": 1796144702,
       "currency": "NOK",
@@ -490,7 +520,9 @@
         "timestamp": 1796144702,
         "date": "2026-12-01 17:05 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:OMXC25": {
       "country": "덴마크",
@@ -501,7 +533,7 @@
       "file": "9fa7a8319ef7a4378305917c.json",
       "name": "OMX 코펜하겐 25",
       "symbol": "^OMXC25",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:05+00:00",
       "quoteTime": 1796141099,
       "currency": "DKK",
@@ -513,7 +545,9 @@
         "timestamp": 1796141099,
         "date": "2026-12-01 16:04 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:OMXH25": {
       "country": "핀란드",
@@ -524,7 +558,7 @@
       "file": "9777544391399a29dfa4ae15.json",
       "name": "OMX 헬싱키 25",
       "symbol": "^OMXH25",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:05+00:00",
       "quoteTime": 1796142906,
       "currency": "EUR",
@@ -536,7 +570,9 @@
         "timestamp": 1796142906,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:ATX": {
       "country": "오스트리아",
@@ -547,7 +583,7 @@
       "file": "042fc037743398abcd57ec99.json",
       "name": "ATX",
       "symbol": "^ATX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:06+00:00",
       "quoteTime": 1796143802,
       "currency": "EUR",
@@ -559,7 +595,9 @@
         "timestamp": 1796143802,
         "date": "2026-12-01 16:50 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:WIG20": {
       "country": "폴란드",
@@ -570,7 +608,7 @@
       "file": "f0f8d659f831a462cfa4f99b.json",
       "name": "WIG 20",
       "symbol": "WIG20.WA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:06+00:00",
       "quoteTime": 1796141700,
       "currency": "PLN",
@@ -582,7 +620,9 @@
         "timestamp": 1796141700,
         "date": "2026-12-01 16:15 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:ISEQ": {
       "country": "아일랜드",
@@ -593,7 +633,7 @@
       "file": "689c44eede907bc12229d779.json",
       "name": "ISEQ 종합",
       "symbol": "^ISEQ",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:07+00:00",
       "quoteTime": 1796144702,
       "currency": "EUR",
@@ -605,7 +645,9 @@
         "timestamp": 1796144702,
         "date": "2026-12-01 17:05 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:PSI20": {
       "country": "포르투갈",
@@ -616,7 +658,7 @@
       "file": "81c68f3486eb378237a6c8db.json",
       "name": "PSI",
       "symbol": "PSI20.LS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:07+00:00",
       "quoteTime": 1796144702,
       "currency": "EUR",
@@ -628,7 +670,9 @@
         "timestamp": 1796144702,
         "date": "2026-12-01 17:05 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:KS11": {
       "country": "한국",
@@ -639,7 +683,7 @@
       "file": "4832e263f29288d2be86d453.json",
       "name": "KOSPI",
       "symbol": "^KS11",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:08+00:00",
       "quoteTime": 1796123140,
       "currency": "KRW",
@@ -651,7 +695,9 @@
         "timestamp": 1796123140,
         "date": "2026-12-01 11:05 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:N225": {
       "country": "일본",
@@ -662,7 +708,7 @@
       "file": "8bb7b6d8e91d17c9fa4ebc2e.json",
       "name": "니케이 225",
       "symbol": "^N225",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:08+00:00",
       "quoteTime": 1796107503,
       "currency": "JPY",
@@ -674,7 +720,9 @@
         "timestamp": 1796107503,
         "date": "2026-12-01 06:45 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:SSEC": {
       "country": "중국",
@@ -685,7 +733,7 @@
       "file": "2962829ce0b385c4b93e1cef.json",
       "name": "상하이 종합",
       "symbol": "000001.SS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:08+00:00",
       "quoteTime": 1796108424,
       "currency": "CNY",
@@ -697,7 +745,9 @@
         "timestamp": 1796108424,
         "date": "2026-12-01 07:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:HSI": {
       "country": "홍콩",
@@ -708,7 +758,7 @@
       "file": "c2ed32f4e994c0e4e568feaf.json",
       "name": "항셍",
       "symbol": "^HSI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:09+00:00",
       "quoteTime": 1796112520,
       "currency": "HKD",
@@ -720,7 +770,9 @@
         "timestamp": 1796112520,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:TWII": {
       "country": "대만",
@@ -731,7 +783,7 @@
       "file": "c1034928f981b1fe2c35f1ea.json",
       "name": "대만 가권",
       "symbol": "^TWII",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:09+00:00",
       "quoteTime": 1796103195,
       "currency": "TWD",
@@ -743,7 +795,9 @@
         "timestamp": 1796103195,
         "date": "2026-12-01 05:33 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:NSEI": {
       "country": "인도",
@@ -754,7 +808,7 @@
       "file": "2724bb8c1716d056958f986c.json",
       "name": "NIFTY 50",
       "symbol": "^NSEI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:10+00:00",
       "quoteTime": 1796119275,
       "currency": "INR",
@@ -766,7 +820,9 @@
         "timestamp": 1796119275,
         "date": "2026-12-01 10:01 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:STI": {
       "country": "싱가포르",
@@ -777,7 +833,7 @@
       "file": "da5f779d564230e1ec4ddda1.json",
       "name": "스트레이츠타임스",
       "symbol": "^STI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:10+00:00",
       "quoteTime": 1796116800,
       "currency": "SGD",
@@ -789,7 +845,9 @@
         "timestamp": 1796116800,
         "date": "2026-12-01 09:20 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:SET": {
       "country": "태국",
@@ -800,7 +858,7 @@
       "file": "24d0476cd957bd67b3d5619d.json",
       "name": "SET 종합",
       "symbol": "^SET.BK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:11+00:00",
       "quoteTime": 1796118241,
       "currency": "THB",
@@ -812,7 +870,9 @@
         "timestamp": 1796118241,
         "date": "2026-12-01 09:44 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:KLSE": {
       "country": "말레이시아",
@@ -823,7 +883,7 @@
       "file": "a635914b817aeda1d67376b7.json",
       "name": "FTSE 부르사 KLCI",
       "symbol": "^KLSE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:11+00:00",
       "quoteTime": 1796115585,
       "currency": "MYR",
@@ -835,7 +895,9 @@
         "timestamp": 1796115585,
         "date": "2026-12-01 08:59 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:JKSE": {
       "country": "인도네시아",
@@ -846,7 +908,7 @@
       "file": "d31767d9e4f6b3bcbe8ff7ec.json",
       "name": "자카르타 종합",
       "symbol": "^JKSE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:12+00:00",
       "quoteTime": 1796115605,
       "currency": "IDR",
@@ -858,7 +920,9 @@
         "timestamp": 1796115605,
         "date": "2026-12-01 09:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:PSEI": {
       "country": "필리핀",
@@ -869,7 +933,7 @@
       "file": "a2becc8bb86e42013c1e302b.json",
       "name": "PSEi",
       "symbol": "PSEI.PS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:12+00:00",
       "quoteTime": 1796107800,
       "currency": "PHP",
@@ -881,7 +945,9 @@
         "timestamp": 1796107800,
         "date": "2026-12-01 06:50 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:AXJO": {
       "country": "호주",
@@ -892,7 +958,7 @@
       "file": "252d1efed5893fdf46ca4133.json",
       "name": "S&P/ASX 200",
       "symbol": "^AXJO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:13+00:00",
       "quoteTime": 1796104874,
       "currency": "AUD",
@@ -904,7 +970,9 @@
         "timestamp": 1796104874,
         "date": "2026-12-01 06:01 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:NZ50": {
       "country": "뉴질랜드",
@@ -915,7 +983,7 @@
       "file": "d84900a7e4bc255ff962c14f.json",
       "name": "S&P/NZX 50",
       "symbol": "^NZ50",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:13+00:00",
       "quoteTime": 1796100669,
       "currency": "NZD",
@@ -927,7 +995,9 @@
         "timestamp": 1796100669,
         "date": "2026-12-01 04:51 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:BVSP": {
       "country": "브라질",
@@ -938,7 +1008,7 @@
       "file": "0d85c3563e6868ad2e3ce25a.json",
       "name": "보베스파",
       "symbol": "^BVSP",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:14+00:00",
       "quoteTime": 1796152621,
       "currency": "BRL",
@@ -950,7 +1020,9 @@
         "timestamp": 1796152621,
         "date": "2026-12-01 19:17 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:MERV": {
       "country": "아르헨티나",
@@ -974,8 +1046,8 @@
         "date": "2026-10-16 20:24 UTC",
         "open": null
       },
-      "error": "유효한 가격 이력이 없습니다.",
-      "attemptedAt": "2026-12-01T19:31:57+00:00"
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:TASI": {
       "country": "사우디아라비아",
@@ -986,7 +1058,7 @@
       "file": "010ed99d0c432f097bc1227f.json",
       "name": "TASI",
       "symbol": "^TASI.SR",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:14+00:00",
       "quoteTime": 1796127600,
       "currency": "SAR",
@@ -998,7 +1070,9 @@
         "timestamp": 1796127600,
         "date": "2026-12-01 12:20 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:TA125": {
       "country": "이스라엘",
@@ -1009,7 +1083,7 @@
       "file": "730e8daff6401215e37d85ea.json",
       "name": "TA-125",
       "symbol": "^TA125.TA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:15+00:00",
       "quoteTime": 1796139052,
       "currency": "ILS",
@@ -1021,7 +1095,9 @@
         "timestamp": 1796139052,
         "date": "2026-12-01 15:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:XU100": {
       "country": "튀르키예",
@@ -1032,7 +1108,7 @@
       "file": "0e5bc1ebcdad3364cec4df9d.json",
       "name": "BIST 100",
       "symbol": "XU100.IS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:15+00:00",
       "quoteTime": 1796137811,
       "currency": "TRY",
@@ -1044,7 +1120,9 @@
         "timestamp": 1796137811,
         "date": "2026-12-01 15:10 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:DFMGI": {
       "country": "아랍에미리트",
@@ -1055,7 +1133,7 @@
       "file": "d32e6ff83b61e0ac8ccc00a5.json",
       "name": "DFM 종합",
       "symbol": "DFMGI.AE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:16+00:00",
       "quoteTime": 1796122820,
       "currency": "AED",
@@ -1067,7 +1145,9 @@
         "timestamp": 1796122820,
         "date": "2026-12-01 11:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:J203": {
       "country": "남아프리카공화국",
@@ -1078,7 +1158,7 @@
       "file": "9a8d7ffbed2098b5afce9574.json",
       "name": "FTSE/JSE 종합",
       "symbol": "^J203.JO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:16+00:00",
       "quoteTime": 1796137574,
       "currency": "ZAR",
@@ -1090,7 +1170,9 @@
         "timestamp": 1796137574,
         "date": "2026-12-01 15:06 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:CASE30": {
       "country": "이집트",
@@ -1101,7 +1183,7 @@
       "file": "c1f26a626fe1ca1e1011bef6.json",
       "name": "EGX 30",
       "symbol": "^CASE30",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:16+00:00",
       "quoteTime": 1796127909,
       "currency": "EGP",
@@ -1113,7 +1195,9 @@
         "timestamp": 1796127909,
         "date": "2026-12-01 12:25 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "IXIC": {
       "country": "글로벌",
@@ -1124,7 +1208,7 @@
       "file": "76a42df6f10106332221774e.json",
       "name": "나스닥 종합",
       "symbol": "^IXIC",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:17+00:00",
       "quoteTime": 1796153536,
       "currency": "USD",
@@ -1136,7 +1220,9 @@
         "timestamp": 1796153536,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:NDX": {
       "country": "미국",
@@ -1147,7 +1233,7 @@
       "file": "3035fbacdc90d5a55b313806.json",
       "name": "나스닥 100",
       "symbol": "^NDX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:17+00:00",
       "quoteTime": 1796153536,
       "currency": "USD",
@@ -1159,7 +1245,9 @@
         "timestamp": 1796153536,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:KQ11": {
       "country": "한국",
@@ -1170,7 +1258,7 @@
       "file": "f93c96793f92ed3e9a1dd672.json",
       "name": "KOSDAQ",
       "symbol": "^KQ11",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:18+00:00",
       "quoteTime": 1796123140,
       "currency": "KRW",
@@ -1182,7 +1270,9 @@
         "timestamp": 1796123140,
         "date": "2026-12-01 11:05 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:SZCOMP": {
       "country": "중국",
@@ -1193,7 +1283,7 @@
       "file": "7e8e6714cd86a0f765af8eb5.json",
       "name": "선전 성분지수",
       "symbol": "399001.SZ",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:18+00:00",
       "quoteTime": 1796113756,
       "currency": "CNY",
@@ -1205,7 +1295,9 @@
         "timestamp": 1796113756,
         "date": "2026-12-01 08:29 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:HSCE": {
       "country": "홍콩",
@@ -1216,7 +1308,7 @@
       "file": "407f3c61ab8b45526450255a.json",
       "name": "항셍 중국기업",
       "symbol": "^HSCE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:19+00:00",
       "quoteTime": 1796112520,
       "currency": "HKD",
@@ -1228,7 +1320,9 @@
         "timestamp": 1796112520,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:BSESN": {
       "country": "인도",
@@ -1239,7 +1333,7 @@
       "file": "79cabee97516a3daa8a3469e.json",
       "name": "SENSEX",
       "symbol": "^BSESN",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:19+00:00",
       "quoteTime": 1796119345,
       "currency": "INR",
@@ -1251,7 +1345,9 @@
         "timestamp": 1796119345,
         "date": "2026-12-01 10:02 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "DJI": {
       "country": "글로벌",
@@ -1262,7 +1358,7 @@
       "file": "cc5702c7a123b20e4ee30fd3.json",
       "name": "다우존스",
       "symbol": "^DJI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:20+00:00",
       "quoteTime": 1796153539,
       "currency": "USD",
@@ -1274,7 +1370,9 @@
         "timestamp": 1796153539,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:IXIC": {
       "country": "미국",
@@ -1285,7 +1383,7 @@
       "file": "62a7b9c9f2331eebf6e1c9c8.json",
       "name": "나스닥 종합",
       "symbol": "^IXIC",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:17+00:00",
       "quoteTime": 1796153536,
       "currency": "USD",
@@ -1297,7 +1395,9 @@
         "timestamp": 1796153536,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:CSI300": {
       "country": "중국",
@@ -1308,7 +1408,7 @@
       "file": "8c230dd9009d604739f9f936.json",
       "name": "CSI 300",
       "symbol": "000300.SS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:20+00:00",
       "quoteTime": 1796108429,
       "currency": "CNY",
@@ -1320,7 +1420,9 @@
         "timestamp": 1796108429,
         "date": "2026-12-01 07:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KS11": {
       "country": "글로벌",
@@ -1331,7 +1433,7 @@
       "file": "76356f7e44a07a1508479e22.json",
       "name": "KOSPI",
       "symbol": "^KS11",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:08+00:00",
       "quoteTime": 1796123140,
       "currency": "KRW",
@@ -1343,7 +1445,9 @@
         "timestamp": 1796123140,
         "date": "2026-12-01 11:05 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:DJI": {
       "country": "미국",
@@ -1354,7 +1458,7 @@
       "file": "7860b582ae1e90914a39ab02.json",
       "name": "다우존스",
       "symbol": "^DJI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:20+00:00",
       "quoteTime": 1796153539,
       "currency": "USD",
@@ -1366,7 +1470,9 @@
         "timestamp": 1796153539,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "N225": {
       "country": "글로벌",
@@ -1377,7 +1483,7 @@
       "file": "f20deb0e9fae3f7fb59f3f8a.json",
       "name": "니케이 225",
       "symbol": "^N225",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:08+00:00",
       "quoteTime": 1796107503,
       "currency": "JPY",
@@ -1389,7 +1495,9 @@
         "timestamp": 1796107503,
         "date": "2026-12-01 06:45 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "INDEX:RUT": {
       "country": "미국",
@@ -1400,7 +1508,7 @@
       "file": "6d0e72bba7cb53add54e7575.json",
       "name": "러셀 2000",
       "symbol": "^RUT",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:21+00:00",
       "quoteTime": 1796152640,
       "currency": "USD",
@@ -1412,7 +1520,9 @@
         "timestamp": 1796152640,
         "date": "2026-12-01 19:17 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HSI": {
       "country": "글로벌",
@@ -1423,7 +1533,7 @@
       "file": "67d9cc40f2e0cfae8b5ebc70.json",
       "name": "항셍",
       "symbol": "^HSI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:09+00:00",
       "quoteTime": 1796112520,
       "currency": "HKD",
@@ -1435,7 +1545,9 @@
         "timestamp": 1796112520,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "GDAXI": {
       "country": "글로벌",
@@ -1446,7 +1558,7 @@
       "file": "7cec905a90ef3a95cde1d102.json",
       "name": "DAX",
       "symbol": "^GDAXI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:00+00:00",
       "quoteTime": 1796144400,
       "currency": "EUR",
@@ -1458,7 +1570,9 @@
         "timestamp": 1796144400,
         "date": "2026-12-01 17:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "FTSE": {
       "country": "글로벌",
@@ -1469,7 +1583,7 @@
       "file": "234513887bba8d0c7b929884.json",
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:01+00:00",
       "quoteTime": 1796142930,
       "currency": "GBP",
@@ -1481,7 +1595,9 @@
         "timestamp": 1796142930,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:NVDA": {
       "country": "미국",
@@ -1492,7 +1608,7 @@
       "file": "ca1e8c3217373a7b434e6c40.json",
       "name": "엔비디아",
       "symbol": "NVDA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:21+00:00",
       "quoteTime": 1796153541,
       "currency": "USD",
@@ -1504,7 +1620,9 @@
         "timestamp": 1796153541,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:005930": {
       "country": "한국",
@@ -1515,7 +1633,7 @@
       "file": "2150fecd289e205d81c52e33.json",
       "name": "삼성전자",
       "symbol": "005930.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:22+00:00",
       "quoteTime": 1796106613,
       "currency": "KRW",
@@ -1527,7 +1645,9 @@
         "timestamp": 1796106613,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:7203": {
       "country": "일본",
@@ -1538,7 +1658,7 @@
       "file": "6a99ddcc9a013f2d87d4bc48.json",
       "name": "도요타자동차",
       "symbol": "7203.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:22+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -1550,7 +1670,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HKEX:700": {
       "country": "홍콩",
@@ -1561,7 +1683,7 @@
       "file": "d9c396847d8d019edb65dd56.json",
       "name": "텐센트",
       "symbol": "0700.HK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:23+00:00",
       "quoteTime": 1796112496,
       "currency": "HKD",
@@ -1573,7 +1695,9 @@
         "timestamp": 1796112496,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TWSE:2330": {
       "country": "대만",
@@ -1584,7 +1708,7 @@
       "file": "72c3be0b9b6f6982d2d2a9bf.json",
       "name": "TSMC 대만",
       "symbol": "2330.TW",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:23+00:00",
       "quoteTime": 1796103002,
       "currency": "TWD",
@@ -1596,7 +1720,9 @@
         "timestamp": 1796103002,
         "date": "2026-12-01 05:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NSE:RELIANCE": {
       "country": "인도",
@@ -1607,7 +1733,7 @@
       "file": "82bd6e43bea722b66c258b17.json",
       "name": "릴라이언스 인더스트리",
       "symbol": "RELIANCE.NS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:24+00:00",
       "quoteTime": 1796119085,
       "currency": "INR",
@@ -1619,7 +1745,9 @@
         "timestamp": 1796119085,
         "date": "2026-12-01 09:58 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "XETR:SAP": {
       "country": "독일",
@@ -1630,7 +1758,7 @@
       "file": "318d008f8a369e53b9469de0.json",
       "name": "SAP",
       "symbol": "SAP.DE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:24+00:00",
       "quoteTime": 1796142903,
       "currency": "EUR",
@@ -1642,7 +1770,9 @@
         "timestamp": 1796142903,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "EURONEXT:ASML": {
       "country": "네덜란드",
@@ -1653,7 +1783,7 @@
       "file": "1c561519e9981979c4983c6f.json",
       "name": "ASML",
       "symbol": "ASML.AS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:25+00:00",
       "quoteTime": 1796143160,
       "currency": "EUR",
@@ -1665,7 +1795,9 @@
         "timestamp": 1796143160,
         "date": "2026-12-01 16:39 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "EURONEXT:MC": {
       "country": "프랑스",
@@ -1676,7 +1808,7 @@
       "file": "90f8691e54f3fa53709b16a4.json",
       "name": "LVMH",
       "symbol": "MC.PA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:25+00:00",
       "quoteTime": 1796143199,
       "currency": "EUR",
@@ -1688,7 +1820,9 @@
         "timestamp": 1796143199,
         "date": "2026-12-01 16:39 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LSE:AZN": {
       "country": "영국",
@@ -1699,7 +1833,7 @@
       "file": "5b69f98e249eb527a17985be.json",
       "name": "아스트라제네카",
       "symbol": "AZN.L",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:25+00:00",
       "quoteTime": 1796148584,
       "currency": "GBp",
@@ -1711,7 +1845,9 @@
         "timestamp": 1796148584,
         "date": "2026-12-01 18:09 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SIX:NESN": {
       "country": "스위스",
@@ -1722,7 +1858,7 @@
       "file": "ad76d2924462e912f1f0a9f2.json",
       "name": "네슬레",
       "symbol": "NESN.SW",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:26+00:00",
       "quoteTime": 1796142618,
       "currency": "CHF",
@@ -1734,7 +1870,9 @@
         "timestamp": 1796142618,
         "date": "2026-12-01 16:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSX:SHOP": {
       "country": "캐나다",
@@ -1745,7 +1883,7 @@
       "file": "7ab2c7ecab4745847fbfd52a.json",
       "name": "쇼피파이",
       "symbol": "SHOP.TO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:26+00:00",
       "quoteTime": 1796153545,
       "currency": "CAD",
@@ -1757,7 +1895,9 @@
         "timestamp": 1796153545,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "ASX:BHP": {
       "country": "호주",
@@ -1768,7 +1908,7 @@
       "file": "dffc410dbc9bd6d71a8b6ac8.json",
       "name": "BHP 그룹",
       "symbol": "BHP.AX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:27+00:00",
       "quoteTime": 1796102453,
       "currency": "AUD",
@@ -1780,7 +1920,9 @@
         "timestamp": 1796102453,
         "date": "2026-12-01 05:20 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BMFBOVESPA:PETR4": {
       "country": "브라질",
@@ -1791,7 +1933,7 @@
       "file": "23c3903dd8603aa81ae1cedc.json",
       "name": "페트로브라스",
       "symbol": "PETR4.SA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:27+00:00",
       "quoteTime": 1796152642,
       "currency": "BRL",
@@ -1803,7 +1945,9 @@
         "timestamp": 1796152642,
         "date": "2026-12-01 19:17 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BITSTAMP:BTCUSD": {
       "country": "글로벌",
@@ -1814,7 +1958,7 @@
       "file": "220b72da0db2976ab75e6346.json",
       "name": "비트코인 / 미국 달러",
       "symbol": "BTC-USD",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:28+00:00",
       "quoteTime": 1796153542,
       "currency": "USD",
@@ -1826,7 +1970,9 @@
         "timestamp": 1796153542,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "GOLD_FUTURES": {
       "country": "글로벌",
@@ -1837,7 +1983,7 @@
       "file": "d1be4aea20f51216636e871c.json",
       "name": "금 선물 / COMEX",
       "symbol": "GC=F",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:28+00:00",
       "quoteTime": 1796152941,
       "currency": "USD",
@@ -1849,7 +1995,9 @@
         "timestamp": 1796152941,
         "date": "2026-12-01 19:22 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "MIL:ENEL": {
       "country": "이탈리아",
@@ -1860,7 +2008,7 @@
       "file": "87e452020291c0b9b28ef374.json",
       "name": "에넬",
       "symbol": "ENEL.MI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:29+00:00",
       "quoteTime": 1796142914,
       "currency": "EUR",
@@ -1872,7 +2020,9 @@
         "timestamp": 1796142914,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BME:SAN": {
       "country": "스페인",
@@ -1883,7 +2033,7 @@
       "file": "ffcd30e1e6cdeeb3beb77e9d.json",
       "name": "산탄데르",
       "symbol": "SAN.MC",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:29+00:00",
       "quoteTime": 1796143064,
       "currency": "EUR",
@@ -1895,7 +2045,9 @@
         "timestamp": 1796143064,
         "date": "2026-12-01 16:37 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "STO:VOLV-B": {
       "country": "스웨덴",
@@ -1906,7 +2058,7 @@
       "file": "29e8646e2240f9be07747968.json",
       "name": "볼보",
       "symbol": "VOLV-B.ST",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:30+00:00",
       "quoteTime": 1796142597,
       "currency": "SEK",
@@ -1918,7 +2070,9 @@
         "timestamp": 1796142597,
         "date": "2026-12-01 16:29 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "CPH:NOVO-B": {
       "country": "덴마크",
@@ -1929,7 +2083,7 @@
       "file": "6a9730601454489c4f34c891.json",
       "name": "노보노디스크",
       "symbol": "NOVO-B.CO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:30+00:00",
       "quoteTime": 1796140796,
       "currency": "DKK",
@@ -1941,7 +2095,9 @@
         "timestamp": 1796140796,
         "date": "2026-12-01 15:59 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "OSL:EQNR": {
       "country": "노르웨이",
@@ -1952,7 +2108,7 @@
       "file": "fbf79d4005d0ef89f3ffee1c.json",
       "name": "에퀴노르",
       "symbol": "EQNR.OL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:31+00:00",
       "quoteTime": 1796138785,
       "currency": "NOK",
@@ -1964,7 +2120,9 @@
         "timestamp": 1796138785,
         "date": "2026-12-01 15:26 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HEL:NOKIA": {
       "country": "핀란드",
@@ -1975,7 +2133,7 @@
       "file": "cd081db811bab001fc36d615.json",
       "name": "노키아",
       "symbol": "NOKIA.HE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:31+00:00",
       "quoteTime": 1796142580,
       "currency": "EUR",
@@ -1987,7 +2145,9 @@
         "timestamp": 1796142580,
         "date": "2026-12-01 16:29 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BRU:ABI": {
       "country": "벨기에",
@@ -1998,7 +2158,7 @@
       "file": "619a5d9bdd856ae9f47f9cfc.json",
       "name": "AB인베브",
       "symbol": "ABI.BR",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:32+00:00",
       "quoteTime": 1796142917,
       "currency": "EUR",
@@ -2010,7 +2170,9 @@
         "timestamp": 1796142917,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LIS:EDP": {
       "country": "포르투갈",
@@ -2021,7 +2183,7 @@
       "file": "9d8c017e5e79a1652e3d2544.json",
       "name": "EDP",
       "symbol": "EDP.LS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:32+00:00",
       "quoteTime": 1796142916,
       "currency": "EUR",
@@ -2033,7 +2195,9 @@
         "timestamp": 1796142916,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "VIE:VOE": {
       "country": "오스트리아",
@@ -2044,7 +2208,7 @@
       "file": "b667a12cc11017dd2ff6dcd8.json",
       "name": "뵈스트알피네",
       "symbol": "VOE.VI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:33+00:00",
       "quoteTime": 1796142913,
       "currency": "EUR",
@@ -2056,7 +2220,9 @@
         "timestamp": 1796142913,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "WSE:PKN": {
       "country": "폴란드",
@@ -2067,7 +2233,7 @@
       "file": "89ae57d06999b00c27bf2d13.json",
       "name": "오를렌",
       "symbol": "PKN.WA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:33+00:00",
       "quoteTime": 1796141059,
       "currency": "PLN",
@@ -2079,7 +2245,9 @@
         "timestamp": 1796141059,
         "date": "2026-12-01 16:04 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "ISE:RYA": {
       "country": "아일랜드",
@@ -2090,7 +2258,7 @@
       "file": "6bdba5184f3906963067e332.json",
       "name": "라이언에어",
       "symbol": "RYA.IR",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:34+00:00",
       "quoteTime": 1796143119,
       "currency": "EUR",
@@ -2102,7 +2270,9 @@
         "timestamp": 1796143119,
         "date": "2026-12-01 16:38 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SSE:600519": {
       "country": "중국",
@@ -2113,7 +2283,7 @@
       "file": "bc094e49e6cbfbe1bc090523.json",
       "name": "구이저우마오타이",
       "symbol": "600519.SS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:34+00:00",
       "quoteTime": 1796108400,
       "currency": "CNY",
@@ -2125,7 +2295,9 @@
         "timestamp": 1796108400,
         "date": "2026-12-01 07:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SGX:D05": {
       "country": "싱가포르",
@@ -2136,7 +2308,7 @@
       "file": "8c34ba0294d948813aa22e2a.json",
       "name": "DBS그룹",
       "symbol": "D05.SI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:35+00:00",
       "quoteTime": 1796116068,
       "currency": "SGD",
@@ -2148,7 +2320,9 @@
         "timestamp": 1796116068,
         "date": "2026-12-01 09:07 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "MYX:1155": {
       "country": "말레이시아",
@@ -2159,7 +2333,7 @@
       "file": "1df78f34112df926d90bd44a.json",
       "name": "메이뱅크",
       "symbol": "1155.KL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:35+00:00",
       "quoteTime": 1796115532,
       "currency": "MYR",
@@ -2171,7 +2345,9 @@
         "timestamp": 1796115532,
         "date": "2026-12-01 08:58 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "IDX:BBCA": {
       "country": "인도네시아",
@@ -2182,7 +2358,7 @@
       "file": "2c04c86c0f2131e6f5eb78cd.json",
       "name": "뱅크센트럴아시아",
       "symbol": "BBCA.JK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:36+00:00",
       "quoteTime": 1796116483,
       "currency": "IDR",
@@ -2194,7 +2370,9 @@
         "timestamp": 1796116483,
         "date": "2026-12-01 09:14 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SET:PTT": {
       "country": "태국",
@@ -2205,7 +2383,7 @@
       "file": "c2ddd941c029fea9f74b947e.json",
       "name": "PTT",
       "symbol": "PTT.BK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:36+00:00",
       "quoteTime": 1796117902,
       "currency": "THB",
@@ -2217,7 +2395,9 @@
         "timestamp": 1796117902,
         "date": "2026-12-01 09:38 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NZX:FPH": {
       "country": "뉴질랜드",
@@ -2228,7 +2408,7 @@
       "file": "9b0763681d0e4532f3272af3.json",
       "name": "피셔앤드파이켈헬스케어",
       "symbol": "FPH.NZ",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:37+00:00",
       "quoteTime": 1796097574,
       "currency": "NZD",
@@ -2240,7 +2420,9 @@
         "timestamp": 1796097574,
         "date": "2026-12-01 03:59 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BMV:AMXB": {
       "country": "멕시코",
@@ -2251,7 +2433,7 @@
       "file": "feb75b773149f9e6efc40b7a.json",
       "name": "아메리카모빌",
       "symbol": "AMXB.MX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:37+00:00",
       "quoteTime": 1796152356,
       "currency": "MXN",
@@ -2263,7 +2445,9 @@
         "timestamp": 1796152356,
         "date": "2026-12-01 19:12 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BYMA:GGAL": {
       "country": "아르헨티나",
@@ -2274,7 +2458,7 @@
       "file": "e265b9e50cd0cd9a1f510c7c.json",
       "name": "그루포갈리시아",
       "symbol": "GGAL.BA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:38+00:00",
       "quoteTime": 1796152354,
       "currency": "ARS",
@@ -2286,7 +2470,9 @@
         "timestamp": 1796152354,
         "date": "2026-12-01 19:12 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SGO:SQM-B": {
       "country": "칠레",
@@ -2297,7 +2483,7 @@
       "file": "989adf6080308c015334ef5c.json",
       "name": "SQM",
       "symbol": "SQM-B.SN",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:38+00:00",
       "quoteTime": 1796150940,
       "currency": "CLP",
@@ -2309,7 +2495,9 @@
         "timestamp": 1796150940,
         "date": "2026-12-01 18:49 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BVC:ECOPETROL": {
       "country": "콜롬비아",
@@ -2320,7 +2508,7 @@
       "file": "cefb843ad1afeb34a5476006.json",
       "name": "에코페트롤",
       "symbol": "ECOPETROL.CL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:39+00:00",
       "quoteTime": 1796152657,
       "currency": "COP",
@@ -2332,7 +2520,9 @@
         "timestamp": 1796152657,
         "date": "2026-12-01 19:17 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TADAWUL:2222": {
       "country": "사우디아라비아",
@@ -2343,7 +2533,7 @@
       "file": "556cd69724f9ccb394391284.json",
       "name": "사우디아람코",
       "symbol": "2222.SR",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:39+00:00",
       "quoteTime": 1796127556,
       "currency": "SAR",
@@ -2355,7 +2545,9 @@
         "timestamp": 1796127556,
         "date": "2026-12-01 12:19 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "DFM:EMAAR": {
       "country": "아랍에미리트",
@@ -2366,7 +2558,7 @@
       "file": "06be55c9786f19c8556f3772.json",
       "name": "에마르프로퍼티",
       "symbol": "EMAAR.AE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:39+00:00",
       "quoteTime": 1796122817,
       "currency": "AED",
@@ -2378,7 +2570,9 @@
         "timestamp": 1796122817,
         "date": "2026-12-01 11:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "QSE:QNBK": {
       "country": "카타르",
@@ -2389,7 +2583,7 @@
       "file": "13386c580f13a3e19f7974e2.json",
       "name": "카타르국립은행",
       "symbol": "QNBK.QA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:40+00:00",
       "quoteTime": 1796120098,
       "currency": "QAR",
@@ -2401,7 +2595,9 @@
         "timestamp": 1796120098,
         "date": "2026-12-01 10:14 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TASE:LUMI": {
       "country": "이스라엘",
@@ -2412,7 +2608,7 @@
       "file": "29acd7a376d22913d323dbae.json",
       "name": "레우미은행",
       "symbol": "LUMI.TA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:40+00:00",
       "quoteTime": 1796138856,
       "currency": "ILA",
@@ -2424,7 +2620,9 @@
         "timestamp": 1796138856,
         "date": "2026-12-01 15:27 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BIST:THYAO": {
       "country": "튀르키예",
@@ -2435,7 +2633,7 @@
       "file": "30f09d068bae0e6e6f6516af.json",
       "name": "터키항공",
       "symbol": "THYAO.IS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:41+00:00",
       "quoteTime": 1796137799,
       "currency": "TRY",
@@ -2447,7 +2645,9 @@
         "timestamp": 1796137799,
         "date": "2026-12-01 15:09 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "JSE:NPN": {
       "country": "남아프리카공화국",
@@ -2458,7 +2658,7 @@
       "file": "996acde65f2b44b5fc2077f3.json",
       "name": "내스퍼스",
       "symbol": "NPN.JO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:41+00:00",
       "quoteTime": 1796137215,
       "currency": "ZAc",
@@ -2470,7 +2670,9 @@
         "timestamp": 1796137215,
         "date": "2026-12-01 15:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "EGX:COMI": {
       "country": "이집트",
@@ -2481,7 +2683,7 @@
       "file": "348f9b7937f3780b56ba83fb.json",
       "name": "커머셜인터내셔널은행",
       "symbol": "COMI.CA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:42+00:00",
       "quoteTime": 1721764800,
       "currency": "EGP",
@@ -2493,7 +2695,9 @@
         "timestamp": 1721764800,
         "date": "2024-07-23 20:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:AAPL": {
       "country": "미국",
@@ -2504,7 +2708,7 @@
       "file": "cfe367d0ab2f8dbff5bfe362.json",
       "name": "애플",
       "symbol": "AAPL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:42+00:00",
       "quoteTime": 1796153560,
       "currency": "USD",
@@ -2516,7 +2720,9 @@
         "timestamp": 1796153560,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:000660": {
       "country": "한국",
@@ -2527,7 +2733,7 @@
       "file": "e869138e72cbe8a636e34845.json",
       "name": "SK하이닉스",
       "symbol": "000660.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:43+00:00",
       "quoteTime": 1796106608,
       "currency": "KRW",
@@ -2539,7 +2745,9 @@
         "timestamp": 1796106608,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:6758": {
       "country": "일본",
@@ -2550,7 +2758,7 @@
       "file": "8d8b32be2ece485ea53fdd38.json",
       "name": "소니그룹",
       "symbol": "6758.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:43+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -2562,7 +2770,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HKEX:9988": {
       "country": "홍콩",
@@ -2573,7 +2783,7 @@
       "file": "da57b890faaa540e80a2a0c5.json",
       "name": "알리바바",
       "symbol": "9988.HK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:44+00:00",
       "quoteTime": 1796112496,
       "currency": "HKD",
@@ -2585,7 +2795,9 @@
         "timestamp": 1796112496,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NSE:TCS": {
       "country": "인도",
@@ -2596,7 +2808,7 @@
       "file": "63c9590e825844cf17de375f.json",
       "name": "타타 컨설턴시",
       "symbol": "TCS.NS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:44+00:00",
       "quoteTime": 1796119093,
       "currency": "INR",
@@ -2608,7 +2820,9 @@
         "timestamp": 1796119093,
         "date": "2026-12-01 09:58 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "XETR:SIE": {
       "country": "독일",
@@ -2619,7 +2833,7 @@
       "file": "1d4cfa1350583deff10c0ea3.json",
       "name": "지멘스",
       "symbol": "SIE.DE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:45+00:00",
       "quoteTime": 1796143090,
       "currency": "EUR",
@@ -2631,7 +2845,9 @@
         "timestamp": 1796143090,
         "date": "2026-12-01 16:38 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "EURONEXT:OR": {
       "country": "프랑스",
@@ -2642,7 +2858,7 @@
       "file": "0153041210b1ce65e74854ff.json",
       "name": "로레알",
       "symbol": "OR.PA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:45+00:00",
       "quoteTime": 1796142904,
       "currency": "EUR",
@@ -2654,7 +2870,9 @@
         "timestamp": 1796142904,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LSE:HSBA": {
       "country": "영국",
@@ -2665,7 +2883,7 @@
       "file": "dd3de7d3b0ce8b0a6d8fd1fc.json",
       "name": "HSBC",
       "symbol": "HSBA.L",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:46+00:00",
       "quoteTime": 1796144401,
       "currency": "GBp",
@@ -2677,7 +2895,9 @@
         "timestamp": 1796144401,
         "date": "2026-12-01 17:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "COINBASE:ETHUSD": {
       "country": "글로벌",
@@ -2688,7 +2908,7 @@
       "file": "a2a9af7c702bdf6c862741d2.json",
       "name": "이더리움 / 미국 달러",
       "symbol": "ETH-USD",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:46+00:00",
       "quoteTime": 1796153561,
       "currency": "USD",
@@ -2700,7 +2920,9 @@
         "timestamp": 1796153561,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "AMS:ADYEN": {
       "country": "네덜란드",
@@ -2711,7 +2933,7 @@
       "file": "e067802e4ab2cb2cfd9e83a2.json",
       "name": "아디옌",
       "symbol": "ADYEN.AS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:47+00:00",
       "quoteTime": 1796143161,
       "currency": "EUR",
@@ -2723,7 +2945,9 @@
         "timestamp": 1796143161,
         "date": "2026-12-01 16:39 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SIX:RO": {
       "country": "스위스",
@@ -2734,7 +2958,7 @@
       "file": "e6ae23d2d40e146b8ee90a1c.json",
       "name": "로슈 보통주",
       "symbol": "RO.SW",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:47+00:00",
       "quoteTime": 1796142618,
       "currency": "CHF",
@@ -2746,7 +2970,9 @@
         "timestamp": 1796142618,
         "date": "2026-12-01 16:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "MIL:ENI": {
       "country": "이탈리아",
@@ -2757,7 +2983,7 @@
       "file": "6f7f8806fa7b6a2c2688434a.json",
       "name": "에니",
       "symbol": "ENI.MI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:48+00:00",
       "quoteTime": 1796143108,
       "currency": "EUR",
@@ -2769,7 +2995,9 @@
         "timestamp": 1796143108,
         "date": "2026-12-01 16:38 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BME:BBVA": {
       "country": "스페인",
@@ -2780,7 +3008,7 @@
       "file": "62f2d871c34e7182e2449a82.json",
       "name": "BBVA",
       "symbol": "BBVA.MC",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:48+00:00",
       "quoteTime": 1796143280,
       "currency": "EUR",
@@ -2792,7 +3020,9 @@
         "timestamp": 1796143280,
         "date": "2026-12-01 16:41 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "STO:ATCO-A": {
       "country": "스웨덴",
@@ -2803,7 +3033,7 @@
       "file": "2f055d6d3775fd9f91f0f7d1.json",
       "name": "아틀라스콥코",
       "symbol": "ATCO-A.ST",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:49+00:00",
       "quoteTime": 1796142595,
       "currency": "SEK",
@@ -2815,7 +3045,9 @@
         "timestamp": 1796142595,
         "date": "2026-12-01 16:29 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "CPH:DSV": {
       "country": "덴마크",
@@ -2826,7 +3058,7 @@
       "file": "dc3a08977830983ed050fc3b.json",
       "name": "DSV",
       "symbol": "DSV.CO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:49+00:00",
       "quoteTime": 1796140772,
       "currency": "DKK",
@@ -2838,7 +3070,9 @@
         "timestamp": 1796140772,
         "date": "2026-12-01 15:59 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "OSL:DNB": {
       "country": "노르웨이",
@@ -2849,7 +3083,7 @@
       "file": "f72928a55e53dcd57d148049.json",
       "name": "DNB은행",
       "symbol": "DNB.OL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:50+00:00",
       "quoteTime": 1796138839,
       "currency": "NOK",
@@ -2861,7 +3095,9 @@
         "timestamp": 1796138839,
         "date": "2026-12-01 15:27 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HEL:KNEBV": {
       "country": "핀란드",
@@ -2872,7 +3108,7 @@
       "file": "1eb60e41e3e3818c18b596a2.json",
       "name": "코네",
       "symbol": "KNEBV.HE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:50+00:00",
       "quoteTime": 1796142599,
       "currency": "EUR",
@@ -2884,7 +3120,9 @@
         "timestamp": 1796142599,
         "date": "2026-12-01 16:29 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BRU:KBC": {
       "country": "벨기에",
@@ -2895,7 +3133,7 @@
       "file": "342194202769c44aeafc8137.json",
       "name": "KBC그룹",
       "symbol": "KBC.BR",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:51+00:00",
       "quoteTime": 1796142901,
       "currency": "EUR",
@@ -2907,7 +3145,9 @@
         "timestamp": 1796142901,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LIS:GALP": {
       "country": "포르투갈",
@@ -2918,7 +3158,7 @@
       "file": "2d647fc7bd69ae30cd6e4226.json",
       "name": "갈프에너지",
       "symbol": "GALP.LS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:51+00:00",
       "quoteTime": 1796142904,
       "currency": "EUR",
@@ -2930,7 +3170,9 @@
         "timestamp": 1796142904,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "VIE:OMV": {
       "country": "오스트리아",
@@ -2941,7 +3183,7 @@
       "file": "38f00457647f4b924bda8b5b.json",
       "name": "OMV",
       "symbol": "OMV.VI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:52+00:00",
       "quoteTime": 1796142921,
       "currency": "EUR",
@@ -2953,7 +3195,9 @@
         "timestamp": 1796142921,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "WSE:PKO": {
       "country": "폴란드",
@@ -2964,7 +3208,7 @@
       "file": "383bd3d3b28c81f4d09abe03.json",
       "name": "PKO은행",
       "symbol": "PKO.WA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:52+00:00",
       "quoteTime": 1796140974,
       "currency": "PLN",
@@ -2976,7 +3220,9 @@
         "timestamp": 1796140974,
         "date": "2026-12-01 16:02 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "ISE:KRZ": {
       "country": "아일랜드",
@@ -2987,7 +3233,7 @@
       "file": "ef594c82495d0746b2e2a8a8.json",
       "name": "케리그룹",
       "symbol": "KRZ.IR",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:52+00:00",
       "quoteTime": 1796142603,
       "currency": "EUR",
@@ -2999,7 +3245,9 @@
         "timestamp": 1796142603,
         "date": "2026-12-01 16:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "ATH:HTO": {
       "country": "그리스",
@@ -3010,7 +3258,7 @@
       "file": "72b290ebd4fdf42fe9ba22bd.json",
       "name": "헬레닉텔레콤",
       "symbol": "HTO.AT",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:53+00:00",
       "quoteTime": 1796138386,
       "currency": "EUR",
@@ -3022,7 +3270,9 @@
         "timestamp": 1796138386,
         "date": "2026-12-01 15:19 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SSE:601398": {
       "country": "중국",
@@ -3033,7 +3283,7 @@
       "file": "4ebec79f8117468edaa3e32f.json",
       "name": "중국공상은행",
       "symbol": "601398.SS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:53+00:00",
       "quoteTime": 1796108400,
       "currency": "CNY",
@@ -3045,7 +3295,9 @@
         "timestamp": 1796108400,
         "date": "2026-12-01 07:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TWSE:2317": {
       "country": "대만",
@@ -3056,7 +3308,7 @@
       "file": "cc03289daff2a758fb514770.json",
       "name": "폭스콘",
       "symbol": "2317.TW",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:54+00:00",
       "quoteTime": 1796103005,
       "currency": "TWD",
@@ -3068,7 +3320,9 @@
         "timestamp": 1796103005,
         "date": "2026-12-01 05:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SGX:O39": {
       "country": "싱가포르",
@@ -3079,7 +3333,7 @@
       "file": "8f9c4bd5c2b4e82dd9979b94.json",
       "name": "OCBC은행",
       "symbol": "O39.SI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:54+00:00",
       "quoteTime": 1796116456,
       "currency": "SGD",
@@ -3091,7 +3345,9 @@
         "timestamp": 1796116456,
         "date": "2026-12-01 09:14 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "MYX:1295": {
       "country": "말레이시아",
@@ -3102,7 +3358,7 @@
       "file": "09db09cd00ca0a8b60519e38.json",
       "name": "퍼블릭은행",
       "symbol": "1295.KL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:55+00:00",
       "quoteTime": 1796115592,
       "currency": "MYR",
@@ -3114,7 +3370,9 @@
         "timestamp": 1796115592,
         "date": "2026-12-01 08:59 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "IDX:BBRI": {
       "country": "인도네시아",
@@ -3125,7 +3383,7 @@
       "file": "2c5da9e7e2ea329757ad6752.json",
       "name": "뱅크라크얏인도네시아",
       "symbol": "BBRI.JK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:55+00:00",
       "quoteTime": 1796116458,
       "currency": "IDR",
@@ -3137,7 +3395,9 @@
         "timestamp": 1796116458,
         "date": "2026-12-01 09:14 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SET:AOT": {
       "country": "태국",
@@ -3148,7 +3408,7 @@
       "file": "97bcd64edcb1058e7f837ace.json",
       "name": "태국공항공사",
       "symbol": "AOT.BK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:56+00:00",
       "quoteTime": 1796117902,
       "currency": "THB",
@@ -3160,7 +3420,9 @@
         "timestamp": 1796117902,
         "date": "2026-12-01 09:38 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "ASX:CBA": {
       "country": "호주",
@@ -3171,7 +3433,7 @@
       "file": "91acb30477df58fbcaaf2f56.json",
       "name": "커먼웰스은행",
       "symbol": "CBA.AX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:56+00:00",
       "quoteTime": 1796102132,
       "currency": "AUD",
@@ -3183,7 +3445,9 @@
         "timestamp": 1796102132,
         "date": "2026-12-01 05:15 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NZX:AIA": {
       "country": "뉴질랜드",
@@ -3194,7 +3458,7 @@
       "file": "72615dff2a588706ada403a7.json",
       "name": "오클랜드공항",
       "symbol": "AIA.NZ",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:57+00:00",
       "quoteTime": 1796097574,
       "currency": "NZD",
@@ -3206,7 +3470,9 @@
         "timestamp": 1796097574,
         "date": "2026-12-01 03:59 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSX:RY": {
       "country": "캐나다",
@@ -3217,7 +3483,7 @@
       "file": "3c3b166e0682b4270eda9f30.json",
       "name": "캐나다왕립은행",
       "symbol": "RY.TO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:57+00:00",
       "quoteTime": 1796153573,
       "currency": "CAD",
@@ -3229,7 +3495,9 @@
         "timestamp": 1796153573,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BMV:WALMEX": {
       "country": "멕시코",
@@ -3240,7 +3508,7 @@
       "file": "2b0fb2ebd045c1170ad3614a.json",
       "name": "월마트멕시코",
       "symbol": "WALMEX.MX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:58+00:00",
       "quoteTime": 1796152375,
       "currency": "MXN",
@@ -3252,7 +3520,9 @@
         "timestamp": 1796152375,
         "date": "2026-12-01 19:12 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BMFBOVESPA:VALE3": {
       "country": "브라질",
@@ -3263,7 +3533,7 @@
       "file": "b0c434a8ed8b02bfb65ca683.json",
       "name": "발레",
       "symbol": "VALE3.SA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:58+00:00",
       "quoteTime": 1796152673,
       "currency": "BRL",
@@ -3275,7 +3545,9 @@
         "timestamp": 1796152673,
         "date": "2026-12-01 19:17 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BYMA:YPFD": {
       "country": "아르헨티나",
@@ -3286,7 +3558,7 @@
       "file": "57903e18c889b6b13cd2bd81.json",
       "name": "YPF",
       "symbol": "YPFD.BA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:59+00:00",
       "quoteTime": 1796152374,
       "currency": "ARS",
@@ -3298,7 +3570,9 @@
         "timestamp": 1796152374,
         "date": "2026-12-01 19:12 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SGO:COPEC": {
       "country": "칠레",
@@ -3309,7 +3583,7 @@
       "file": "5440d17dc8994b89e29eef47.json",
       "name": "코펙",
       "symbol": "COPEC.SN",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:59+00:00",
       "quoteTime": 1796150913,
       "currency": "CLP",
@@ -3321,7 +3595,9 @@
         "timestamp": 1796150913,
         "date": "2026-12-01 18:48 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TADAWUL:1120": {
       "country": "사우디아라비아",
@@ -3332,7 +3608,7 @@
       "file": "b87c8b37d9d21d63e7f15f92.json",
       "name": "알라지은행",
       "symbol": "1120.SR",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:00+00:00",
       "quoteTime": 1796127567,
       "currency": "SAR",
@@ -3344,7 +3620,9 @@
         "timestamp": 1796127567,
         "date": "2026-12-01 12:19 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "DFM:EMIRATESNBD": {
       "country": "아랍에미리트",
@@ -3355,7 +3633,7 @@
       "file": "f945442785460495b77c7338.json",
       "name": "에미레이츠NBD",
       "symbol": "EMIRATESNBD.AE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:00+00:00",
       "quoteTime": 1796122731,
       "currency": "AED",
@@ -3367,7 +3645,9 @@
         "timestamp": 1796122731,
         "date": "2026-12-01 10:58 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "QSE:IQCD": {
       "country": "카타르",
@@ -3378,7 +3658,7 @@
       "file": "0159e5dff499c12216db9a50.json",
       "name": "인더스트리즈카타르",
       "symbol": "IQCD.QA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:01+00:00",
       "quoteTime": 1796119784,
       "currency": "QAR",
@@ -3390,7 +3670,9 @@
         "timestamp": 1796119784,
         "date": "2026-12-01 10:09 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TASE:POLI": {
       "country": "이스라엘",
@@ -3401,7 +3683,7 @@
       "file": "7b7f6a5df9c1c37ae68fc890.json",
       "name": "하포알림은행",
       "symbol": "POLI.TA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:01+00:00",
       "quoteTime": 1796138856,
       "currency": "ILA",
@@ -3413,7 +3695,9 @@
         "timestamp": 1796138856,
         "date": "2026-12-01 15:27 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BIST:TUPRS": {
       "country": "튀르키예",
@@ -3424,7 +3708,7 @@
       "file": "3240736f0bfd673eb2606265.json",
       "name": "튀프라시",
       "symbol": "TUPRS.IS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:02+00:00",
       "quoteTime": 1796137798,
       "currency": "TRY",
@@ -3436,7 +3720,9 @@
         "timestamp": 1796137798,
         "date": "2026-12-01 15:09 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "JSE:FSR": {
       "country": "남아프리카공화국",
@@ -3447,7 +3733,7 @@
       "file": "844cbec537320107aaf7cfef.json",
       "name": "퍼스트랜드",
       "symbol": "FSR.JO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:02+00:00",
       "quoteTime": 1796137600,
       "currency": "ZAc",
@@ -3459,7 +3745,9 @@
         "timestamp": 1796137600,
         "date": "2026-12-01 15:06 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "EGX:SWDY": {
       "country": "이집트",
@@ -3470,7 +3758,7 @@
       "file": "f179d28684d4d6a752b22f52.json",
       "name": "엘스웨디일렉트릭",
       "symbol": "SWDY.CA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:03+00:00",
       "quoteTime": 1721764800,
       "currency": "EGP",
@@ -3482,7 +3770,9 @@
         "timestamp": 1721764800,
         "date": "2024-07-23 20:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:MSFT": {
       "country": "미국",
@@ -3493,7 +3783,7 @@
       "file": "85934ec7081c4721aba88c66.json",
       "name": "마이크로소프트",
       "symbol": "MSFT",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:03+00:00",
       "quoteTime": 1796153582,
       "currency": "USD",
@@ -3505,7 +3795,9 @@
         "timestamp": 1796153582,
         "date": "2026-12-01 19:33 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:005380": {
       "country": "한국",
@@ -3516,7 +3808,7 @@
       "file": "04927cd443fe569d24038abf.json",
       "name": "현대자동차",
       "symbol": "005380.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:04+00:00",
       "quoteTime": 1796106602,
       "currency": "KRW",
@@ -3528,7 +3820,9 @@
         "timestamp": 1796106602,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:9984": {
       "country": "일본",
@@ -3539,7 +3833,7 @@
       "file": "08899cf9e48836236ec6da86.json",
       "name": "소프트뱅크그룹",
       "symbol": "9984.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:04+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -3551,7 +3845,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HKEX:1211": {
       "country": "홍콩",
@@ -3562,7 +3858,7 @@
       "file": "b828a7eb2084e28b87ffa6cc.json",
       "name": "BYD",
       "symbol": "1211.HK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:05+00:00",
       "quoteTime": 1796112496,
       "currency": "HKD",
@@ -3574,7 +3870,9 @@
         "timestamp": 1796112496,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BTC/USD": {
       "country": "글로벌",
@@ -3585,7 +3883,7 @@
       "file": "7b4c9651c426361ed0e6bd9a.json",
       "name": "비트코인",
       "symbol": "BTC-USD",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:32:28+00:00",
       "quoteTime": 1796153542,
       "currency": "USD",
@@ -3597,7 +3895,9 @@
         "timestamp": 1796153542,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LSE:SHEL": {
       "country": "영국",
@@ -3608,7 +3908,7 @@
       "file": "a7076279e0c1427bf451789a.json",
       "name": "셸",
       "symbol": "SHEL.L",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:05+00:00",
       "quoteTime": 1796150008,
       "currency": "GBp",
@@ -3620,7 +3920,9 @@
         "timestamp": 1796150008,
         "date": "2026-12-01 18:33 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "XETR:ALV": {
       "country": "독일",
@@ -3631,7 +3933,7 @@
       "file": "5f1c7f68729a3261a069356f.json",
       "name": "알리안츠",
       "symbol": "ALV.DE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:06+00:00",
       "quoteTime": 1796142904,
       "currency": "EUR",
@@ -3643,7 +3945,9 @@
         "timestamp": 1796142904,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "PAR:AIR": {
       "country": "프랑스",
@@ -3654,7 +3958,7 @@
       "file": "f386e4315d5f32bfbd95a509.json",
       "name": "에어버스",
       "symbol": "AIR.PA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:06+00:00",
       "quoteTime": 1796143077,
       "currency": "EUR",
@@ -3666,7 +3970,9 @@
         "timestamp": 1796143077,
         "date": "2026-12-01 16:37 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "AMS:INGA": {
       "country": "네덜란드",
@@ -3677,7 +3983,7 @@
       "file": "9cfbdf1fdf6b18a7fd0570b3.json",
       "name": "ING그룹",
       "symbol": "INGA.AS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:06+00:00",
       "quoteTime": 1796143183,
       "currency": "EUR",
@@ -3689,7 +3995,9 @@
         "timestamp": 1796143183,
         "date": "2026-12-01 16:39 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SIX:NOVN": {
       "country": "스위스",
@@ -3700,7 +4008,7 @@
       "file": "467c1e63c9e79698aaf8127a.json",
       "name": "노바티스",
       "symbol": "NOVN.SW",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:07+00:00",
       "quoteTime": 1796142618,
       "currency": "CHF",
@@ -3712,7 +4020,9 @@
         "timestamp": 1796142618,
         "date": "2026-12-01 16:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "MIL:ISP": {
       "country": "이탈리아",
@@ -3723,7 +4033,7 @@
       "file": "9c1d157c7e56369d05a23e27.json",
       "name": "인테사산파올로",
       "symbol": "ISP.MI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:07+00:00",
       "quoteTime": 1796143070,
       "currency": "EUR",
@@ -3735,7 +4045,9 @@
         "timestamp": 1796143070,
         "date": "2026-12-01 16:37 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BME:IBE": {
       "country": "스페인",
@@ -3746,7 +4058,7 @@
       "file": "21af756a462e79ae50da8834.json",
       "name": "이베르드롤라",
       "symbol": "IBE.MC",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:08+00:00",
       "quoteTime": 1796143107,
       "currency": "EUR",
@@ -3758,7 +4070,9 @@
         "timestamp": 1796143107,
         "date": "2026-12-01 16:38 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "STO:ERIC-B": {
       "country": "스웨덴",
@@ -3769,7 +4083,7 @@
       "file": "9a73ed6730f7ddef2ca70cdf.json",
       "name": "에릭슨",
       "symbol": "ERIC-B.ST",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:08+00:00",
       "quoteTime": 1796142579,
       "currency": "SEK",
@@ -3781,7 +4095,9 @@
         "timestamp": 1796142579,
         "date": "2026-12-01 16:29 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "CPH:MAERSK-B": {
       "country": "덴마크",
@@ -3792,7 +4108,7 @@
       "file": "77022dc4d05a648adaef2e29.json",
       "name": "머스크",
       "symbol": "MAERSK-B.CO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:09+00:00",
       "quoteTime": 1796140772,
       "currency": "DKK",
@@ -3804,7 +4120,9 @@
         "timestamp": 1796140772,
         "date": "2026-12-01 15:59 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "OSL:NHY": {
       "country": "노르웨이",
@@ -3815,7 +4133,7 @@
       "file": "bc3fe2fb4cdbce2123ef2f1d.json",
       "name": "노르스크하이드로",
       "symbol": "NHY.OL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:09+00:00",
       "quoteTime": 1796138704,
       "currency": "NOK",
@@ -3827,7 +4145,9 @@
         "timestamp": 1796138704,
         "date": "2026-12-01 15:25 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HEL:SAMPO": {
       "country": "핀란드",
@@ -3838,7 +4158,7 @@
       "file": "ed2016b223aeae85804beb74.json",
       "name": "삼포",
       "symbol": "SAMPO.HE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:10+00:00",
       "quoteTime": 1796142577,
       "currency": "EUR",
@@ -3850,7 +4170,9 @@
         "timestamp": 1796142577,
         "date": "2026-12-01 16:29 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BRU:UCB": {
       "country": "벨기에",
@@ -3861,7 +4183,7 @@
       "file": "9db3af8f295d75b4180062ae.json",
       "name": "UCB",
       "symbol": "UCB.BR",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:10+00:00",
       "quoteTime": 1796142918,
       "currency": "EUR",
@@ -3873,7 +4195,9 @@
         "timestamp": 1796142918,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LIS:JMT": {
       "country": "포르투갈",
@@ -3884,7 +4208,7 @@
       "file": "fd5c693da83fa7c2afcb1f0e.json",
       "name": "제로니모마르틴스",
       "symbol": "JMT.LS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:11+00:00",
       "quoteTime": 1796142904,
       "currency": "EUR",
@@ -3896,7 +4220,9 @@
         "timestamp": 1796142904,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "VIE:EBS": {
       "country": "오스트리아",
@@ -3907,7 +4233,7 @@
       "file": "705852bf81de3d38b161959c.json",
       "name": "에르스테그룹",
       "symbol": "EBS.VI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:11+00:00",
       "quoteTime": 1796143134,
       "currency": "EUR",
@@ -3919,7 +4245,9 @@
         "timestamp": 1796143134,
         "date": "2026-12-01 16:38 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "WSE:DNP": {
       "country": "폴란드",
@@ -3930,7 +4258,7 @@
       "file": "2eed4e340d363f0b0ff45c2a.json",
       "name": "디노폴스카",
       "symbol": "DNP.WA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:12+00:00",
       "quoteTime": 1796140896,
       "currency": "PLN",
@@ -3942,7 +4270,9 @@
         "timestamp": 1796140896,
         "date": "2026-12-01 16:01 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "ATH:ETE": {
       "country": "그리스",
@@ -3953,7 +4283,7 @@
       "file": "6002e0b28914d0015a20fc4d.json",
       "name": "그리스국립은행",
       "symbol": "ETE.AT",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:12+00:00",
       "quoteTime": 1796138114,
       "currency": "EUR",
@@ -3965,7 +4295,9 @@
         "timestamp": 1796138114,
         "date": "2026-12-01 15:15 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SSE:601288": {
       "country": "중국",
@@ -3976,7 +4308,7 @@
       "file": "34ad7a0c806cd8116a69c92d.json",
       "name": "중국농업은행",
       "symbol": "601288.SS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:13+00:00",
       "quoteTime": 1796108400,
       "currency": "CNY",
@@ -3988,7 +4320,9 @@
         "timestamp": 1796108400,
         "date": "2026-12-01 07:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TWSE:2454": {
       "country": "대만",
@@ -3999,7 +4333,7 @@
       "file": "da1d7f50266cd63e0e17424b.json",
       "name": "미디어텍",
       "symbol": "2454.TW",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:13+00:00",
       "quoteTime": 1796103003,
       "currency": "TWD",
@@ -4011,7 +4345,9 @@
         "timestamp": 1796103003,
         "date": "2026-12-01 05:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NSE:HDFCBANK": {
       "country": "인도",
@@ -4022,7 +4358,7 @@
       "file": "18fd0ffba28adbf3f751f77b.json",
       "name": "HDFC은행",
       "symbol": "HDFCBANK.NS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:14+00:00",
       "quoteTime": 1796119085,
       "currency": "INR",
@@ -4034,7 +4370,9 @@
         "timestamp": 1796119085,
         "date": "2026-12-01 09:58 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SGX:U11": {
       "country": "싱가포르",
@@ -4045,7 +4383,7 @@
       "file": "96fb3caf126dd41da443ce99.json",
       "name": "UOB은행",
       "symbol": "U11.SI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:14+00:00",
       "quoteTime": 1796115850,
       "currency": "SGD",
@@ -4057,7 +4395,9 @@
         "timestamp": 1796115850,
         "date": "2026-12-01 09:04 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "MYX:5347": {
       "country": "말레이시아",
@@ -4068,7 +4408,7 @@
       "file": "34749fda46f42c6f652c015f.json",
       "name": "테나가나시오날",
       "symbol": "5347.KL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:15+00:00",
       "quoteTime": 1796115303,
       "currency": "MYR",
@@ -4080,7 +4420,9 @@
         "timestamp": 1796115303,
         "date": "2026-12-01 08:55 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "IDX:TLKM": {
       "country": "인도네시아",
@@ -4091,7 +4433,7 @@
       "file": "2ed600971251f4d9b010956d.json",
       "name": "텔콤인도네시아",
       "symbol": "TLKM.JK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:15+00:00",
       "quoteTime": 1796116485,
       "currency": "IDR",
@@ -4103,7 +4445,9 @@
         "timestamp": 1796116485,
         "date": "2026-12-01 09:14 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SET:CPALL": {
       "country": "태국",
@@ -4114,7 +4458,7 @@
       "file": "55898e74a5e4cf8cdd069246.json",
       "name": "CP올",
       "symbol": "CPALL.BK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:16+00:00",
       "quoteTime": 1796117902,
       "currency": "THB",
@@ -4126,7 +4470,9 @@
         "timestamp": 1796117902,
         "date": "2026-12-01 09:38 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "ASX:CSL": {
       "country": "호주",
@@ -4137,7 +4483,7 @@
       "file": "9cb64ff345c728ea45f4d9cd.json",
       "name": "CSL",
       "symbol": "CSL.AX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:16+00:00",
       "quoteTime": 1796101820,
       "currency": "AUD",
@@ -4149,7 +4495,9 @@
         "timestamp": 1796101820,
         "date": "2026-12-01 05:10 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NZX:SPK": {
       "country": "뉴질랜드",
@@ -4160,7 +4508,7 @@
       "file": "e6371aa6fca8468bdb9a016d.json",
       "name": "스파크뉴질랜드",
       "symbol": "SPK.NZ",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:17+00:00",
       "quoteTime": 1796097574,
       "currency": "NZD",
@@ -4172,7 +4520,9 @@
         "timestamp": 1796097574,
         "date": "2026-12-01 03:59 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSX:TD": {
       "country": "캐나다",
@@ -4183,7 +4533,7 @@
       "file": "fe050ededdd8a711f05fa44b.json",
       "name": "토론토도미니언은행",
       "symbol": "TD.TO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:17+00:00",
       "quoteTime": 1796153593,
       "currency": "CAD",
@@ -4195,7 +4545,9 @@
         "timestamp": 1796153593,
         "date": "2026-12-01 19:33 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BMV:GFNORTEO": {
       "country": "멕시코",
@@ -4206,7 +4558,7 @@
       "file": "172a99bc1002adfaa6a4530f.json",
       "name": "바노르테",
       "symbol": "GFNORTEO.MX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:18+00:00",
       "quoteTime": 1796152397,
       "currency": "MXN",
@@ -4218,7 +4570,9 @@
         "timestamp": 1796152397,
         "date": "2026-12-01 19:13 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BMFBOVESPA:ITUB4": {
       "country": "브라질",
@@ -4229,7 +4583,7 @@
       "file": "f9825a233e945f78e9711aa9.json",
       "name": "이타우우니방쿠",
       "symbol": "ITUB4.SA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:18+00:00",
       "quoteTime": 1796152696,
       "currency": "BRL",
@@ -4241,7 +4595,9 @@
         "timestamp": 1796152696,
         "date": "2026-12-01 19:18 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BYMA:PAMP": {
       "country": "아르헨티나",
@@ -4252,7 +4608,7 @@
       "file": "fa444c23bf16b24f6321cd1e.json",
       "name": "팜파에네르히아",
       "symbol": "PAMP.BA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:19+00:00",
       "quoteTime": 1796152394,
       "currency": "ARS",
@@ -4264,7 +4620,9 @@
         "timestamp": 1796152394,
         "date": "2026-12-01 19:13 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SGO:FALABELLA": {
       "country": "칠레",
@@ -4275,7 +4633,7 @@
       "file": "fedd6a978b9a524270736bf9.json",
       "name": "팔라벨라",
       "symbol": "FALABELLA.SN",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:19+00:00",
       "quoteTime": 1796150990,
       "currency": "CLP",
@@ -4287,7 +4645,9 @@
         "timestamp": 1796150990,
         "date": "2026-12-01 18:49 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TADAWUL:2010": {
       "country": "사우디아라비아",
@@ -4298,7 +4658,7 @@
       "file": "c703bb2e8dafe08b337038e6.json",
       "name": "SABIC",
       "symbol": "2010.SR",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:20+00:00",
       "quoteTime": 1796127585,
       "currency": "SAR",
@@ -4310,7 +4670,9 @@
         "timestamp": 1796127585,
         "date": "2026-12-01 12:19 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "DFM:DIB": {
       "country": "아랍에미리트",
@@ -4321,7 +4683,7 @@
       "file": "4fad2bf0d9d6e5c2df2f2a87.json",
       "name": "두바이이슬람은행",
       "symbol": "DIB.AE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:20+00:00",
       "quoteTime": 1796122588,
       "currency": "AED",
@@ -4333,7 +4695,9 @@
         "timestamp": 1796122588,
         "date": "2026-12-01 10:56 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "QSE:QIBK": {
       "country": "카타르",
@@ -4344,7 +4708,7 @@
       "file": "e00746524af3cea236e74faf.json",
       "name": "카타르이슬람은행",
       "symbol": "QIBK.QA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:20+00:00",
       "quoteTime": 1796120081,
       "currency": "QAR",
@@ -4356,7 +4720,9 @@
         "timestamp": 1796120081,
         "date": "2026-12-01 10:14 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TASE:NICE": {
       "country": "이스라엘",
@@ -4367,7 +4733,7 @@
       "file": "ecc2bcf34a8be2364842085e.json",
       "name": "나이스",
       "symbol": "NICE.TA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:21+00:00",
       "quoteTime": 1796138856,
       "currency": "ILA",
@@ -4379,7 +4745,9 @@
         "timestamp": 1796138856,
         "date": "2026-12-01 15:27 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BIST:ASELS": {
       "country": "튀르키예",
@@ -4390,7 +4758,7 @@
       "file": "a10d7b2c26257c51580d5f1e.json",
       "name": "아셀산",
       "symbol": "ASELS.IS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:21+00:00",
       "quoteTime": 1796137783,
       "currency": "TRY",
@@ -4402,7 +4770,9 @@
         "timestamp": 1796137783,
         "date": "2026-12-01 15:09 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "JSE:SBK": {
       "country": "남아프리카공화국",
@@ -4413,7 +4783,7 @@
       "file": "dc1983e90e5be6db92580134.json",
       "name": "스탠다드은행",
       "symbol": "SBK.JO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:22+00:00",
       "quoteTime": 1796137212,
       "currency": "ZAc",
@@ -4425,7 +4795,9 @@
         "timestamp": 1796137212,
         "date": "2026-12-01 15:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "EGX:ETEL": {
       "country": "이집트",
@@ -4436,7 +4808,7 @@
       "file": "194a62f6dd8413a50be32f61.json",
       "name": "텔레콤이집트",
       "symbol": "ETEL.CA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:22+00:00",
       "quoteTime": 1721764800,
       "currency": "EGP",
@@ -4448,7 +4820,9 @@
         "timestamp": 1721764800,
         "date": "2024-07-23 20:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:GOOGL": {
       "country": "미국",
@@ -4459,7 +4833,7 @@
       "file": "a7f76a2ac082be327e680540.json",
       "name": "알파벳",
       "symbol": "GOOGL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:23+00:00",
       "quoteTime": 1796153601,
       "currency": "USD",
@@ -4471,7 +4845,9 @@
         "timestamp": 1796153601,
         "date": "2026-12-01 19:33 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:035420": {
       "country": "한국",
@@ -4482,7 +4858,7 @@
       "file": "1e59a9e9af80a12b834d9806.json",
       "name": "NAVER",
       "symbol": "035420.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:23+00:00",
       "quoteTime": 1796106601,
       "currency": "KRW",
@@ -4494,7 +4870,9 @@
         "timestamp": 1796106601,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:8035": {
       "country": "일본",
@@ -4505,7 +4883,7 @@
       "file": "6921327bf5b68744a43e1a8d.json",
       "name": "도쿄일렉트론",
       "symbol": "8035.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:24+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -4517,7 +4895,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LSE:ULVR": {
       "country": "영국",
@@ -4528,7 +4908,7 @@
       "file": "68ebd61618adf3775516bc16.json",
       "name": "유니레버",
       "symbol": "ULVR.L",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:24+00:00",
       "quoteTime": 1796144331,
       "currency": "GBp",
@@ -4540,7 +4920,9 @@
         "timestamp": 1796144331,
         "date": "2026-12-01 16:58 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "XETR:DTE": {
       "country": "독일",
@@ -4551,7 +4933,7 @@
       "file": "3a35bbdc392d88042d2673f2.json",
       "name": "도이체텔레콤",
       "symbol": "DTE.DE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:25+00:00",
       "quoteTime": 1796142928,
       "currency": "EUR",
@@ -4563,7 +4945,9 @@
         "timestamp": 1796142928,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "PAR:SU": {
       "country": "프랑스",
@@ -4574,7 +4958,7 @@
       "file": "607862bc0388a579e688b2d7.json",
       "name": "슈나이더일렉트릭",
       "symbol": "SU.PA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:25+00:00",
       "quoteTime": 1796143011,
       "currency": "EUR",
@@ -4586,7 +4970,9 @@
         "timestamp": 1796143011,
         "date": "2026-12-01 16:36 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "AMS:PRX": {
       "country": "네덜란드",
@@ -4597,7 +4983,7 @@
       "file": "db9598273aa02dc9bd728256.json",
       "name": "프로서스",
       "symbol": "PRX.AS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:26+00:00",
       "quoteTime": 1796142902,
       "currency": "EUR",
@@ -4609,7 +4995,9 @@
         "timestamp": 1796142902,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SIX:UBSG": {
       "country": "스위스",
@@ -4620,7 +5008,7 @@
       "file": "9b8d6228a60e9e1eb7a7af28.json",
       "name": "UBS",
       "symbol": "UBSG.SW",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:26+00:00",
       "quoteTime": 1796142618,
       "currency": "CHF",
@@ -4632,7 +5020,9 @@
         "timestamp": 1796142618,
         "date": "2026-12-01 16:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "MIL:UCG": {
       "country": "이탈리아",
@@ -4643,7 +5033,7 @@
       "file": "27dbbd500d1b60a1f85ca8e0.json",
       "name": "유니크레디트",
       "symbol": "UCG.MI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:27+00:00",
       "quoteTime": 1796143070,
       "currency": "EUR",
@@ -4655,7 +5045,9 @@
         "timestamp": 1796143070,
         "date": "2026-12-01 16:37 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BME:ITX": {
       "country": "스페인",
@@ -4666,7 +5058,7 @@
       "file": "3aeb01c05b3b629df8164812.json",
       "name": "인디텍스",
       "symbol": "ITX.MC",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:27+00:00",
       "quoteTime": 1796143371,
       "currency": "EUR",
@@ -4678,7 +5070,9 @@
         "timestamp": 1796143371,
         "date": "2026-12-01 16:42 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "STO:INVE-B": {
       "country": "스웨덴",
@@ -4689,7 +5083,7 @@
       "file": "9b8807a4549f0defe190efca.json",
       "name": "인베스토르",
       "symbol": "INVE-B.ST",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:28+00:00",
       "quoteTime": 1796142590,
       "currency": "SEK",
@@ -4701,7 +5095,9 @@
         "timestamp": 1796142590,
         "date": "2026-12-01 16:29 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "OSL:ORK": {
       "country": "노르웨이",
@@ -4712,7 +5108,7 @@
       "file": "5a35e1403557f5c564f6a45b.json",
       "name": "오르클라",
       "symbol": "ORK.OL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:28+00:00",
       "quoteTime": 1796138781,
       "currency": "NOK",
@@ -4724,7 +5120,9 @@
         "timestamp": 1796138781,
         "date": "2026-12-01 15:26 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HKEX:1299": {
       "country": "홍콩",
@@ -4735,7 +5133,7 @@
       "file": "eb272c992e58c9a8b9599fea.json",
       "name": "AIA그룹",
       "symbol": "1299.HK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:29+00:00",
       "quoteTime": 1796112496,
       "currency": "HKD",
@@ -4747,7 +5145,9 @@
         "timestamp": 1796112496,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SSE:601857": {
       "country": "중국",
@@ -4758,7 +5158,7 @@
       "file": "a3fd89195dc5c736a09ea5af.json",
       "name": "페트로차이나",
       "symbol": "601857.SS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:29+00:00",
       "quoteTime": 1796108400,
       "currency": "CNY",
@@ -4770,7 +5170,9 @@
         "timestamp": 1796108400,
         "date": "2026-12-01 07:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TWSE:2308": {
       "country": "대만",
@@ -4781,7 +5183,7 @@
       "file": "9a999e74c63839617636167c.json",
       "name": "델타전자",
       "symbol": "2308.TW",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:30+00:00",
       "quoteTime": 1796103005,
       "currency": "TWD",
@@ -4793,7 +5195,9 @@
         "timestamp": 1796103005,
         "date": "2026-12-01 05:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NSE:ICICIBANK": {
       "country": "인도",
@@ -4804,7 +5208,7 @@
       "file": "cf50ebceea2d3bb3e1ac7e6e.json",
       "name": "ICICI은행",
       "symbol": "ICICIBANK.NS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:30+00:00",
       "quoteTime": 1796119085,
       "currency": "INR",
@@ -4816,7 +5220,9 @@
         "timestamp": 1796119085,
         "date": "2026-12-01 09:58 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SGX:Z74": {
       "country": "싱가포르",
@@ -4827,7 +5233,7 @@
       "file": "b6d25e27e4e783cf06043854.json",
       "name": "싱텔",
       "symbol": "Z74.SI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:31+00:00",
       "quoteTime": 1796116442,
       "currency": "SGD",
@@ -4839,7 +5245,9 @@
         "timestamp": 1796116442,
         "date": "2026-12-01 09:14 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "IDX:ASII": {
       "country": "인도네시아",
@@ -4850,7 +5258,7 @@
       "file": "a27769d4021a364d356871ad.json",
       "name": "아스트라인터내셔널",
       "symbol": "ASII.JK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:31+00:00",
       "quoteTime": 1796116388,
       "currency": "IDR",
@@ -4862,7 +5270,9 @@
         "timestamp": 1796116388,
         "date": "2026-12-01 09:13 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SET:ADVANC": {
       "country": "태국",
@@ -4873,7 +5283,7 @@
       "file": "8e0f0a977f01ac9067aeb9cb.json",
       "name": "어드밴스드인포서비스",
       "symbol": "ADVANC.BK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:32+00:00",
       "quoteTime": 1796117902,
       "currency": "THB",
@@ -4885,7 +5295,9 @@
         "timestamp": 1796117902,
         "date": "2026-12-01 09:38 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "ASX:NAB": {
       "country": "호주",
@@ -4896,7 +5308,7 @@
       "file": "826d5ddde4fa001fd643c475.json",
       "name": "내셔널오스트레일리아은행",
       "symbol": "NAB.AX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:32+00:00",
       "quoteTime": 1796102108,
       "currency": "AUD",
@@ -4908,7 +5320,9 @@
         "timestamp": 1796102108,
         "date": "2026-12-01 05:15 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSX:ENB": {
       "country": "캐나다",
@@ -4919,7 +5333,7 @@
       "file": "65db604b074452f84d3f2d14.json",
       "name": "엔브리지",
       "symbol": "ENB.TO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:33+00:00",
       "quoteTime": 1796153596,
       "currency": "CAD",
@@ -4931,7 +5345,9 @@
         "timestamp": 1796153596,
         "date": "2026-12-01 19:33 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BMFBOVESPA:WEGE3": {
       "country": "브라질",
@@ -4942,7 +5358,7 @@
       "file": "00de3b1fc5e766341ccd78dc.json",
       "name": "WEG",
       "symbol": "WEGE3.SA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:33+00:00",
       "quoteTime": 1796152707,
       "currency": "BRL",
@@ -4954,7 +5370,9 @@
         "timestamp": 1796152707,
         "date": "2026-12-01 19:18 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TADAWUL:1180": {
       "country": "사우디아라비아",
@@ -4965,7 +5383,7 @@
       "file": "962e3e7d7175b62ba4f0b90f.json",
       "name": "사우디내셔널은행",
       "symbol": "1180.SR",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:34+00:00",
       "quoteTime": 1796127211,
       "currency": "SAR",
@@ -4977,7 +5395,9 @@
         "timestamp": 1796127211,
         "date": "2026-12-01 12:13 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BIST:GARAN": {
       "country": "튀르키예",
@@ -4988,7 +5408,7 @@
       "file": "2028553b71de9f553bd75c25.json",
       "name": "가란티BBVA",
       "symbol": "GARAN.IS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:34+00:00",
       "quoteTime": 1796137793,
       "currency": "TRY",
@@ -5000,7 +5420,9 @@
         "timestamp": 1796137793,
         "date": "2026-12-01 15:09 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "JSE:MTN": {
       "country": "남아프리카공화국",
@@ -5011,7 +5433,7 @@
       "file": "899cbe95e0927432eca545d9.json",
       "name": "MTN그룹",
       "symbol": "MTN.JO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:35+00:00",
       "quoteTime": 1796137337,
       "currency": "ZAc",
@@ -5023,7 +5445,9 @@
         "timestamp": 1796137337,
         "date": "2026-12-01 15:02 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:AMZN": {
       "country": "미국",
@@ -5034,7 +5458,7 @@
       "file": "5c550e5ea99c2385999d357c.json",
       "name": "아마존",
       "symbol": "AMZN",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:35+00:00",
       "quoteTime": 1796153613,
       "currency": "USD",
@@ -5046,7 +5470,9 @@
         "timestamp": 1796153613,
         "date": "2026-12-01 19:33 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:035720": {
       "country": "한국",
@@ -5057,7 +5483,7 @@
       "file": "23226142a557756e3dd67727.json",
       "name": "카카오",
       "symbol": "035720.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:36+00:00",
       "quoteTime": 1796106606,
       "currency": "KRW",
@@ -5069,7 +5495,9 @@
         "timestamp": 1796106606,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LSE:BP": {
       "country": "영국",
@@ -5080,7 +5508,7 @@
       "file": "a144133e4753a75185d8c51e.json",
       "name": "BP",
       "symbol": "BP.L",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:36+00:00",
       "quoteTime": 1796145300,
       "currency": "GBp",
@@ -5092,7 +5520,9 @@
         "timestamp": 1796145300,
         "date": "2026-12-01 17:15 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "XETR:MBG": {
       "country": "독일",
@@ -5103,7 +5533,7 @@
       "file": "bb765f9c1e577707330af978.json",
       "name": "메르세데스벤츠",
       "symbol": "MBG.DE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:37+00:00",
       "quoteTime": 1796142918,
       "currency": "EUR",
@@ -5115,7 +5545,9 @@
         "timestamp": 1796142918,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "PAR:TTE": {
       "country": "프랑스",
@@ -5126,7 +5558,7 @@
       "file": "a5d8a5758cd9bf7409aadc2b.json",
       "name": "토탈에너지",
       "symbol": "TTE.PA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:37+00:00",
       "quoteTime": 1796143082,
       "currency": "EUR",
@@ -5138,7 +5570,9 @@
         "timestamp": 1796143082,
         "date": "2026-12-01 16:38 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "AMS:HEIA": {
       "country": "네덜란드",
@@ -5149,7 +5583,7 @@
       "file": "78811dc2900e56e5b279369a.json",
       "name": "하이네켄",
       "symbol": "HEIA.AS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:38+00:00",
       "quoteTime": 1796143158,
       "currency": "EUR",
@@ -5161,7 +5595,9 @@
         "timestamp": 1796143158,
         "date": "2026-12-01 16:39 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SIX:ABBN": {
       "country": "스위스",
@@ -5172,7 +5608,7 @@
       "file": "b5746c4a6dbc580aff083237.json",
       "name": "ABB",
       "symbol": "ABBN.SW",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:38+00:00",
       "quoteTime": 1796142618,
       "currency": "CHF",
@@ -5184,7 +5620,9 @@
         "timestamp": 1796142618,
         "date": "2026-12-01 16:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "MIL:RACE": {
       "country": "이탈리아",
@@ -5195,7 +5633,7 @@
       "file": "6298c6a4e6ffbfe50e20ef0a.json",
       "name": "페라리",
       "symbol": "RACE.MI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:39+00:00",
       "quoteTime": 1796142921,
       "currency": "EUR",
@@ -5207,7 +5645,9 @@
         "timestamp": 1796142921,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BME:REP": {
       "country": "스페인",
@@ -5218,7 +5658,7 @@
       "file": "82fd2f1152c674167b18039e.json",
       "name": "렙솔",
       "symbol": "REP.MC",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:39+00:00",
       "quoteTime": 1796142928,
       "currency": "EUR",
@@ -5230,7 +5670,9 @@
         "timestamp": 1796142928,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "STO:SEB-A": {
       "country": "스웨덴",
@@ -5241,7 +5683,7 @@
       "file": "e7d1cd5284f2e351760903b8.json",
       "name": "SEB",
       "symbol": "SEB-A.ST",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:40+00:00",
       "quoteTime": 1796142585,
       "currency": "SEK",
@@ -5253,7 +5695,9 @@
         "timestamp": 1796142585,
         "date": "2026-12-01 16:29 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:8306": {
       "country": "일본",
@@ -5264,7 +5708,7 @@
       "file": "ad902846f77094a63dd2845b.json",
       "name": "미쓰비시UFJ금융",
       "symbol": "8306.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:40+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -5276,7 +5720,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HKEX:0005": {
       "country": "홍콩",
@@ -5287,7 +5733,7 @@
       "file": "e772a55fb3e305a43c6efec9.json",
       "name": "HSBC 홍콩",
       "symbol": "0005.HK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:41+00:00",
       "quoteTime": 1796112496,
       "currency": "HKD",
@@ -5299,7 +5745,9 @@
         "timestamp": 1796112496,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SSE:600036": {
       "country": "중국",
@@ -5310,7 +5758,7 @@
       "file": "192bfde58399d457ccd0676a.json",
       "name": "초상은행",
       "symbol": "600036.SS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:41+00:00",
       "quoteTime": 1796108402,
       "currency": "CNY",
@@ -5322,7 +5770,9 @@
         "timestamp": 1796108402,
         "date": "2026-12-01 07:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TWSE:2881": {
       "country": "대만",
@@ -5333,7 +5783,7 @@
       "file": "7b01750583099eb88e3cad7c.json",
       "name": "푸본금융",
       "symbol": "2881.TW",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:42+00:00",
       "quoteTime": 1796103015,
       "currency": "TWD",
@@ -5345,7 +5795,9 @@
         "timestamp": 1796103015,
         "date": "2026-12-01 05:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NSE:INFY": {
       "country": "인도",
@@ -5356,7 +5808,7 @@
       "file": "ed20194cc170bf7f8bb1daae.json",
       "name": "인포시스",
       "symbol": "INFY.NS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:42+00:00",
       "quoteTime": 1796119092,
       "currency": "INR",
@@ -5368,7 +5820,9 @@
         "timestamp": 1796119092,
         "date": "2026-12-01 09:58 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "ASX:WBC": {
       "country": "호주",
@@ -5379,7 +5833,7 @@
       "file": "fe35f112d435a2859f6a012a.json",
       "name": "웨스트팩",
       "symbol": "WBC.AX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:43+00:00",
       "quoteTime": 1796101818,
       "currency": "AUD",
@@ -5391,7 +5845,9 @@
         "timestamp": 1796101818,
         "date": "2026-12-01 05:10 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSX:CNR": {
       "country": "캐나다",
@@ -5402,7 +5858,7 @@
       "file": "b774f985dc14ef445a941c27.json",
       "name": "캐나다내셔널철도",
       "symbol": "CNR.TO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:43+00:00",
       "quoteTime": 1796153579,
       "currency": "CAD",
@@ -5414,7 +5870,9 @@
         "timestamp": 1796153579,
         "date": "2026-12-01 19:32 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BMFBOVESPA:ABEV3": {
       "country": "브라질",
@@ -5425,7 +5883,7 @@
       "file": "72ed80abd91ed537f8e56e27.json",
       "name": "암베브",
       "symbol": "ABEV3.SA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:44+00:00",
       "quoteTime": 1796152718,
       "currency": "BRL",
@@ -5437,7 +5895,9 @@
         "timestamp": 1796152718,
         "date": "2026-12-01 19:18 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TADAWUL:7010": {
       "country": "사우디아라비아",
@@ -5448,7 +5908,7 @@
       "file": "ba8c06f1989f5a82a37da333.json",
       "name": "사우디텔레콤",
       "symbol": "7010.SR",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:44+00:00",
       "quoteTime": 1796127599,
       "currency": "SAR",
@@ -5460,7 +5920,9 @@
         "timestamp": 1796127599,
         "date": "2026-12-01 12:19 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "JSE:AGL": {
       "country": "남아프리카공화국",
@@ -5471,7 +5933,7 @@
       "file": "d0bf6eeb2f1d6369b1a4101a.json",
       "name": "앵글로아메리칸",
       "symbol": "AGL.JO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:45+00:00",
       "quoteTime": 1796137366,
       "currency": "ZAc",
@@ -5483,7 +5945,9 @@
         "timestamp": 1796137366,
         "date": "2026-12-01 15:02 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:META": {
       "country": "미국",
@@ -5494,7 +5958,7 @@
       "file": "ec9a1c9db1dc5ea85a41e292.json",
       "name": "메타 플랫폼스",
       "symbol": "META",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:45+00:00",
       "quoteTime": 1796153622,
       "currency": "USD",
@@ -5506,7 +5970,9 @@
         "timestamp": 1796153622,
         "date": "2026-12-01 19:33 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:373220": {
       "country": "한국",
@@ -5517,7 +5983,7 @@
       "file": "308b92ad9af5403cffbc5b76.json",
       "name": "LG에너지솔루션",
       "symbol": "373220.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:45+00:00",
       "quoteTime": 1796106629,
       "currency": "KRW",
@@ -5529,7 +5995,9 @@
         "timestamp": 1796106629,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LSE:GSK": {
       "country": "영국",
@@ -5540,7 +6008,7 @@
       "file": "8b23f98d63ace5dbab66722e.json",
       "name": "GSK",
       "symbol": "GSK.L",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:46+00:00",
       "quoteTime": 1796148584,
       "currency": "GBp",
@@ -5552,7 +6020,9 @@
         "timestamp": 1796148584,
         "date": "2026-12-01 18:09 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "XETR:BMW": {
       "country": "독일",
@@ -5563,7 +6033,7 @@
       "file": "55c8812b32da7148fbc619e7.json",
       "name": "BMW",
       "symbol": "BMW.DE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:46+00:00",
       "quoteTime": 1796142924,
       "currency": "EUR",
@@ -5575,7 +6045,9 @@
         "timestamp": 1796142924,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "PAR:SAN": {
       "country": "프랑스",
@@ -5586,7 +6058,7 @@
       "file": "4f548436cebcdb3308072ba6.json",
       "name": "사노피",
       "symbol": "SAN.PA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:47+00:00",
       "quoteTime": 1796143190,
       "currency": "EUR",
@@ -5598,7 +6070,9 @@
         "timestamp": 1796143190,
         "date": "2026-12-01 16:39 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "AMS:ASM": {
       "country": "네덜란드",
@@ -5609,7 +6083,7 @@
       "file": "aa0bcb970f6bfd354e8a0b3d.json",
       "name": "ASM인터내셔널",
       "symbol": "ASM.AS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:47+00:00",
       "quoteTime": 1796143163,
       "currency": "EUR",
@@ -5621,7 +6095,9 @@
         "timestamp": 1796143163,
         "date": "2026-12-01 16:39 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SIX:ZURN": {
       "country": "스위스",
@@ -5632,7 +6108,7 @@
       "file": "962fb42e42c7f3f1042b8514.json",
       "name": "취리히보험",
       "symbol": "ZURN.SW",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:48+00:00",
       "quoteTime": 1796142618,
       "currency": "CHF",
@@ -5644,7 +6120,9 @@
         "timestamp": 1796142618,
         "date": "2026-12-01 16:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "MIL:LDO": {
       "country": "이탈리아",
@@ -5655,7 +6133,7 @@
       "file": "ca4334c219cefd7f4a465b11.json",
       "name": "레오나르도",
       "symbol": "LDO.MI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:48+00:00",
       "quoteTime": 1796142929,
       "currency": "EUR",
@@ -5667,7 +6145,9 @@
         "timestamp": 1796142929,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "BME:AMS": {
       "country": "스페인",
@@ -5678,7 +6158,7 @@
       "file": "33dfb970ed9024de83f7aede.json",
       "name": "아마데우스IT",
       "symbol": "AMS.MC",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:49+00:00",
       "quoteTime": 1796142928,
       "currency": "EUR",
@@ -5690,7 +6170,9 @@
         "timestamp": 1796142928,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:9432": {
       "country": "일본",
@@ -5701,7 +6183,7 @@
       "file": "4a16904c94ce26cd7d658383.json",
       "name": "NTT",
       "symbol": "9432.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:49+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -5713,7 +6195,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HKEX:0388": {
       "country": "홍콩",
@@ -5724,7 +6208,7 @@
       "file": "fa3a676f19135013c79c0b37.json",
       "name": "홍콩거래소",
       "symbol": "0388.HK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:50+00:00",
       "quoteTime": 1796112496,
       "currency": "HKD",
@@ -5736,7 +6220,9 @@
         "timestamp": 1796112496,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SSE:601318": {
       "country": "중국",
@@ -5747,7 +6233,7 @@
       "file": "6952e7b10a1bfcab53b8cd9c.json",
       "name": "중국핑안",
       "symbol": "601318.SS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:50+00:00",
       "quoteTime": 1796108400,
       "currency": "CNY",
@@ -5759,7 +6245,9 @@
         "timestamp": 1796108400,
         "date": "2026-12-01 07:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NSE:BHARTIARTL": {
       "country": "인도",
@@ -5770,7 +6258,7 @@
       "file": "196fd1ccad38998cd492661d.json",
       "name": "바르티에어텔",
       "symbol": "BHARTIARTL.NS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:51+00:00",
       "quoteTime": 1796119092,
       "currency": "INR",
@@ -5782,7 +6270,9 @@
         "timestamp": 1796119092,
         "date": "2026-12-01 09:58 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "ASX:WES": {
       "country": "호주",
@@ -5793,7 +6283,7 @@
       "file": "80ff5c457f354bf2db1d83b9.json",
       "name": "웨스파머스",
       "symbol": "WES.AX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:51+00:00",
       "quoteTime": 1796101820,
       "currency": "AUD",
@@ -5805,7 +6295,9 @@
         "timestamp": 1796101820,
         "date": "2026-12-01 05:10 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSX:BAM": {
       "country": "캐나다",
@@ -5816,7 +6308,7 @@
       "file": "95c207af36fbaa5b36c39af8.json",
       "name": "브룩필드자산운용",
       "symbol": "BAM.TO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:52+00:00",
       "quoteTime": 1796153613,
       "currency": "CAD",
@@ -5828,7 +6320,9 @@
         "timestamp": 1796153613,
         "date": "2026-12-01 19:33 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:TSLA": {
       "country": "미국",
@@ -5839,7 +6333,7 @@
       "file": "e2230ab283cf46d3e3b6cfcc.json",
       "name": "테슬라",
       "symbol": "TSLA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:52+00:00",
       "quoteTime": 1796153631,
       "currency": "USD",
@@ -5851,7 +6345,9 @@
         "timestamp": 1796153631,
         "date": "2026-12-01 19:33 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:105560": {
       "country": "한국",
@@ -5862,7 +6358,7 @@
       "file": "eec33d727e010095154ebea4.json",
       "name": "KB금융",
       "symbol": "105560.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:53+00:00",
       "quoteTime": 1796106626,
       "currency": "KRW",
@@ -5874,7 +6370,9 @@
         "timestamp": 1796106626,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LSE:REL": {
       "country": "영국",
@@ -5885,7 +6383,7 @@
       "file": "0e7b5057036e426da3f918b4.json",
       "name": "렐엑스",
       "symbol": "REL.L",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:53+00:00",
       "quoteTime": 1796142913,
       "currency": "GBp",
@@ -5897,7 +6395,9 @@
         "timestamp": 1796142913,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "XETR:BAS": {
       "country": "독일",
@@ -5908,7 +6408,7 @@
       "file": "f177df7b6a5a947066f17e4c.json",
       "name": "BASF",
       "symbol": "BAS.DE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:54+00:00",
       "quoteTime": 1796143006,
       "currency": "EUR",
@@ -5920,7 +6420,9 @@
         "timestamp": 1796143006,
         "date": "2026-12-01 16:36 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "PAR:BNP": {
       "country": "프랑스",
@@ -5931,7 +6433,7 @@
       "file": "c0ead8668188ff15a015e67e.json",
       "name": "BNP파리바",
       "symbol": "BNP.PA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:54+00:00",
       "quoteTime": 1796143144,
       "currency": "EUR",
@@ -5943,7 +6445,9 @@
         "timestamp": 1796143144,
         "date": "2026-12-01 16:39 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SIX:CFR": {
       "country": "스위스",
@@ -5954,7 +6458,7 @@
       "file": "13faf8964d67534f674b2641.json",
       "name": "리치몬트",
       "symbol": "CFR.SW",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:55+00:00",
       "quoteTime": 1796142618,
       "currency": "CHF",
@@ -5966,7 +6470,9 @@
         "timestamp": 1796142618,
         "date": "2026-12-01 16:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "MIL:G": {
       "country": "이탈리아",
@@ -5977,7 +6483,7 @@
       "file": "83d2231b0d85834358dd6729.json",
       "name": "제네랄리",
       "symbol": "G.MI",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:55+00:00",
       "quoteTime": 1796142908,
       "currency": "EUR",
@@ -5989,7 +6495,9 @@
         "timestamp": 1796142908,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:6501": {
       "country": "일본",
@@ -6000,7 +6508,7 @@
       "file": "29f74e8af4288cf3935db72d.json",
       "name": "히타치",
       "symbol": "6501.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:56+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -6012,7 +6520,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HKEX:0941": {
       "country": "홍콩",
@@ -6023,7 +6533,7 @@
       "file": "8cf7e0c747ece5027bfedb27.json",
       "name": "차이나모바일",
       "symbol": "0941.HK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:56+00:00",
       "quoteTime": 1796112496,
       "currency": "HKD",
@@ -6035,7 +6545,9 @@
         "timestamp": 1796112496,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SZSE:000858": {
       "country": "중국",
@@ -6046,7 +6558,7 @@
       "file": "73587ac503ffd72d333c5ac0.json",
       "name": "우량예",
       "symbol": "000858.SZ",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:56+00:00",
       "quoteTime": 1796108682,
       "currency": "CNY",
@@ -6058,7 +6570,9 @@
         "timestamp": 1796108682,
         "date": "2026-12-01 07:04 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NSE:ITC": {
       "country": "인도",
@@ -6069,7 +6583,7 @@
       "file": "276bc0fc80ff85d4d9985337.json",
       "name": "ITC",
       "symbol": "ITC.NS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:57+00:00",
       "quoteTime": 1796119092,
       "currency": "INR",
@@ -6081,7 +6595,9 @@
         "timestamp": 1796119092,
         "date": "2026-12-01 09:58 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "ASX:FMG": {
       "country": "호주",
@@ -6092,7 +6608,7 @@
       "file": "74892aad7295924cb119b7d4.json",
       "name": "포테스큐",
       "symbol": "FMG.AX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:57+00:00",
       "quoteTime": 1796102085,
       "currency": "AUD",
@@ -6104,7 +6620,9 @@
         "timestamp": 1796102085,
         "date": "2026-12-01 05:14 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSX:CNQ": {
       "country": "캐나다",
@@ -6115,7 +6633,7 @@
       "file": "28a83a3f828b9318fd2d7a89.json",
       "name": "캐나다내추럴리소시스",
       "symbol": "CNQ.TO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:58+00:00",
       "quoteTime": 1796153626,
       "currency": "CAD",
@@ -6127,7 +6645,9 @@
         "timestamp": 1796153626,
         "date": "2026-12-01 19:33 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:AVGO": {
       "country": "미국",
@@ -6138,7 +6658,7 @@
       "file": "afad23184119202b70e6f8cc.json",
       "name": "브로드컴",
       "symbol": "AVGO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:58+00:00",
       "quoteTime": 1796153637,
       "currency": "USD",
@@ -6150,7 +6670,9 @@
         "timestamp": 1796153637,
         "date": "2026-12-01 19:33 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:068270": {
       "country": "한국",
@@ -6161,7 +6683,7 @@
       "file": "c147b8c87bdf055e8a59070f.json",
       "name": "셀트리온",
       "symbol": "068270.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:59+00:00",
       "quoteTime": 1796106619,
       "currency": "KRW",
@@ -6173,7 +6695,9 @@
         "timestamp": 1796106619,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LSE:LSEG": {
       "country": "영국",
@@ -6184,7 +6708,7 @@
       "file": "2d6349a36e5f6898da844730.json",
       "name": "런던증권거래소그룹",
       "symbol": "LSEG.L",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:33:59+00:00",
       "quoteTime": 1796144414,
       "currency": "GBp",
@@ -6196,7 +6720,9 @@
         "timestamp": 1796144414,
         "date": "2026-12-01 17:00 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "XETR:RHM": {
       "country": "독일",
@@ -6207,7 +6733,7 @@
       "file": "92aa1dc9b52ec3a04aabdc6f.json",
       "name": "라인메탈",
       "symbol": "RHM.DE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:00+00:00",
       "quoteTime": 1796143017,
       "currency": "EUR",
@@ -6219,7 +6745,9 @@
         "timestamp": 1796143017,
         "date": "2026-12-01 16:36 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "PAR:SAF": {
       "country": "프랑스",
@@ -6230,7 +6758,7 @@
       "file": "6fb4d3d22fdc46dd6ce96ede.json",
       "name": "사프란",
       "symbol": "SAF.PA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:00+00:00",
       "quoteTime": 1796142912,
       "currency": "EUR",
@@ -6242,7 +6770,9 @@
         "timestamp": 1796142912,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:7974": {
       "country": "일본",
@@ -6253,7 +6783,7 @@
       "file": "e26c357fb877345305674641.json",
       "name": "닌텐도",
       "symbol": "7974.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:01+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -6265,7 +6795,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HKEX:3690": {
       "country": "홍콩",
@@ -6276,7 +6808,7 @@
       "file": "0f20989c1d42005896160b61.json",
       "name": "메이퇀",
       "symbol": "3690.HK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:01+00:00",
       "quoteTime": 1796112496,
       "currency": "HKD",
@@ -6288,7 +6820,9 @@
         "timestamp": 1796112496,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SZSE:300750": {
       "country": "중국",
@@ -6299,7 +6833,7 @@
       "file": "99000cdea79314675931de18.json",
       "name": "CATL",
       "symbol": "300750.SZ",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:02+00:00",
       "quoteTime": 1796108665,
       "currency": "CNY",
@@ -6311,7 +6845,9 @@
         "timestamp": 1796108665,
         "date": "2026-12-01 07:04 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NSE:LT": {
       "country": "인도",
@@ -6322,7 +6858,7 @@
       "file": "7d1e5b42f5001796639d9882.json",
       "name": "라르센앤드투브로",
       "symbol": "LT.NS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:02+00:00",
       "quoteTime": 1796119085,
       "currency": "INR",
@@ -6334,7 +6870,9 @@
         "timestamp": 1796119085,
         "date": "2026-12-01 09:58 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:TSM": {
       "country": "미국",
@@ -6345,7 +6883,7 @@
       "file": "b0bbf64d9ba57f593999413f.json",
       "name": "TSMC ADR",
       "symbol": "TSM",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:03+00:00",
       "quoteTime": 1796153642,
       "currency": "USD",
@@ -6357,7 +6895,9 @@
         "timestamp": 1796153642,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:000270": {
       "country": "한국",
@@ -6368,7 +6908,7 @@
       "file": "1297a0160021cd73de690fe4.json",
       "name": "기아",
       "symbol": "000270.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:03+00:00",
       "quoteTime": 1796106605,
       "currency": "KRW",
@@ -6380,7 +6920,9 @@
         "timestamp": 1796106605,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LSE:RIO": {
       "country": "영국",
@@ -6391,7 +6933,7 @@
       "file": "4a007d48fd184ff05c2ada43.json",
       "name": "리오틴토",
       "symbol": "RIO.L",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:04+00:00",
       "quoteTime": 1796143084,
       "currency": "GBp",
@@ -6403,7 +6945,9 @@
         "timestamp": 1796143084,
         "date": "2026-12-01 16:38 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "XETR:IFX": {
       "country": "독일",
@@ -6414,7 +6958,7 @@
       "file": "2304eb44cde6ff0a8d395b7d.json",
       "name": "인피니언",
       "symbol": "IFX.DE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:04+00:00",
       "quoteTime": 1796143012,
       "currency": "EUR",
@@ -6426,7 +6970,9 @@
         "timestamp": 1796143012,
         "date": "2026-12-01 16:36 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "PAR:AI": {
       "country": "프랑스",
@@ -6437,7 +6983,7 @@
       "file": "30156b1fecaaddec68339bd1.json",
       "name": "에어리퀴드",
       "symbol": "AI.PA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:05+00:00",
       "quoteTime": 1796142914,
       "currency": "EUR",
@@ -6449,7 +6995,9 @@
         "timestamp": 1796142914,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:6861": {
       "country": "일본",
@@ -6460,7 +7008,7 @@
       "file": "cc0bcc67ebed697e89cd1583.json",
       "name": "키엔스",
       "symbol": "6861.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:05+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -6472,7 +7020,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HKEX:1810": {
       "country": "홍콩",
@@ -6483,7 +7033,7 @@
       "file": "f590546ee5967b7a78906ab8.json",
       "name": "샤오미",
       "symbol": "1810.HK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:06+00:00",
       "quoteTime": 1796112496,
       "currency": "HKD",
@@ -6495,7 +7045,9 @@
         "timestamp": 1796112496,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SZSE:002594": {
       "country": "중국",
@@ -6506,7 +7058,7 @@
       "file": "a627932a9bc08ee683bfb8c6.json",
       "name": "BYD A주",
       "symbol": "002594.SZ",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:06+00:00",
       "quoteTime": 1796108682,
       "currency": "CNY",
@@ -6518,7 +7070,9 @@
         "timestamp": 1796108682,
         "date": "2026-12-01 07:04 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:BRK.B": {
       "country": "미국",
@@ -6529,7 +7083,7 @@
       "file": "a351f851411662d4ec846e92.json",
       "name": "버크셔 해서웨이 B",
       "symbol": "BRK-B",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:07+00:00",
       "quoteTime": 1796153644,
       "currency": "USD",
@@ -6541,7 +7095,9 @@
         "timestamp": 1796153644,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:207940": {
       "country": "한국",
@@ -6552,7 +7108,7 @@
       "file": "6017928c1735fffcafb121b1.json",
       "name": "삼성바이오로직스",
       "symbol": "207940.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:07+00:00",
       "quoteTime": 1796106617,
       "currency": "KRW",
@@ -6564,7 +7120,9 @@
         "timestamp": 1796106617,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "LSE:NG": {
       "country": "영국",
@@ -6575,7 +7133,7 @@
       "file": "668980d5a1bca9bb250ce21e.json",
       "name": "내셔널그리드",
       "symbol": "NG.L",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:08+00:00",
       "quoteTime": 1796144331,
       "currency": "GBp",
@@ -6587,7 +7145,9 @@
         "timestamp": 1796144331,
         "date": "2026-12-01 16:58 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "XETR:DB1": {
       "country": "독일",
@@ -6598,7 +7158,7 @@
       "file": "23b9beddca2ac1109b843cf1.json",
       "name": "도이체뵈르제",
       "symbol": "DB1.DE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:08+00:00",
       "quoteTime": 1796143067,
       "currency": "EUR",
@@ -6610,7 +7170,9 @@
         "timestamp": 1796143067,
         "date": "2026-12-01 16:37 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "PAR:RMS": {
       "country": "프랑스",
@@ -6621,7 +7183,7 @@
       "file": "d5a8ac53b174a76a3e8ff596.json",
       "name": "에르메스",
       "symbol": "RMS.PA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:08+00:00",
       "quoteTime": 1796142953,
       "currency": "EUR",
@@ -6633,7 +7195,9 @@
         "timestamp": 1796142953,
         "date": "2026-12-01 16:35 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:9983": {
       "country": "일본",
@@ -6644,7 +7208,7 @@
       "file": "216507b2680136119e4df6c3.json",
       "name": "패스트리테일링",
       "symbol": "9983.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:09+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -6656,7 +7220,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "HKEX:2318": {
       "country": "홍콩",
@@ -6667,7 +7233,7 @@
       "file": "5c508b2d1f2cf2b05b2200d0.json",
       "name": "핑안보험",
       "symbol": "2318.HK",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:09+00:00",
       "quoteTime": 1796112496,
       "currency": "HKD",
@@ -6679,7 +7245,9 @@
         "timestamp": 1796112496,
         "date": "2026-12-01 08:08 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "SZSE:000333": {
       "country": "중국",
@@ -6690,7 +7258,7 @@
       "file": "53bccee1db2f214bbf050161.json",
       "name": "메이디그룹",
       "symbol": "000333.SZ",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:10+00:00",
       "quoteTime": 1796108646,
       "currency": "CNY",
@@ -6702,7 +7270,9 @@
         "timestamp": 1796108646,
         "date": "2026-12-01 07:04 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:JPM": {
       "country": "미국",
@@ -6713,7 +7283,7 @@
       "file": "1da22145dd02ef1a19f7a181.json",
       "name": "JP모건 체이스",
       "symbol": "JPM",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:10+00:00",
       "quoteTime": 1796153644,
       "currency": "USD",
@@ -6725,7 +7295,9 @@
         "timestamp": 1796153644,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:005490": {
       "country": "한국",
@@ -6736,7 +7308,7 @@
       "file": "296cbaf2d382e58386d4fbb8.json",
       "name": "포스코홀딩스",
       "symbol": "005490.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:11+00:00",
       "quoteTime": 1796106605,
       "currency": "KRW",
@@ -6748,7 +7320,9 @@
         "timestamp": 1796106605,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:6098": {
       "country": "일본",
@@ -6759,7 +7333,7 @@
       "file": "4fe1abeb2bb453b906f0bac1.json",
       "name": "리크루트홀딩스",
       "symbol": "6098.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:11+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -6771,7 +7345,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:V": {
       "country": "미국",
@@ -6782,7 +7358,7 @@
       "file": "aa2b8c579dc8909af75b233b.json",
       "name": "비자",
       "symbol": "V",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:12+00:00",
       "quoteTime": 1796153640,
       "currency": "USD",
@@ -6794,7 +7370,9 @@
         "timestamp": 1796153640,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:028260": {
       "country": "한국",
@@ -6805,7 +7383,7 @@
       "file": "e16e2d1c061537bd57b8e855.json",
       "name": "삼성물산",
       "symbol": "028260.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:12+00:00",
       "quoteTime": 1796106607,
       "currency": "KRW",
@@ -6817,7 +7395,9 @@
         "timestamp": 1796106607,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:4519": {
       "country": "일본",
@@ -6828,7 +7408,7 @@
       "file": "1d54057993e5c151e1bb2b2a.json",
       "name": "주가이제약",
       "symbol": "4519.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:13+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -6840,7 +7420,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:WMT": {
       "country": "미국",
@@ -6851,7 +7433,7 @@
       "file": "129835dd8e9f1e8ed98b1063.json",
       "name": "월마트",
       "symbol": "WMT",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:13+00:00",
       "quoteTime": 1796153651,
       "currency": "USD",
@@ -6863,7 +7445,9 @@
         "timestamp": 1796153651,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:051910": {
       "country": "한국",
@@ -6874,7 +7458,7 @@
       "file": "456dddd70d1a6006ef8eabec.json",
       "name": "LG화학",
       "symbol": "051910.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:14+00:00",
       "quoteTime": 1796106626,
       "currency": "KRW",
@@ -6886,7 +7470,9 @@
         "timestamp": 1796106626,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:8766": {
       "country": "일본",
@@ -6897,7 +7483,7 @@
       "file": "f0705492d77bf82f7191fac3.json",
       "name": "도쿄해상홀딩스",
       "symbol": "8766.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:14+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -6909,7 +7495,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:LLY": {
       "country": "미국",
@@ -6920,7 +7508,7 @@
       "file": "63526aa9ea336b02411eddc3.json",
       "name": "일라이 릴리",
       "symbol": "LLY",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:15+00:00",
       "quoteTime": 1796153651,
       "currency": "USD",
@@ -6932,7 +7520,9 @@
         "timestamp": 1796153651,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:012330": {
       "country": "한국",
@@ -6943,7 +7533,7 @@
       "file": "56ce8f24165c91a2437b34c1.json",
       "name": "현대모비스",
       "symbol": "012330.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:15+00:00",
       "quoteTime": 1796106609,
       "currency": "KRW",
@@ -6955,7 +7545,9 @@
         "timestamp": 1796106609,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "TSE:8058": {
       "country": "일본",
@@ -6966,7 +7558,7 @@
       "file": "9b2f3e0666fd83becf3e47f6.json",
       "name": "미쓰비시상사",
       "symbol": "8058.T",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:16+00:00",
       "quoteTime": 1796106600,
       "currency": "JPY",
@@ -6978,7 +7570,9 @@
         "timestamp": 1796106600,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:XOM": {
       "country": "미국",
@@ -6989,7 +7583,7 @@
       "file": "8587fa33b5078a759be9e5d4.json",
       "name": "엑슨모빌",
       "symbol": "XOM",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:16+00:00",
       "quoteTime": 1796153645,
       "currency": "USD",
@@ -7001,7 +7595,9 @@
         "timestamp": 1796153645,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:055550": {
       "country": "한국",
@@ -7012,7 +7608,7 @@
       "file": "96c85ef208d1d217798ce363.json",
       "name": "신한지주",
       "symbol": "055550.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:17+00:00",
       "quoteTime": 1796106603,
       "currency": "KRW",
@@ -7024,7 +7620,9 @@
         "timestamp": 1796106603,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:NFLX": {
       "country": "미국",
@@ -7035,7 +7633,7 @@
       "file": "07c2849b809c57c6c3eb62d3.json",
       "name": "넷플릭스",
       "symbol": "NFLX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:17+00:00",
       "quoteTime": 1796153654,
       "currency": "USD",
@@ -7047,7 +7645,9 @@
         "timestamp": 1796153654,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "KRX:009540": {
       "country": "한국",
@@ -7058,7 +7658,7 @@
       "file": "e2b0f2e4a19012cf3db589e8.json",
       "name": "HD한국조선해양",
       "symbol": "009540.KS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:18+00:00",
       "quoteTime": 1796106604,
       "currency": "KRW",
@@ -7070,7 +7670,9 @@
         "timestamp": 1796106604,
         "date": "2026-12-01 06:30 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:AMD": {
       "country": "미국",
@@ -7081,7 +7683,7 @@
       "file": "b96ccb225fe051d197c5bbe7.json",
       "name": "AMD",
       "symbol": "AMD",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:18+00:00",
       "quoteTime": 1796153656,
       "currency": "USD",
@@ -7093,7 +7695,9 @@
         "timestamp": 1796153656,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:COST": {
       "country": "미국",
@@ -7104,7 +7708,7 @@
       "file": "ce6d4bbefe582ae9e20614bc.json",
       "name": "코스트코",
       "symbol": "COST",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:19+00:00",
       "quoteTime": 1796153653,
       "currency": "USD",
@@ -7116,7 +7720,9 @@
         "timestamp": 1796153653,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:PLTR": {
       "country": "미국",
@@ -7127,7 +7733,7 @@
       "file": "80d9722397a36ca5ed7ebdc6.json",
       "name": "팔란티어",
       "symbol": "PLTR",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:19+00:00",
       "quoteTime": 1796153658,
       "currency": "USD",
@@ -7139,7 +7745,9 @@
         "timestamp": 1796153658,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:KO": {
       "country": "미국",
@@ -7150,7 +7758,7 @@
       "file": "3ce20b388b5720e01d13e691.json",
       "name": "코카콜라",
       "symbol": "KO",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:20+00:00",
       "quoteTime": 1796153656,
       "currency": "USD",
@@ -7162,7 +7770,9 @@
         "timestamp": 1796153656,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NASDAQ:QQQ": {
       "country": "미국",
@@ -7173,7 +7783,7 @@
       "file": "36202080eb9b431db11b2fbe.json",
       "name": "인베스코 QQQ ETF",
       "symbol": "QQQ",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:20+00:00",
       "quoteTime": 1796153659,
       "currency": "USD",
@@ -7185,7 +7795,9 @@
         "timestamp": 1796153659,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "AMEX:SPY": {
       "country": "미국",
@@ -7196,7 +7808,7 @@
       "file": "f0ccd826b733677dd18207ba.json",
       "name": "SPDR S&P 500 ETF",
       "symbol": "SPY",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:21+00:00",
       "quoteTime": 1796153659,
       "currency": "USD",
@@ -7208,7 +7820,9 @@
         "timestamp": 1796153659,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:ORCL": {
       "country": "미국",
@@ -7219,7 +7833,7 @@
       "file": "77fb7ec6a9ebaa571399c98e.json",
       "name": "오라클",
       "symbol": "ORCL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:21+00:00",
       "quoteTime": 1796153660,
       "currency": "USD",
@@ -7231,7 +7845,9 @@
         "timestamp": 1796153660,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:CRM": {
       "country": "미국",
@@ -7242,7 +7858,7 @@
       "file": "45b73e0745a715dc9f7d5cf6.json",
       "name": "세일즈포스",
       "symbol": "CRM",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:21+00:00",
       "quoteTime": 1796153643,
       "currency": "USD",
@@ -7254,7 +7870,9 @@
         "timestamp": 1796153643,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:IBM": {
       "country": "미국",
@@ -7265,7 +7883,7 @@
       "file": "068739af2857355ce5a28e89.json",
       "name": "IBM",
       "symbol": "IBM",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:22+00:00",
       "quoteTime": 1796153656,
       "currency": "USD",
@@ -7277,7 +7895,9 @@
         "timestamp": 1796153656,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:GE": {
       "country": "미국",
@@ -7288,7 +7908,7 @@
       "file": "c280e8045f61fefb63a92d73.json",
       "name": "GE 에어로스페이스",
       "symbol": "GE",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:22+00:00",
       "quoteTime": 1796153660,
       "currency": "USD",
@@ -7300,7 +7920,9 @@
         "timestamp": 1796153660,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:CAT": {
       "country": "미국",
@@ -7311,7 +7933,7 @@
       "file": "eb5817e11344c02598529ad5.json",
       "name": "캐터필러",
       "symbol": "CAT",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:23+00:00",
       "quoteTime": 1796153656,
       "currency": "USD",
@@ -7323,7 +7945,9 @@
         "timestamp": 1796153656,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:UNH": {
       "country": "미국",
@@ -7334,7 +7958,7 @@
       "file": "9dd104c0a31e5b92a3c64466.json",
       "name": "유나이티드헬스",
       "symbol": "UNH",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:23+00:00",
       "quoteTime": 1796153663,
       "currency": "USD",
@@ -7346,7 +7970,9 @@
         "timestamp": 1796153663,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:JNJ": {
       "country": "미국",
@@ -7357,7 +7983,7 @@
       "file": "03b1df0b21d7c83f699e9723.json",
       "name": "존슨앤드존슨",
       "symbol": "JNJ",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:24+00:00",
       "quoteTime": 1796153658,
       "currency": "USD",
@@ -7369,7 +7995,9 @@
         "timestamp": 1796153658,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:PG": {
       "country": "미국",
@@ -7380,7 +8008,7 @@
       "file": "8592b37e254b500330c51a51.json",
       "name": "P&G",
       "symbol": "PG",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:24+00:00",
       "quoteTime": 1796153653,
       "currency": "USD",
@@ -7392,7 +8020,9 @@
         "timestamp": 1796153653,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:DIS": {
       "country": "미국",
@@ -7403,7 +8033,7 @@
       "file": "f6523315d4101ad0760a08b2.json",
       "name": "디즈니",
       "symbol": "DIS",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:25+00:00",
       "quoteTime": 1796153661,
       "currency": "USD",
@@ -7415,7 +8045,9 @@
         "timestamp": 1796153661,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:BA": {
       "country": "미국",
@@ -7426,7 +8058,7 @@
       "file": "8327716ff4a99188b2ea6b32.json",
       "name": "보잉",
       "symbol": "BA",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:26+00:00",
       "quoteTime": 1796153661,
       "currency": "USD",
@@ -7438,7 +8070,9 @@
         "timestamp": 1796153661,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:CVX": {
       "country": "미국",
@@ -7449,7 +8083,7 @@
       "file": "fd94a9b1501c21a4141d57ec.json",
       "name": "셰브론",
       "symbol": "CVX",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:26+00:00",
       "quoteTime": 1796153650,
       "currency": "USD",
@@ -7461,7 +8095,9 @@
         "timestamp": 1796153650,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     },
     "NYSE:BAC": {
       "country": "미국",
@@ -7472,7 +8108,7 @@
       "file": "7226c6fa3cf3be31a47ff063.json",
       "name": "뱅크오브아메리카",
       "symbol": "BAC",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-01T19:34:27+00:00",
       "quoteTime": 1796153662,
       "currency": "USD",
@@ -7484,8 +8120,10 @@
         "timestamp": 1796153662,
         "date": "2026-12-01 19:34 UTC",
         "open": null
-      }
+      },
+      "error": "호출 한도로 이번 갱신에서 제외되었습니다.",
+      "attemptedAt": "2026-12-02T15:47:52+00:00"
     }
   },
-  "successful": 319
+  "successful": 0
 }
