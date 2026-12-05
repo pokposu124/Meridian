@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T18:29:29+00:00",
+  "generatedAt": "2026-12-05T01:27:59+00:00",
   "source": "Yahoo Finance public chart endpoint",
   "refreshMinutes": 30,
   "instruments": {
@@ -14,7 +14,7 @@
       "symbol": "^IPSA",
       "status": "unavailable",
       "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-04T18:26:16+00:00"
+      "attemptedAt": "2026-12-05T01:24:37+00:00"
     },
     "INDEX:COLCAP": {
       "country": "콜롬비아",
@@ -26,7 +26,7 @@
       "symbol": "^COLCAP",
       "status": "unavailable",
       "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-04T18:26:16+00:00"
+      "attemptedAt": "2026-12-05T01:24:37+00:00"
     },
     "INDEX:SPBLPGPT": {
       "country": "페루",
@@ -38,7 +38,7 @@
       "symbol": "^SPBLPGPT",
       "status": "unavailable",
       "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-04T18:26:16+00:00"
+      "attemptedAt": "2026-12-05T01:24:37+00:00"
     },
     "INDEX:QSI": {
       "country": "카타르",
@@ -50,7 +50,7 @@
       "symbol": "^QSI",
       "status": "unavailable",
       "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-04T18:26:16+00:00"
+      "attemptedAt": "2026-12-05T01:24:37+00:00"
     },
     "ATH:OPAP": {
       "country": "그리스",
@@ -62,7 +62,7 @@
       "symbol": "OPAP.AT",
       "status": "unavailable",
       "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-04T18:26:16+00:00"
+      "attemptedAt": "2026-12-05T01:24:37+00:00"
     },
     "PSE:SM": {
       "country": "필리핀",
@@ -74,7 +74,7 @@
       "symbol": "SM.PS",
       "status": "unavailable",
       "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-04T18:26:16+00:00"
+      "attemptedAt": "2026-12-05T01:24:37+00:00"
     },
     "PSE:BDO": {
       "country": "필리핀",
@@ -86,7 +86,7 @@
       "symbol": "BDO.PS",
       "status": "unavailable",
       "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-04T18:26:16+00:00"
+      "attemptedAt": "2026-12-05T01:24:37+00:00"
     },
     "BVC:CIB": {
       "country": "콜롬비아",
@@ -98,7 +98,7 @@
       "symbol": "CIB.CL",
       "status": "unavailable",
       "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-04T18:26:16+00:00"
+      "attemptedAt": "2026-12-05T01:24:37+00:00"
     },
     "PSE:AC": {
       "country": "필리핀",
@@ -110,7 +110,7 @@
       "symbol": "AC.PS",
       "status": "unavailable",
       "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-04T18:26:16+00:00"
+      "attemptedAt": "2026-12-05T01:24:37+00:00"
     },
     "PSE:ICT": {
       "country": "필리핀",
@@ -122,7 +122,7 @@
       "symbol": "ICT.PS",
       "status": "unavailable",
       "error": "공개 시세 응답 오류 (404)",
-      "attemptedAt": "2026-12-04T18:26:16+00:00"
+      "attemptedAt": "2026-12-05T01:24:37+00:00"
     },
     "GSPC": {
       "country": "글로벌",
@@ -134,16 +134,16 @@
       "name": "S&P 500",
       "symbol": "^GSPC",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:18+00:00",
-      "quoteTime": 1796408777,
+      "fetchedAt": "2026-12-05T01:24:38+00:00",
+      "quoteTime": 1796420725,
       "currency": "USD",
       "quote": {
-        "price": 7300.79,
-        "change": -105.18998046875004,
-        "percent": -1.4203384392904097,
+        "price": 7297.07,
+        "change": -108.90998046875029,
+        "percent": -1.4705681186820734,
         "currency": "USD",
-        "timestamp": 1796408777,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796420725,
+        "date": "2026-12-04 21:45 UTC",
         "open": null
       }
     },
@@ -157,16 +157,16 @@
       "name": "S&P 500",
       "symbol": "^GSPC",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:18+00:00",
-      "quoteTime": 1796408777,
+      "fetchedAt": "2026-12-05T01:24:38+00:00",
+      "quoteTime": 1796420725,
       "currency": "USD",
       "quote": {
-        "price": 7300.79,
-        "change": -105.18998046875004,
-        "percent": -1.4203384392904097,
+        "price": 7297.07,
+        "change": -108.90998046875029,
+        "percent": -1.4705681186820734,
         "currency": "USD",
-        "timestamp": 1796408777,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796420725,
+        "date": "2026-12-04 21:45 UTC",
         "open": null
       }
     },
@@ -180,16 +180,16 @@
       "name": "S&P/TSX 종합",
       "symbol": "^GSPTSE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:18+00:00",
-      "quoteTime": 1796408776,
+      "fetchedAt": "2026-12-05T01:24:38+00:00",
+      "quoteTime": 1796419201,
       "currency": "CAD",
       "quote": {
-        "price": 35483.5,
-        "change": 11.8984375,
-        "percent": 0.03354355872270181,
+        "price": 35458.83,
+        "change": -12.771562499998254,
+        "percent": -0.036005034837502635,
         "currency": "CAD",
-        "timestamp": 1796408776,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796419201,
+        "date": "2026-12-04 21:20 UTC",
         "open": null
       }
     },
@@ -203,16 +203,16 @@
       "name": "IPC",
       "symbol": "^MXX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:19+00:00",
-      "quoteTime": 1796407578,
+      "fetchedAt": "2026-12-05T01:24:39+00:00",
+      "quoteTime": 1796419568,
       "currency": "MXN",
       "quote": {
-        "price": 71901.28,
-        "change": 168.81906249999884,
-        "percent": 0.23534542143631418,
+        "price": 71555.67,
+        "change": -176.79093750000175,
+        "percent": -0.24645876523606025,
         "currency": "MXN",
-        "timestamp": 1796407578,
-        "date": "2026-12-04 18:06 UTC",
+        "timestamp": 1796419568,
+        "date": "2026-12-04 21:26 UTC",
         "open": null
       }
     },
@@ -226,7 +226,7 @@
       "name": "EURO STOXX 50",
       "symbol": "^STOXX50E",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:20+00:00",
+      "fetchedAt": "2026-12-05T01:24:40+00:00",
       "quoteTime": 1796403600,
       "currency": "None",
       "quote": {
@@ -249,7 +249,7 @@
       "name": "STOXX 유럽 600",
       "symbol": "^STOXX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:20+00:00",
+      "fetchedAt": "2026-12-05T01:24:40+00:00",
       "quoteTime": 1796403600,
       "currency": "EUR",
       "quote": {
@@ -272,7 +272,7 @@
       "name": "DAX",
       "symbol": "^GDAXI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:21+00:00",
+      "fetchedAt": "2026-12-05T01:24:41+00:00",
       "quoteTime": 1796403600,
       "currency": "EUR",
       "quote": {
@@ -295,7 +295,7 @@
       "name": "CAC 40",
       "symbol": "^FCHI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:22+00:00",
+      "fetchedAt": "2026-12-05T01:24:42+00:00",
       "quoteTime": 1796403902,
       "currency": "EUR",
       "quote": {
@@ -318,7 +318,7 @@
       "name": "FTSE 100",
       "symbol": "^FTSE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:22+00:00",
+      "fetchedAt": "2026-12-05T01:24:42+00:00",
       "quoteTime": 1796402129,
       "currency": "GBP",
       "quote": {
@@ -341,7 +341,7 @@
       "name": "SMI",
       "symbol": "^SSMI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:23+00:00",
+      "fetchedAt": "2026-12-05T01:24:43+00:00",
       "quoteTime": 1796401879,
       "currency": "CHF",
       "quote": {
@@ -364,7 +364,7 @@
       "name": "FTSE MIB",
       "symbol": "FTSEMIB.MI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:23+00:00",
+      "fetchedAt": "2026-12-05T01:24:43+00:00",
       "quoteTime": 1796402128,
       "currency": "EUR",
       "quote": {
@@ -387,7 +387,7 @@
       "name": "IBEX 35",
       "symbol": "^IBEX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:24+00:00",
+      "fetchedAt": "2026-12-05T01:24:44+00:00",
       "quoteTime": 1796402130,
       "currency": "EUR",
       "quote": {
@@ -410,7 +410,7 @@
       "name": "AEX",
       "symbol": "^AEX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:25+00:00",
+      "fetchedAt": "2026-12-05T01:24:45+00:00",
       "quoteTime": 1796403902,
       "currency": "EUR",
       "quote": {
@@ -433,7 +433,7 @@
       "name": "BEL 20",
       "symbol": "^BFX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:25+00:00",
+      "fetchedAt": "2026-12-05T01:24:45+00:00",
       "quoteTime": 1796403902,
       "currency": "EUR",
       "quote": {
@@ -456,7 +456,7 @@
       "name": "OMX 스톡홀름 30",
       "symbol": "^OMX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:26+00:00",
+      "fetchedAt": "2026-12-05T01:24:46+00:00",
       "quoteTime": 1796402101,
       "currency": "SEK",
       "quote": {
@@ -479,7 +479,7 @@
       "name": "오슬로 벤치마크",
       "symbol": "OSEBX.OL",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:26+00:00",
+      "fetchedAt": "2026-12-05T01:24:46+00:00",
       "quoteTime": 1796403902,
       "currency": "NOK",
       "quote": {
@@ -502,7 +502,7 @@
       "name": "OMX 코펜하겐 25",
       "symbol": "^OMXC25",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:27+00:00",
+      "fetchedAt": "2026-12-05T01:24:47+00:00",
       "quoteTime": 1796400299,
       "currency": "DKK",
       "quote": {
@@ -525,7 +525,7 @@
       "name": "OMX 헬싱키 25",
       "symbol": "^OMXH25",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:28+00:00",
+      "fetchedAt": "2026-12-05T01:24:48+00:00",
       "quoteTime": 1796402107,
       "currency": "EUR",
       "quote": {
@@ -548,7 +548,7 @@
       "name": "ATX",
       "symbol": "^ATX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:28+00:00",
+      "fetchedAt": "2026-12-05T01:24:48+00:00",
       "quoteTime": 1796403002,
       "currency": "EUR",
       "quote": {
@@ -571,7 +571,7 @@
       "name": "WIG 20",
       "symbol": "WIG20.WA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:29+00:00",
+      "fetchedAt": "2026-12-05T01:24:49+00:00",
       "quoteTime": 1796400900,
       "currency": "PLN",
       "quote": {
@@ -594,7 +594,7 @@
       "name": "ISEQ 종합",
       "symbol": "^ISEQ",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:29+00:00",
+      "fetchedAt": "2026-12-05T01:24:49+00:00",
       "quoteTime": 1796403902,
       "currency": "EUR",
       "quote": {
@@ -617,7 +617,7 @@
       "name": "PSI",
       "symbol": "PSI20.LS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:30+00:00",
+      "fetchedAt": "2026-12-05T01:24:50+00:00",
       "quoteTime": 1796403902,
       "currency": "EUR",
       "quote": {
@@ -640,7 +640,7 @@
       "name": "KOSPI",
       "symbol": "^KS11",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:31+00:00",
+      "fetchedAt": "2026-12-05T01:24:51+00:00",
       "quoteTime": 1796382340,
       "currency": "KRW",
       "quote": {
@@ -663,7 +663,7 @@
       "name": "니케이 225",
       "symbol": "^N225",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:31+00:00",
+      "fetchedAt": "2026-12-05T01:24:51+00:00",
       "quoteTime": 1796366703,
       "currency": "JPY",
       "quote": {
@@ -686,7 +686,7 @@
       "name": "상하이 종합",
       "symbol": "000001.SS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:32+00:00",
+      "fetchedAt": "2026-12-05T01:24:52+00:00",
       "quoteTime": 1796367630,
       "currency": "CNY",
       "quote": {
@@ -709,7 +709,7 @@
       "name": "항셍",
       "symbol": "^HSI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:33+00:00",
+      "fetchedAt": "2026-12-05T01:24:53+00:00",
       "quoteTime": 1796371714,
       "currency": "HKD",
       "quote": {
@@ -732,7 +732,7 @@
       "name": "대만 가권",
       "symbol": "^TWII",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:33+00:00",
+      "fetchedAt": "2026-12-05T01:24:53+00:00",
       "quoteTime": 1796362395,
       "currency": "TWD",
       "quote": {
@@ -755,7 +755,7 @@
       "name": "NIFTY 50",
       "symbol": "^NSEI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:34+00:00",
+      "fetchedAt": "2026-12-05T01:24:54+00:00",
       "quoteTime": 1796378475,
       "currency": "INR",
       "quote": {
@@ -778,7 +778,7 @@
       "name": "스트레이츠타임스",
       "symbol": "^STI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:34+00:00",
+      "fetchedAt": "2026-12-05T01:24:54+00:00",
       "quoteTime": 1796376000,
       "currency": "SGD",
       "quote": {
@@ -801,7 +801,7 @@
       "name": "SET 종합",
       "symbol": "^SET.BK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:35+00:00",
+      "fetchedAt": "2026-12-05T01:24:55+00:00",
       "quoteTime": 1796377838,
       "currency": "THB",
       "quote": {
@@ -824,7 +824,7 @@
       "name": "FTSE 부르사 KLCI",
       "symbol": "^KLSE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:36+00:00",
+      "fetchedAt": "2026-12-05T01:24:55+00:00",
       "quoteTime": 1796374785,
       "currency": "MYR",
       "quote": {
@@ -847,15 +847,15 @@
       "name": "자카르타 종합",
       "symbol": "^JKSE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:36+00:00",
-      "quoteTime": 1796374804,
+      "fetchedAt": "2026-12-05T01:24:56+00:00",
+      "quoteTime": 1796374806,
       "currency": "IDR",
       "quote": {
         "price": 5410.689,
         "change": -2.4472304687496944,
         "percent": -0.04520910548999386,
         "currency": "IDR",
-        "timestamp": 1796374804,
+        "timestamp": 1796374806,
         "date": "2026-12-04 09:00 UTC",
         "open": null
       }
@@ -870,7 +870,7 @@
       "name": "PSEi",
       "symbol": "PSEI.PS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:37+00:00",
+      "fetchedAt": "2026-12-05T01:24:57+00:00",
       "quoteTime": 1796367000,
       "currency": "PHP",
       "quote": {
@@ -893,7 +893,7 @@
       "name": "S&P/ASX 200",
       "symbol": "^AXJO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:37+00:00",
+      "fetchedAt": "2026-12-05T01:24:57+00:00",
       "quoteTime": 1796366265,
       "currency": "AUD",
       "quote": {
@@ -916,7 +916,7 @@
       "name": "S&P/NZX 50",
       "symbol": "^NZ50",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:38+00:00",
+      "fetchedAt": "2026-12-05T01:24:58+00:00",
       "quoteTime": 1796360468,
       "currency": "NZD",
       "quote": {
@@ -939,16 +939,16 @@
       "name": "보베스파",
       "symbol": "^BVSP",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:39+00:00",
-      "quoteTime": 1796407891,
+      "fetchedAt": "2026-12-05T01:24:58+00:00",
+      "quoteTime": 1796419080,
       "currency": "BRL",
       "quote": {
-        "price": 171313.8,
-        "change": 610.7999999999884,
-        "percent": 0.35781444965817144,
+        "price": 170284.48,
+        "change": -418.5199999999895,
+        "percent": -0.24517436717573182,
         "currency": "BRL",
-        "timestamp": 1796407891,
-        "date": "2026-12-04 18:11 UTC",
+        "timestamp": 1796419080,
+        "date": "2026-12-04 21:18 UTC",
         "open": null
       }
     },
@@ -975,7 +975,7 @@
         "open": null
       },
       "error": "유효한 가격 이력이 없습니다.",
-      "attemptedAt": "2026-12-04T18:26:16+00:00"
+      "attemptedAt": "2026-12-05T01:24:37+00:00"
     },
     "INDEX:TASI": {
       "country": "사우디아라비아",
@@ -987,7 +987,7 @@
       "name": "TASI",
       "symbol": "^TASI.SR",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:39+00:00",
+      "fetchedAt": "2026-12-05T01:24:59+00:00",
       "quoteTime": 1796300399,
       "currency": "SAR",
       "quote": {
@@ -1010,7 +1010,7 @@
       "name": "TA-125",
       "symbol": "^TA125.TA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:40+00:00",
+      "fetchedAt": "2026-12-05T01:25:00+00:00",
       "quoteTime": 1796384925,
       "currency": "ILS",
       "quote": {
@@ -1033,7 +1033,7 @@
       "name": "BIST 100",
       "symbol": "XU100.IS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:41+00:00",
+      "fetchedAt": "2026-12-05T01:25:00+00:00",
       "quoteTime": 1796397011,
       "currency": "TRY",
       "quote": {
@@ -1056,7 +1056,7 @@
       "name": "DFM 종합",
       "symbol": "DFMGI.AE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:41+00:00",
+      "fetchedAt": "2026-12-05T01:25:01+00:00",
       "quoteTime": 1796382020,
       "currency": "AED",
       "quote": {
@@ -1079,7 +1079,7 @@
       "name": "FTSE/JSE 종합",
       "symbol": "^J203.JO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:42+00:00",
+      "fetchedAt": "2026-12-05T01:25:01+00:00",
       "quoteTime": 1796396783,
       "currency": "ZAR",
       "quote": {
@@ -1102,7 +1102,7 @@
       "name": "EGX 30",
       "symbol": "^CASE30",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:42+00:00",
+      "fetchedAt": "2026-12-05T01:25:02+00:00",
       "quoteTime": 1796300713,
       "currency": "EGP",
       "quote": {
@@ -1125,16 +1125,16 @@
       "name": "나스닥 종합",
       "symbol": "^IXIC",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:43+00:00",
-      "quoteTime": 1796408800,
+      "fetchedAt": "2026-12-05T01:25:02+00:00",
+      "quoteTime": 1796422559,
       "currency": "USD",
       "quote": {
-        "price": 24192.248,
-        "change": -580.7715312500004,
-        "percent": -2.344371183809,
+        "price": 24186.78,
+        "change": -586.2395312500012,
+        "percent": -2.366443583958296,
         "currency": "USD",
-        "timestamp": 1796408800,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796422559,
+        "date": "2026-12-04 22:15 UTC",
         "open": null
       }
     },
@@ -1148,16 +1148,16 @@
       "name": "나스닥 100",
       "symbol": "^NDX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:44+00:00",
-      "quoteTime": 1796408802,
+      "fetchedAt": "2026-12-05T01:25:03+00:00",
+      "quoteTime": 1796422559,
       "currency": "USD",
       "quote": {
-        "price": 26935.615,
-        "change": -675.3752343749984,
-        "percent": -2.446037714120709,
+        "price": 26895.387,
+        "change": -715.6032343750012,
+        "percent": -2.591733321770158,
         "currency": "USD",
-        "timestamp": 1796408802,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796422559,
+        "date": "2026-12-04 22:15 UTC",
         "open": null
       }
     },
@@ -1171,7 +1171,7 @@
       "name": "KOSDAQ",
       "symbol": "^KQ11",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:44+00:00",
+      "fetchedAt": "2026-12-05T01:25:04+00:00",
       "quoteTime": 1796382340,
       "currency": "KRW",
       "quote": {
@@ -1194,7 +1194,7 @@
       "name": "선전 성분지수",
       "symbol": "399001.SZ",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:45+00:00",
+      "fetchedAt": "2026-12-05T01:25:04+00:00",
       "quoteTime": 1796372956,
       "currency": "CNY",
       "quote": {
@@ -1217,7 +1217,7 @@
       "name": "항셍 중국기업",
       "symbol": "^HSCE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:45+00:00",
+      "fetchedAt": "2026-12-05T01:25:05+00:00",
       "quoteTime": 1796371714,
       "currency": "HKD",
       "quote": {
@@ -1240,7 +1240,7 @@
       "name": "SENSEX",
       "symbol": "^BSESN",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:46+00:00",
+      "fetchedAt": "2026-12-05T01:25:06+00:00",
       "quoteTime": 1796378546,
       "currency": "INR",
       "quote": {
@@ -1263,16 +1263,16 @@
       "name": "다우존스",
       "symbol": "^DJI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:47+00:00",
-      "quoteTime": 1796408806,
+      "fetchedAt": "2026-12-05T01:25:06+00:00",
+      "quoteTime": 1796420914,
       "currency": "USD",
       "quote": {
-        "price": 50901.08,
-        "change": -255.79109374999825,
-        "percent": -0.5000131718009804,
+        "price": 50760.79,
+        "change": -396.0810937499991,
+        "percent": -0.7742480829684473,
         "currency": "USD",
-        "timestamp": 1796408806,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796420914,
+        "date": "2026-12-04 21:48 UTC",
         "open": null
       }
     },
@@ -1286,16 +1286,16 @@
       "name": "나스닥 종합",
       "symbol": "^IXIC",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:43+00:00",
-      "quoteTime": 1796408800,
+      "fetchedAt": "2026-12-05T01:25:02+00:00",
+      "quoteTime": 1796422559,
       "currency": "USD",
       "quote": {
-        "price": 24192.248,
-        "change": -580.7715312500004,
-        "percent": -2.344371183809,
+        "price": 24186.78,
+        "change": -586.2395312500012,
+        "percent": -2.366443583958296,
         "currency": "USD",
-        "timestamp": 1796408800,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796422559,
+        "date": "2026-12-04 22:15 UTC",
         "open": null
       }
     },
@@ -1309,7 +1309,7 @@
       "name": "CSI 300",
       "symbol": "000300.SS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:47+00:00",
+      "fetchedAt": "2026-12-05T01:25:07+00:00",
       "quoteTime": 1796367630,
       "currency": "CNY",
       "quote": {
@@ -1332,7 +1332,7 @@
       "name": "KOSPI",
       "symbol": "^KS11",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:31+00:00",
+      "fetchedAt": "2026-12-05T01:24:51+00:00",
       "quoteTime": 1796382340,
       "currency": "KRW",
       "quote": {
@@ -1355,16 +1355,16 @@
       "name": "다우존스",
       "symbol": "^DJI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:47+00:00",
-      "quoteTime": 1796408806,
+      "fetchedAt": "2026-12-05T01:25:06+00:00",
+      "quoteTime": 1796420914,
       "currency": "USD",
       "quote": {
-        "price": 50901.08,
-        "change": -255.79109374999825,
-        "percent": -0.5000131718009804,
+        "price": 50760.79,
+        "change": -396.0810937499991,
+        "percent": -0.7742480829684473,
         "currency": "USD",
-        "timestamp": 1796408806,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796420914,
+        "date": "2026-12-04 21:48 UTC",
         "open": null
       }
     },
@@ -1378,7 +1378,7 @@
       "name": "니케이 225",
       "symbol": "^N225",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:31+00:00",
+      "fetchedAt": "2026-12-05T01:24:51+00:00",
       "quoteTime": 1796366703,
       "currency": "JPY",
       "quote": {
@@ -1401,16 +1401,16 @@
       "name": "러셀 2000",
       "symbol": "^RUT",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:48+00:00",
-      "quoteTime": 1796407905,
+      "fetchedAt": "2026-12-05T01:25:07+00:00",
+      "quoteTime": 1796419812,
       "currency": "USD",
       "quote": {
-        "price": 2778.9155,
-        "change": 0.21554882812506548,
-        "percent": 0.0077571825642477514,
+        "price": 2772.9048,
+        "change": -5.7951511718752045,
+        "percent": -0.2085562051934102,
         "currency": "USD",
-        "timestamp": 1796407905,
-        "date": "2026-12-04 18:11 UTC",
+        "timestamp": 1796419812,
+        "date": "2026-12-04 21:30 UTC",
         "open": null
       }
     },
@@ -1424,7 +1424,7 @@
       "name": "항셍",
       "symbol": "^HSI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:33+00:00",
+      "fetchedAt": "2026-12-05T01:24:53+00:00",
       "quoteTime": 1796371714,
       "currency": "HKD",
       "quote": {
@@ -1447,7 +1447,7 @@
       "name": "DAX",
       "symbol": "^GDAXI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:21+00:00",
+      "fetchedAt": "2026-12-05T01:24:41+00:00",
       "quoteTime": 1796403600,
       "currency": "EUR",
       "quote": {
@@ -1470,7 +1470,7 @@
       "name": "FTSE 100",
       "symbol": "^FTSE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:22+00:00",
+      "fetchedAt": "2026-12-05T01:24:42+00:00",
       "quoteTime": 1796402129,
       "currency": "GBP",
       "quote": {
@@ -1493,16 +1493,16 @@
       "name": "엔비디아",
       "symbol": "NVDA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:49+00:00",
-      "quoteTime": 1796408808,
+      "fetchedAt": "2026-12-05T01:25:08+00:00",
+      "quoteTime": 1796418001,
       "currency": "USD",
       "quote": {
-        "price": 139.05,
-        "change": -11.520007324218739,
-        "percent": -7.650930971540026,
+        "price": 138.81,
+        "change": -11.760007324218748,
+        "percent": -7.810325265440287,
         "currency": "USD",
-        "timestamp": 1796408808,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796418001,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -1516,7 +1516,7 @@
       "name": "삼성전자",
       "symbol": "005930.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:49+00:00",
+      "fetchedAt": "2026-12-05T01:25:09+00:00",
       "quoteTime": 1796365803,
       "currency": "KRW",
       "quote": {
@@ -1539,7 +1539,7 @@
       "name": "도요타자동차",
       "symbol": "7203.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:50+00:00",
+      "fetchedAt": "2026-12-05T01:25:09+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -1562,7 +1562,7 @@
       "name": "텐센트",
       "symbol": "0700.HK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:50+00:00",
+      "fetchedAt": "2026-12-05T01:25:10+00:00",
       "quoteTime": 1796371692,
       "currency": "HKD",
       "quote": {
@@ -1585,7 +1585,7 @@
       "name": "TSMC 대만",
       "symbol": "2330.TW",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:51+00:00",
+      "fetchedAt": "2026-12-05T01:25:11+00:00",
       "quoteTime": 1796362203,
       "currency": "TWD",
       "quote": {
@@ -1608,7 +1608,7 @@
       "name": "릴라이언스 인더스트리",
       "symbol": "RELIANCE.NS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:52+00:00",
+      "fetchedAt": "2026-12-05T01:25:11+00:00",
       "quoteTime": 1796378321,
       "currency": "INR",
       "quote": {
@@ -1631,7 +1631,7 @@
       "name": "SAP",
       "symbol": "SAP.DE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:52+00:00",
+      "fetchedAt": "2026-12-05T01:25:12+00:00",
       "quoteTime": 1796402373,
       "currency": "EUR",
       "quote": {
@@ -1654,7 +1654,7 @@
       "name": "ASML",
       "symbol": "ASML.AS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:53+00:00",
+      "fetchedAt": "2026-12-05T01:25:13+00:00",
       "quoteTime": 1796402345,
       "currency": "EUR",
       "quote": {
@@ -1677,7 +1677,7 @@
       "name": "LVMH",
       "symbol": "MC.PA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:54+00:00",
+      "fetchedAt": "2026-12-05T01:25:13+00:00",
       "quoteTime": 1796402176,
       "currency": "EUR",
       "quote": {
@@ -1700,16 +1700,16 @@
       "name": "아스트라제네카",
       "symbol": "AZN.L",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:54+00:00",
-      "quoteTime": 1796402355,
+      "fetchedAt": "2026-12-05T01:25:14+00:00",
+      "quoteTime": 1796408137,
       "currency": "GBp",
       "quote": {
         "price": 14568.0,
         "change": 218.0,
         "percent": 1.5191637630662023,
         "currency": "GBp",
-        "timestamp": 1796402355,
-        "date": "2026-12-04 16:39 UTC",
+        "timestamp": 1796408137,
+        "date": "2026-12-04 18:15 UTC",
         "open": null
       }
     },
@@ -1723,7 +1723,7 @@
       "name": "네슬레",
       "symbol": "NESN.SW",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:55+00:00",
+      "fetchedAt": "2026-12-05T01:25:15+00:00",
       "quoteTime": 1796401879,
       "currency": "CHF",
       "quote": {
@@ -1746,16 +1746,16 @@
       "name": "쇼피파이",
       "symbol": "SHOP.TO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:55+00:00",
-      "quoteTime": 1796408810,
+      "fetchedAt": "2026-12-05T01:25:15+00:00",
+      "quoteTime": 1796417999,
       "currency": "CAD",
       "quote": {
-        "price": 201.03,
-        "change": 0.030000000000001137,
-        "percent": 0.014925373134328925,
+        "price": 201.59,
+        "change": 0.5900000000000034,
+        "percent": 0.29353233830845943,
         "currency": "CAD",
-        "timestamp": 1796408810,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796417999,
+        "date": "2026-12-04 20:59 UTC",
         "open": null
       }
     },
@@ -1769,7 +1769,7 @@
       "name": "BHP 그룹",
       "symbol": "BHP.AX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:56+00:00",
+      "fetchedAt": "2026-12-05T01:25:16+00:00",
       "quoteTime": 1796361562,
       "currency": "AUD",
       "quote": {
@@ -1792,16 +1792,16 @@
       "name": "페트로브라스",
       "symbol": "PETR4.SA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:57+00:00",
-      "quoteTime": 1796407916,
+      "fetchedAt": "2026-12-05T01:25:17+00:00",
+      "quoteTime": 1796418355,
       "currency": "BRL",
       "quote": {
-        "price": 41.63,
-        "change": 0.24000061035156506,
-        "percent": 0.5798516885496471,
+        "price": 41.78,
+        "change": 0.39000061035156364,
+        "percent": 0.942258072246075,
         "currency": "BRL",
-        "timestamp": 1796407916,
-        "date": "2026-12-04 18:11 UTC",
+        "timestamp": 1796418355,
+        "date": "2026-12-04 21:05 UTC",
         "open": null
       }
     },
@@ -1815,16 +1815,16 @@
       "name": "비트코인 / 미국 달러",
       "symbol": "BTC-USD",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:57+00:00",
-      "quoteTime": 1796408812,
+      "fetchedAt": "2026-12-05T01:25:17+00:00",
+      "quoteTime": 1796433914,
       "currency": "USD",
       "quote": {
-        "price": 49732.27,
-        "change": -3028.620625000003,
-        "percent": -5.7402757783715925,
+        "price": 44301.63,
+        "change": -8459.260625000003,
+        "percent": -16.033202860665323,
         "currency": "USD",
-        "timestamp": 1796408812,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796433914,
+        "date": "2026-12-05 01:25 UTC",
         "open": null
       }
     },
@@ -1838,16 +1838,16 @@
       "name": "금 선물 / COMEX",
       "symbol": "GC=F",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:58+00:00",
-      "quoteTime": 1796408215,
+      "fetchedAt": "2026-12-05T01:25:18+00:00",
+      "quoteTime": 1796421598,
       "currency": "USD",
       "quote": {
-        "price": 3783.6,
-        "change": 12.700097656249909,
-        "percent": 0.33679222427400796,
+        "price": 3820.1,
+        "change": 49.20009765624991,
+        "percent": 1.3047309377178185,
         "currency": "USD",
-        "timestamp": 1796408215,
-        "date": "2026-12-04 18:16 UTC",
+        "timestamp": 1796421598,
+        "date": "2026-12-04 21:59 UTC",
         "open": null
       }
     },
@@ -1861,7 +1861,7 @@
       "name": "에넬",
       "symbol": "ENEL.MI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:58+00:00",
+      "fetchedAt": "2026-12-05T01:25:19+00:00",
       "quoteTime": 1796402111,
       "currency": "EUR",
       "quote": {
@@ -1884,7 +1884,7 @@
       "name": "산탄데르",
       "symbol": "SAN.MC",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:59+00:00",
+      "fetchedAt": "2026-12-05T01:25:19+00:00",
       "quoteTime": 1796402386,
       "currency": "EUR",
       "quote": {
@@ -1907,7 +1907,7 @@
       "name": "볼보",
       "symbol": "VOLV-B.ST",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:00+00:00",
+      "fetchedAt": "2026-12-05T01:25:20+00:00",
       "quoteTime": 1796401785,
       "currency": "SEK",
       "quote": {
@@ -1930,7 +1930,7 @@
       "name": "노보노디스크",
       "symbol": "NOVO-B.CO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:00+00:00",
+      "fetchedAt": "2026-12-05T01:25:21+00:00",
       "quoteTime": 1796399972,
       "currency": "DKK",
       "quote": {
@@ -1953,7 +1953,7 @@
       "name": "에퀴노르",
       "symbol": "EQNR.OL",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:01+00:00",
+      "fetchedAt": "2026-12-05T01:25:21+00:00",
       "quoteTime": 1796398065,
       "currency": "NOK",
       "quote": {
@@ -1976,7 +1976,7 @@
       "name": "노키아",
       "symbol": "NOKIA.HE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:02+00:00",
+      "fetchedAt": "2026-12-05T01:25:22+00:00",
       "quoteTime": 1796401787,
       "currency": "EUR",
       "quote": {
@@ -1999,7 +1999,7 @@
       "name": "AB인베브",
       "symbol": "ABI.BR",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:02+00:00",
+      "fetchedAt": "2026-12-05T01:25:23+00:00",
       "quoteTime": 1796402116,
       "currency": "EUR",
       "quote": {
@@ -2022,7 +2022,7 @@
       "name": "EDP",
       "symbol": "EDP.LS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:03+00:00",
+      "fetchedAt": "2026-12-05T01:25:23+00:00",
       "quoteTime": 1796402104,
       "currency": "EUR",
       "quote": {
@@ -2045,7 +2045,7 @@
       "name": "뵈스트알피네",
       "symbol": "VOE.VI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:03+00:00",
+      "fetchedAt": "2026-12-05T01:25:24+00:00",
       "quoteTime": 1796402100,
       "currency": "EUR",
       "quote": {
@@ -2068,7 +2068,7 @@
       "name": "오를렌",
       "symbol": "PKN.WA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:04+00:00",
+      "fetchedAt": "2026-12-05T01:25:25+00:00",
       "quoteTime": 1796400120,
       "currency": "PLN",
       "quote": {
@@ -2091,7 +2091,7 @@
       "name": "라이언에어",
       "symbol": "RYA.IR",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:05+00:00",
+      "fetchedAt": "2026-12-05T01:25:25+00:00",
       "quoteTime": 1796401955,
       "currency": "EUR",
       "quote": {
@@ -2114,7 +2114,7 @@
       "name": "구이저우마오타이",
       "symbol": "600519.SS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:05+00:00",
+      "fetchedAt": "2026-12-05T01:25:26+00:00",
       "quoteTime": 1796367601,
       "currency": "CNY",
       "quote": {
@@ -2137,7 +2137,7 @@
       "name": "DBS그룹",
       "symbol": "D05.SI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:06+00:00",
+      "fetchedAt": "2026-12-05T01:25:27+00:00",
       "quoteTime": 1796375402,
       "currency": "SGD",
       "quote": {
@@ -2160,7 +2160,7 @@
       "name": "메이뱅크",
       "symbol": "1155.KL",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:06+00:00",
+      "fetchedAt": "2026-12-05T01:25:27+00:00",
       "quoteTime": 1796374760,
       "currency": "MYR",
       "quote": {
@@ -2183,7 +2183,7 @@
       "name": "뱅크센트럴아시아",
       "symbol": "BBCA.JK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:07+00:00",
+      "fetchedAt": "2026-12-05T01:25:28+00:00",
       "quoteTime": 1796375646,
       "currency": "IDR",
       "quote": {
@@ -2206,7 +2206,7 @@
       "name": "PTT",
       "symbol": "PTT.BK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:08+00:00",
+      "fetchedAt": "2026-12-05T01:25:29+00:00",
       "quoteTime": 1796377155,
       "currency": "THB",
       "quote": {
@@ -2229,7 +2229,7 @@
       "name": "피셔앤드파이켈헬스케어",
       "symbol": "FPH.NZ",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:08+00:00",
+      "fetchedAt": "2026-12-05T01:25:29+00:00",
       "quoteTime": 1796356796,
       "currency": "NZD",
       "quote": {
@@ -2252,16 +2252,16 @@
       "name": "아메리카모빌",
       "symbol": "AMXB.MX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:09+00:00",
-      "quoteTime": 1796407623,
+      "fetchedAt": "2026-12-05T01:25:30+00:00",
+      "quoteTime": 1796417998,
       "currency": "MXN",
       "quote": {
-        "price": 24.31,
-        "change": 0.07000022888183466,
-        "percent": 0.2887798248465314,
+        "price": 24.27,
+        "change": 0.03000022888183551,
+        "percent": 0.12376332163823132,
         "currency": "MXN",
-        "timestamp": 1796407623,
-        "date": "2026-12-04 18:07 UTC",
+        "timestamp": 1796417998,
+        "date": "2026-12-04 20:59 UTC",
         "open": null
       }
     },
@@ -2275,16 +2275,16 @@
       "name": "그루포갈리시아",
       "symbol": "GGAL.BA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:10+00:00",
-      "quoteTime": 1796407628,
+      "fetchedAt": "2026-12-05T01:25:30+00:00",
+      "quoteTime": 1796417998,
       "currency": "ARS",
       "quote": {
-        "price": 4805.0,
-        "change": 192.5,
-        "percent": 4.173441734417344,
+        "price": 4802.5,
+        "change": 190.0,
+        "percent": 4.119241192411924,
         "currency": "ARS",
-        "timestamp": 1796407628,
-        "date": "2026-12-04 18:07 UTC",
+        "timestamp": 1796417998,
+        "date": "2026-12-04 20:59 UTC",
         "open": null
       }
     },
@@ -2298,16 +2298,16 @@
       "name": "SQM",
       "symbol": "SQM-B.SN",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:10+00:00",
-      "quoteTime": 1796406392,
+      "fetchedAt": "2026-12-05T01:25:31+00:00",
+      "quoteTime": 1796410782,
       "currency": "CLP",
       "quote": {
-        "price": 50184.0,
-        "change": 698.0,
-        "percent": 1.4104999393767934,
+        "price": 49900.0,
+        "change": 414.0,
+        "percent": 0.8366002505759205,
         "currency": "CLP",
-        "timestamp": 1796406392,
-        "date": "2026-12-04 17:46 UTC",
+        "timestamp": 1796410782,
+        "date": "2026-12-04 18:59 UTC",
         "open": null
       }
     },
@@ -2321,16 +2321,16 @@
       "name": "에코페트롤",
       "symbol": "ECOPETROL.CL",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:11+00:00",
-      "quoteTime": 1796407894,
+      "fetchedAt": "2026-12-05T01:25:32+00:00",
+      "quoteTime": 1796417978,
       "currency": "COP",
       "quote": {
-        "price": 2245.0,
-        "change": -120.0,
-        "percent": -5.07399577167019,
+        "price": 2240.0,
+        "change": -125.0,
+        "percent": -5.2854122621564485,
         "currency": "COP",
-        "timestamp": 1796407894,
-        "date": "2026-12-04 18:11 UTC",
+        "timestamp": 1796417978,
+        "date": "2026-12-04 20:59 UTC",
         "open": null
       }
     },
@@ -2344,7 +2344,7 @@
       "name": "사우디아람코",
       "symbol": "2222.SR",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:12+00:00",
+      "fetchedAt": "2026-12-05T01:25:32+00:00",
       "quoteTime": 1796300383,
       "currency": "SAR",
       "quote": {
@@ -2367,7 +2367,7 @@
       "name": "에마르프로퍼티",
       "symbol": "EMAAR.AE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:12+00:00",
+      "fetchedAt": "2026-12-05T01:25:33+00:00",
       "quoteTime": 1796382018,
       "currency": "AED",
       "quote": {
@@ -2390,7 +2390,7 @@
       "name": "카타르국립은행",
       "symbol": "QNBK.QA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:13+00:00",
+      "fetchedAt": "2026-12-05T01:25:34+00:00",
       "quoteTime": 1796292599,
       "currency": "QAR",
       "quote": {
@@ -2413,7 +2413,7 @@
       "name": "레우미은행",
       "symbol": "LUMI.TA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:13+00:00",
+      "fetchedAt": "2026-12-05T01:25:34+00:00",
       "quoteTime": 1796384721,
       "currency": "ILA",
       "quote": {
@@ -2436,7 +2436,7 @@
       "name": "터키항공",
       "symbol": "THYAO.IS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:14+00:00",
+      "fetchedAt": "2026-12-05T01:25:35+00:00",
       "quoteTime": 1796396998,
       "currency": "TRY",
       "quote": {
@@ -2459,7 +2459,7 @@
       "name": "내스퍼스",
       "symbol": "NPN.JO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:15+00:00",
+      "fetchedAt": "2026-12-05T01:25:35+00:00",
       "quoteTime": 1796396569,
       "currency": "ZAc",
       "quote": {
@@ -2482,13 +2482,13 @@
       "name": "커머셜인터내셔널은행",
       "symbol": "COMI.CA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:15+00:00",
+      "fetchedAt": "2026-12-05T01:25:36+00:00",
       "quoteTime": 1721764800,
       "currency": "EGP",
       "quote": {
         "price": 81.2,
-        "change": null,
-        "percent": null,
+        "change": 2.700000000000003,
+        "percent": 3.439490445859876,
         "currency": "EGP",
         "timestamp": 1721764800,
         "date": "2024-07-23 20:00 UTC",
@@ -2504,7 +2504,7 @@
       "file": "cfe367d0ab2f8dbff5bfe362.json",
       "name": "애플",
       "symbol": "AAPL",
-      "status": "ok",
+      "status": "stale",
       "fetchedAt": "2026-12-04T18:27:16+00:00",
       "quoteTime": 1796408835,
       "currency": "USD",
@@ -2516,7 +2516,9 @@
         "timestamp": 1796408835,
         "date": "2026-12-04 18:27 UTC",
         "open": null
-      }
+      },
+      "error": "공개 시세 응답 오류 (500)",
+      "attemptedAt": "2026-12-05T01:24:37+00:00"
     },
     "KRX:000660": {
       "country": "한국",
@@ -2528,7 +2530,7 @@
       "name": "SK하이닉스",
       "symbol": "000660.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:16+00:00",
+      "fetchedAt": "2026-12-05T01:25:37+00:00",
       "quoteTime": 1796365810,
       "currency": "KRW",
       "quote": {
@@ -2551,7 +2553,7 @@
       "name": "소니그룹",
       "symbol": "6758.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:17+00:00",
+      "fetchedAt": "2026-12-05T01:25:37+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -2574,7 +2576,7 @@
       "name": "알리바바",
       "symbol": "9988.HK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:18+00:00",
+      "fetchedAt": "2026-12-05T01:25:38+00:00",
       "quoteTime": 1796371692,
       "currency": "HKD",
       "quote": {
@@ -2597,7 +2599,7 @@
       "name": "타타 컨설턴시",
       "symbol": "TCS.NS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:18+00:00",
+      "fetchedAt": "2026-12-05T01:25:39+00:00",
       "quoteTime": 1796378321,
       "currency": "INR",
       "quote": {
@@ -2620,7 +2622,7 @@
       "name": "지멘스",
       "symbol": "SIE.DE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:19+00:00",
+      "fetchedAt": "2026-12-05T01:25:39+00:00",
       "quoteTime": 1796402180,
       "currency": "EUR",
       "quote": {
@@ -2643,7 +2645,7 @@
       "name": "로레알",
       "symbol": "OR.PA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:20+00:00",
+      "fetchedAt": "2026-12-05T01:25:40+00:00",
       "quoteTime": 1796402108,
       "currency": "EUR",
       "quote": {
@@ -2666,16 +2668,16 @@
       "name": "HSBC",
       "symbol": "HSBA.L",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:20+00:00",
-      "quoteTime": 1796402866,
+      "fetchedAt": "2026-12-05T01:25:41+00:00",
+      "quoteTime": 1796408137,
       "currency": "GBp",
       "quote": {
         "price": 1278.2,
         "change": -13.799999999999955,
         "percent": -1.0681114551083555,
         "currency": "GBp",
-        "timestamp": 1796402866,
-        "date": "2026-12-04 16:47 UTC",
+        "timestamp": 1796408137,
+        "date": "2026-12-04 18:15 UTC",
         "open": null
       }
     },
@@ -2689,16 +2691,16 @@
       "name": "이더리움 / 미국 달러",
       "symbol": "ETH-USD",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:21+00:00",
-      "quoteTime": 1796408839,
+      "fetchedAt": "2026-12-05T01:25:41+00:00",
+      "quoteTime": 1796433937,
       "currency": "USD",
       "quote": {
-        "price": 1552.86,
-        "change": -58.0949560546876,
-        "percent": -3.6062433549951742,
+        "price": 1388.72,
+        "change": -222.23495605468747,
+        "percent": -13.79523091067378,
         "currency": "USD",
-        "timestamp": 1796408839,
-        "date": "2026-12-04 18:27 UTC",
+        "timestamp": 1796433937,
+        "date": "2026-12-05 01:25 UTC",
         "open": null
       }
     },
@@ -2712,7 +2714,7 @@
       "name": "아디옌",
       "symbol": "ADYEN.AS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:21+00:00",
+      "fetchedAt": "2026-12-05T01:25:42+00:00",
       "quoteTime": 1796402116,
       "currency": "EUR",
       "quote": {
@@ -2735,7 +2737,7 @@
       "name": "로슈 보통주",
       "symbol": "RO.SW",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:22+00:00",
+      "fetchedAt": "2026-12-05T01:25:43+00:00",
       "quoteTime": 1796401879,
       "currency": "CHF",
       "quote": {
@@ -2758,7 +2760,7 @@
       "name": "에니",
       "symbol": "ENI.MI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:23+00:00",
+      "fetchedAt": "2026-12-05T01:25:43+00:00",
       "quoteTime": 1796402113,
       "currency": "EUR",
       "quote": {
@@ -2781,7 +2783,7 @@
       "name": "BBVA",
       "symbol": "BBVA.MC",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:23+00:00",
+      "fetchedAt": "2026-12-05T01:25:44+00:00",
       "quoteTime": 1796402566,
       "currency": "EUR",
       "quote": {
@@ -2804,7 +2806,7 @@
       "name": "아틀라스콥코",
       "symbol": "ATCO-A.ST",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:24+00:00",
+      "fetchedAt": "2026-12-05T01:25:45+00:00",
       "quoteTime": 1796401788,
       "currency": "SEK",
       "quote": {
@@ -2827,7 +2829,7 @@
       "name": "DSV",
       "symbol": "DSV.CO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:24+00:00",
+      "fetchedAt": "2026-12-05T01:25:45+00:00",
       "quoteTime": 1796399986,
       "currency": "DKK",
       "quote": {
@@ -2850,7 +2852,7 @@
       "name": "DNB은행",
       "symbol": "DNB.OL",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:25+00:00",
+      "fetchedAt": "2026-12-05T01:25:46+00:00",
       "quoteTime": 1796397924,
       "currency": "NOK",
       "quote": {
@@ -2873,7 +2875,7 @@
       "name": "코네",
       "symbol": "KNEBV.HE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:26+00:00",
+      "fetchedAt": "2026-12-05T01:25:47+00:00",
       "quoteTime": 1796401780,
       "currency": "EUR",
       "quote": {
@@ -2896,7 +2898,7 @@
       "name": "KBC그룹",
       "symbol": "KBC.BR",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:26+00:00",
+      "fetchedAt": "2026-12-05T01:25:47+00:00",
       "quoteTime": 1796402137,
       "currency": "EUR",
       "quote": {
@@ -2919,7 +2921,7 @@
       "name": "갈프에너지",
       "symbol": "GALP.LS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:27+00:00",
+      "fetchedAt": "2026-12-05T01:25:48+00:00",
       "quoteTime": 1796402127,
       "currency": "EUR",
       "quote": {
@@ -2942,7 +2944,7 @@
       "name": "OMV",
       "symbol": "OMV.VI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:28+00:00",
+      "fetchedAt": "2026-12-05T01:25:49+00:00",
       "quoteTime": 1796402100,
       "currency": "EUR",
       "quote": {
@@ -2965,7 +2967,7 @@
       "name": "PKO은행",
       "symbol": "PKO.WA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:28+00:00",
+      "fetchedAt": "2026-12-05T01:25:49+00:00",
       "quoteTime": 1796400170,
       "currency": "PLN",
       "quote": {
@@ -2988,7 +2990,7 @@
       "name": "케리그룹",
       "symbol": "KRZ.IR",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:29+00:00",
+      "fetchedAt": "2026-12-05T01:25:50+00:00",
       "quoteTime": 1796401816,
       "currency": "EUR",
       "quote": {
@@ -3011,7 +3013,7 @@
       "name": "헬레닉텔레콤",
       "symbol": "HTO.AT",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:29+00:00",
+      "fetchedAt": "2026-12-05T01:25:50+00:00",
       "quoteTime": 1796397296,
       "currency": "EUR",
       "quote": {
@@ -3034,7 +3036,7 @@
       "name": "중국공상은행",
       "symbol": "601398.SS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:30+00:00",
+      "fetchedAt": "2026-12-05T01:25:51+00:00",
       "quoteTime": 1796367601,
       "currency": "CNY",
       "quote": {
@@ -3057,7 +3059,7 @@
       "name": "폭스콘",
       "symbol": "2317.TW",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:31+00:00",
+      "fetchedAt": "2026-12-05T01:25:52+00:00",
       "quoteTime": 1796362208,
       "currency": "TWD",
       "quote": {
@@ -3080,7 +3082,7 @@
       "name": "OCBC은행",
       "symbol": "O39.SI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:31+00:00",
+      "fetchedAt": "2026-12-05T01:25:52+00:00",
       "quoteTime": 1796375668,
       "currency": "SGD",
       "quote": {
@@ -3103,7 +3105,7 @@
       "name": "퍼블릭은행",
       "symbol": "1295.KL",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:32+00:00",
+      "fetchedAt": "2026-12-05T01:25:53+00:00",
       "quoteTime": 1796374311,
       "currency": "MYR",
       "quote": {
@@ -3126,7 +3128,7 @@
       "name": "뱅크라크얏인도네시아",
       "symbol": "BBRI.JK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:33+00:00",
+      "fetchedAt": "2026-12-05T01:25:54+00:00",
       "quoteTime": 1796375687,
       "currency": "IDR",
       "quote": {
@@ -3149,7 +3151,7 @@
       "name": "태국공항공사",
       "symbol": "AOT.BK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:33+00:00",
+      "fetchedAt": "2026-12-05T01:25:54+00:00",
       "quoteTime": 1796377155,
       "currency": "THB",
       "quote": {
@@ -3172,7 +3174,7 @@
       "name": "커먼웰스은행",
       "symbol": "CBA.AX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:34+00:00",
+      "fetchedAt": "2026-12-05T01:25:55+00:00",
       "quoteTime": 1796361006,
       "currency": "AUD",
       "quote": {
@@ -3195,7 +3197,7 @@
       "name": "오클랜드공항",
       "symbol": "AIA.NZ",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:34+00:00",
+      "fetchedAt": "2026-12-05T01:25:56+00:00",
       "quoteTime": 1796356795,
       "currency": "NZD",
       "quote": {
@@ -3218,16 +3220,16 @@
       "name": "캐나다왕립은행",
       "symbol": "RY.TO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:35+00:00",
-      "quoteTime": 1796408801,
+      "fetchedAt": "2026-12-05T01:25:56+00:00",
+      "quoteTime": 1796418000,
       "currency": "CAD",
       "quote": {
-        "price": 270.02,
-        "change": 2.490001220703107,
-        "percent": 0.9307372003381472,
+        "price": 269.48,
+        "change": 1.9500012207031432,
+        "percent": 0.7288906775317664,
         "currency": "CAD",
-        "timestamp": 1796408801,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796418000,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -3241,16 +3243,16 @@
       "name": "월마트멕시코",
       "symbol": "WALMEX.MX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:36+00:00",
-      "quoteTime": 1796407653,
+      "fetchedAt": "2026-12-05T01:25:57+00:00",
+      "quoteTime": 1796417997,
       "currency": "MXN",
       "quote": {
-        "price": 53.72,
-        "change": 0.46999999999999886,
-        "percent": 0.8826291079812185,
+        "price": 53.26,
+        "change": 0.00999999999999801,
+        "percent": 0.01877934272300096,
         "currency": "MXN",
-        "timestamp": 1796407653,
-        "date": "2026-12-04 18:07 UTC",
+        "timestamp": 1796417997,
+        "date": "2026-12-04 20:59 UTC",
         "open": null
       }
     },
@@ -3264,16 +3266,16 @@
       "name": "발레",
       "symbol": "VALE3.SA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:36+00:00",
-      "quoteTime": 1796407954,
+      "fetchedAt": "2026-12-05T01:25:58+00:00",
+      "quoteTime": 1796418342,
       "currency": "BRL",
       "quote": {
-        "price": 58.3,
-        "change": 0.5499999999999972,
-        "percent": 0.9523809523809474,
+        "price": 58.4,
+        "change": 0.6499999999999986,
+        "percent": 1.125541125541123,
         "currency": "BRL",
-        "timestamp": 1796407954,
-        "date": "2026-12-04 18:12 UTC",
+        "timestamp": 1796418342,
+        "date": "2026-12-04 21:05 UTC",
         "open": null
       }
     },
@@ -3287,16 +3289,16 @@
       "name": "YPF",
       "symbol": "YPFD.BA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:37+00:00",
-      "quoteTime": 1796407652,
+      "fetchedAt": "2026-12-05T01:25:58+00:00",
+      "quoteTime": 1796418710,
       "currency": "ARS",
       "quote": {
-        "price": 5815.0,
-        "change": 120.0,
-        "percent": 2.1071115013169446,
+        "price": 5825.0,
+        "change": 130.0,
+        "percent": 2.28270412642669,
         "currency": "ARS",
-        "timestamp": 1796407652,
-        "date": "2026-12-04 18:07 UTC",
+        "timestamp": 1796418710,
+        "date": "2026-12-04 21:11 UTC",
         "open": null
       }
     },
@@ -3310,16 +3312,16 @@
       "name": "코펙",
       "symbol": "COPEC.SN",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:37+00:00",
-      "quoteTime": 1796406455,
+      "fetchedAt": "2026-12-05T01:25:59+00:00",
+      "quoteTime": 1796410782,
       "currency": "CLP",
       "quote": {
-        "price": 6770.5,
-        "change": 60.5,
-        "percent": 0.9016393442622952,
+        "price": 6771.4,
+        "change": 61.399999999999636,
+        "percent": 0.9150521609537949,
         "currency": "CLP",
-        "timestamp": 1796406455,
-        "date": "2026-12-04 17:47 UTC",
+        "timestamp": 1796410782,
+        "date": "2026-12-04 18:59 UTC",
         "open": null
       }
     },
@@ -3333,7 +3335,7 @@
       "name": "알라지은행",
       "symbol": "1120.SR",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:38+00:00",
+      "fetchedAt": "2026-12-05T01:26:00+00:00",
       "quoteTime": 1796300365,
       "currency": "SAR",
       "quote": {
@@ -3356,7 +3358,7 @@
       "name": "에미레이츠NBD",
       "symbol": "EMIRATESNBD.AE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:39+00:00",
+      "fetchedAt": "2026-12-05T01:26:00+00:00",
       "quoteTime": 1796382002,
       "currency": "AED",
       "quote": {
@@ -3379,7 +3381,7 @@
       "name": "인더스트리즈카타르",
       "symbol": "IQCD.QA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:39+00:00",
+      "fetchedAt": "2026-12-05T01:26:01+00:00",
       "quoteTime": 1796292568,
       "currency": "QAR",
       "quote": {
@@ -3402,7 +3404,7 @@
       "name": "하포알림은행",
       "symbol": "POLI.TA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:40+00:00",
+      "fetchedAt": "2026-12-05T01:26:01+00:00",
       "quoteTime": 1796384815,
       "currency": "ILA",
       "quote": {
@@ -3425,7 +3427,7 @@
       "name": "튀프라시",
       "symbol": "TUPRS.IS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:41+00:00",
+      "fetchedAt": "2026-12-05T01:26:02+00:00",
       "quoteTime": 1796396975,
       "currency": "TRY",
       "quote": {
@@ -3448,7 +3450,7 @@
       "name": "퍼스트랜드",
       "symbol": "FSR.JO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:41+00:00",
+      "fetchedAt": "2026-12-05T01:26:03+00:00",
       "quoteTime": 1796396981,
       "currency": "ZAc",
       "quote": {
@@ -3471,13 +3473,13 @@
       "name": "엘스웨디일렉트릭",
       "symbol": "SWDY.CA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:42+00:00",
+      "fetchedAt": "2026-12-05T01:26:03+00:00",
       "quoteTime": 1721764800,
       "currency": "EGP",
       "quote": {
         "price": 47.69,
-        "change": null,
-        "percent": null,
+        "change": 0.2100004577636696,
+        "percent": 0.442292459537329,
         "currency": "EGP",
         "timestamp": 1721764800,
         "date": "2024-07-23 20:00 UTC",
@@ -3494,16 +3496,16 @@
       "name": "마이크로소프트",
       "symbol": "MSFT",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:42+00:00",
-      "quoteTime": 1796408861,
+      "fetchedAt": "2026-12-05T01:26:04+00:00",
+      "quoteTime": 1796418001,
       "currency": "USD",
       "quote": {
-        "price": 449.585,
-        "change": -17.52498535156252,
-        "percent": -3.7517899212479118,
+        "price": 450.0,
+        "change": -17.1099853515625,
+        "percent": -3.6629457489942023,
         "currency": "USD",
-        "timestamp": 1796408861,
-        "date": "2026-12-04 18:27 UTC",
+        "timestamp": 1796418001,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -3517,7 +3519,7 @@
       "name": "현대자동차",
       "symbol": "005380.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:43+00:00",
+      "fetchedAt": "2026-12-05T01:26:05+00:00",
       "quoteTime": 1796365810,
       "currency": "KRW",
       "quote": {
@@ -3540,7 +3542,7 @@
       "name": "소프트뱅크그룹",
       "symbol": "9984.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:44+00:00",
+      "fetchedAt": "2026-12-05T01:26:05+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -3563,7 +3565,7 @@
       "name": "BYD",
       "symbol": "1211.HK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:44+00:00",
+      "fetchedAt": "2026-12-05T01:26:06+00:00",
       "quoteTime": 1796371692,
       "currency": "HKD",
       "quote": {
@@ -3586,16 +3588,16 @@
       "name": "비트코인",
       "symbol": "BTC-USD",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:26:57+00:00",
-      "quoteTime": 1796408812,
+      "fetchedAt": "2026-12-05T01:25:17+00:00",
+      "quoteTime": 1796433914,
       "currency": "USD",
       "quote": {
-        "price": 49732.27,
-        "change": -3028.620625000003,
-        "percent": -5.7402757783715925,
+        "price": 44301.63,
+        "change": -8459.260625000003,
+        "percent": -16.033202860665323,
         "currency": "USD",
-        "timestamp": 1796408812,
-        "date": "2026-12-04 18:26 UTC",
+        "timestamp": 1796433914,
+        "date": "2026-12-05 01:25 UTC",
         "open": null
       }
     },
@@ -3609,16 +3611,16 @@
       "name": "셸",
       "symbol": "SHEL.L",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:45+00:00",
-      "quoteTime": 1796402430,
+      "fetchedAt": "2026-12-05T01:26:07+00:00",
+      "quoteTime": 1796408233,
       "currency": "GBp",
       "quote": {
         "price": 3757.5,
         "change": -8.0,
         "percent": -0.21245518523436463,
         "currency": "GBp",
-        "timestamp": 1796402430,
-        "date": "2026-12-04 16:40 UTC",
+        "timestamp": 1796408233,
+        "date": "2026-12-04 18:17 UTC",
         "open": null
       }
     },
@@ -3632,7 +3634,7 @@
       "name": "알리안츠",
       "symbol": "ALV.DE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:46+00:00",
+      "fetchedAt": "2026-12-05T01:26:07+00:00",
       "quoteTime": 1796402114,
       "currency": "EUR",
       "quote": {
@@ -3655,7 +3657,7 @@
       "name": "에어버스",
       "symbol": "AIR.PA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:46+00:00",
+      "fetchedAt": "2026-12-05T01:26:08+00:00",
       "quoteTime": 1796402362,
       "currency": "EUR",
       "quote": {
@@ -3678,7 +3680,7 @@
       "name": "ING그룹",
       "symbol": "INGA.AS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:47+00:00",
+      "fetchedAt": "2026-12-05T01:26:08+00:00",
       "quoteTime": 1796402309,
       "currency": "EUR",
       "quote": {
@@ -3701,7 +3703,7 @@
       "name": "노바티스",
       "symbol": "NOVN.SW",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:47+00:00",
+      "fetchedAt": "2026-12-05T01:26:09+00:00",
       "quoteTime": 1796401879,
       "currency": "CHF",
       "quote": {
@@ -3724,7 +3726,7 @@
       "name": "인테사산파올로",
       "symbol": "ISP.MI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:48+00:00",
+      "fetchedAt": "2026-12-05T01:26:10+00:00",
       "quoteTime": 1796402363,
       "currency": "EUR",
       "quote": {
@@ -3747,7 +3749,7 @@
       "name": "이베르드롤라",
       "symbol": "IBE.MC",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:49+00:00",
+      "fetchedAt": "2026-12-05T01:26:10+00:00",
       "quoteTime": 1796402582,
       "currency": "EUR",
       "quote": {
@@ -3770,7 +3772,7 @@
       "name": "에릭슨",
       "symbol": "ERIC-B.ST",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:49+00:00",
+      "fetchedAt": "2026-12-05T01:26:11+00:00",
       "quoteTime": 1796401794,
       "currency": "SEK",
       "quote": {
@@ -3793,7 +3795,7 @@
       "name": "머스크",
       "symbol": "MAERSK-B.CO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:50+00:00",
+      "fetchedAt": "2026-12-05T01:26:12+00:00",
       "quoteTime": 1796399970,
       "currency": "DKK",
       "quote": {
@@ -3816,7 +3818,7 @@
       "name": "노르스크하이드로",
       "symbol": "NHY.OL",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:51+00:00",
+      "fetchedAt": "2026-12-05T01:26:12+00:00",
       "quoteTime": 1796397928,
       "currency": "NOK",
       "quote": {
@@ -3839,7 +3841,7 @@
       "name": "삼포",
       "symbol": "SAMPO.HE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:51+00:00",
+      "fetchedAt": "2026-12-05T01:26:13+00:00",
       "quoteTime": 1796401779,
       "currency": "EUR",
       "quote": {
@@ -3862,7 +3864,7 @@
       "name": "UCB",
       "symbol": "UCB.BR",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:52+00:00",
+      "fetchedAt": "2026-12-05T01:26:14+00:00",
       "quoteTime": 1796402128,
       "currency": "EUR",
       "quote": {
@@ -3885,7 +3887,7 @@
       "name": "제로니모마르틴스",
       "symbol": "JMT.LS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:52+00:00",
+      "fetchedAt": "2026-12-05T01:26:15+00:00",
       "quoteTime": 1796402125,
       "currency": "EUR",
       "quote": {
@@ -3908,7 +3910,7 @@
       "name": "에르스테그룹",
       "symbol": "EBS.VI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:53+00:00",
+      "fetchedAt": "2026-12-05T01:26:16+00:00",
       "quoteTime": 1796402117,
       "currency": "EUR",
       "quote": {
@@ -3931,7 +3933,7 @@
       "name": "디노폴스카",
       "symbol": "DNP.WA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:54+00:00",
+      "fetchedAt": "2026-12-05T01:26:16+00:00",
       "quoteTime": 1796400170,
       "currency": "PLN",
       "quote": {
@@ -3954,7 +3956,7 @@
       "name": "그리스국립은행",
       "symbol": "ETE.AT",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:54+00:00",
+      "fetchedAt": "2026-12-05T01:26:17+00:00",
       "quoteTime": 1796397161,
       "currency": "EUR",
       "quote": {
@@ -3977,7 +3979,7 @@
       "name": "중국농업은행",
       "symbol": "601288.SS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:55+00:00",
+      "fetchedAt": "2026-12-05T01:26:18+00:00",
       "quoteTime": 1796367601,
       "currency": "CNY",
       "quote": {
@@ -4000,7 +4002,7 @@
       "name": "미디어텍",
       "symbol": "2454.TW",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:55+00:00",
+      "fetchedAt": "2026-12-05T01:26:18+00:00",
       "quoteTime": 1796362203,
       "currency": "TWD",
       "quote": {
@@ -4023,7 +4025,7 @@
       "name": "HDFC은행",
       "symbol": "HDFCBANK.NS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:56+00:00",
+      "fetchedAt": "2026-12-05T01:26:19+00:00",
       "quoteTime": 1796378321,
       "currency": "INR",
       "quote": {
@@ -4046,7 +4048,7 @@
       "name": "UOB은행",
       "symbol": "U11.SI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:57+00:00",
+      "fetchedAt": "2026-12-05T01:26:20+00:00",
       "quoteTime": 1796375737,
       "currency": "SGD",
       "quote": {
@@ -4069,7 +4071,7 @@
       "name": "테나가나시오날",
       "symbol": "5347.KL",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:57+00:00",
+      "fetchedAt": "2026-12-05T01:26:21+00:00",
       "quoteTime": 1796374598,
       "currency": "MYR",
       "quote": {
@@ -4092,7 +4094,7 @@
       "name": "텔콤인도네시아",
       "symbol": "TLKM.JK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:58+00:00",
+      "fetchedAt": "2026-12-05T01:26:22+00:00",
       "quoteTime": 1796375676,
       "currency": "IDR",
       "quote": {
@@ -4115,7 +4117,7 @@
       "name": "CP올",
       "symbol": "CPALL.BK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:58+00:00",
+      "fetchedAt": "2026-12-05T01:26:22+00:00",
       "quoteTime": 1796377155,
       "currency": "THB",
       "quote": {
@@ -4138,7 +4140,7 @@
       "name": "CSL",
       "symbol": "CSL.AX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:27:59+00:00",
+      "fetchedAt": "2026-12-05T01:26:23+00:00",
       "quoteTime": 1796361357,
       "currency": "AUD",
       "quote": {
@@ -4161,7 +4163,7 @@
       "name": "스파크뉴질랜드",
       "symbol": "SPK.NZ",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:00+00:00",
+      "fetchedAt": "2026-12-05T01:26:24+00:00",
       "quoteTime": 1796356796,
       "currency": "NZD",
       "quote": {
@@ -4184,16 +4186,16 @@
       "name": "토론토도미니언은행",
       "symbol": "TD.TO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:00+00:00",
-      "quoteTime": 1796408877,
+      "fetchedAt": "2026-12-05T01:26:24+00:00",
+      "quoteTime": 1796418000,
       "currency": "CAD",
       "quote": {
-        "price": 160.09,
-        "change": -0.4000054931640591,
-        "percent": -0.2492401267822855,
+        "price": 160.19,
+        "change": -0.3000054931640648,
+        "percent": -0.1869309507730332,
         "currency": "CAD",
-        "timestamp": 1796408877,
-        "date": "2026-12-04 18:27 UTC",
+        "timestamp": 1796418000,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -4207,16 +4209,16 @@
       "name": "바노르테",
       "symbol": "GFNORTEO.MX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:01+00:00",
-      "quoteTime": 1796407679,
+      "fetchedAt": "2026-12-05T01:26:25+00:00",
+      "quoteTime": 1796417997,
       "currency": "MXN",
       "quote": {
-        "price": 200.82,
-        "change": -2.549995117187507,
-        "percent": -1.2538698816991798,
+        "price": 199.75,
+        "change": -3.6199951171875,
+        "percent": -1.7800045257913084,
         "currency": "MXN",
-        "timestamp": 1796407679,
-        "date": "2026-12-04 18:07 UTC",
+        "timestamp": 1796417997,
+        "date": "2026-12-04 20:59 UTC",
         "open": null
       }
     },
@@ -4230,16 +4232,16 @@
       "name": "이타우우니방쿠",
       "symbol": "ITUB4.SA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:02+00:00",
-      "quoteTime": 1796407980,
+      "fetchedAt": "2026-12-05T01:26:26+00:00",
+      "quoteTime": 1796418338,
       "currency": "BRL",
       "quote": {
-        "price": 40.92,
-        "change": 0.26999847412109546,
-        "percent": 0.664202863434598,
+        "price": 40.81,
+        "change": 0.15999847412109602,
+        "percent": 0.39360016756515154,
         "currency": "BRL",
-        "timestamp": 1796407980,
-        "date": "2026-12-04 18:13 UTC",
+        "timestamp": 1796418338,
+        "date": "2026-12-04 21:05 UTC",
         "open": null
       }
     },
@@ -4253,16 +4255,16 @@
       "name": "팜파에네르히아",
       "symbol": "PAMP.BA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:02+00:00",
-      "quoteTime": 1796407674,
+      "fetchedAt": "2026-12-05T01:26:27+00:00",
+      "quoteTime": 1796417989,
       "currency": "ARS",
       "quote": {
-        "price": 4415.0,
-        "change": 115.0,
-        "percent": 2.6744186046511627,
+        "price": 4352.5,
+        "change": 52.5,
+        "percent": 1.2209302325581395,
         "currency": "ARS",
-        "timestamp": 1796407674,
-        "date": "2026-12-04 18:07 UTC",
+        "timestamp": 1796417989,
+        "date": "2026-12-04 20:59 UTC",
         "open": null
       }
     },
@@ -4276,16 +4278,16 @@
       "name": "팔라벨라",
       "symbol": "FALABELLA.SN",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:03+00:00",
-      "quoteTime": 1796406434,
+      "fetchedAt": "2026-12-05T01:26:27+00:00",
+      "quoteTime": 1796410976,
       "currency": "CLP",
       "quote": {
-        "price": 6793.5,
-        "change": 28.5,
-        "percent": 0.42128603104212864,
+        "price": 6681.0,
+        "change": -84.0,
+        "percent": -1.2416851441241685,
         "currency": "CLP",
-        "timestamp": 1796406434,
-        "date": "2026-12-04 17:47 UTC",
+        "timestamp": 1796410976,
+        "date": "2026-12-04 19:02 UTC",
         "open": null
       }
     },
@@ -4299,7 +4301,7 @@
       "name": "SABIC",
       "symbol": "2010.SR",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:03+00:00",
+      "fetchedAt": "2026-12-05T01:26:28+00:00",
       "quoteTime": 1796300252,
       "currency": "SAR",
       "quote": {
@@ -4322,7 +4324,7 @@
       "name": "두바이이슬람은행",
       "symbol": "DIB.AE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:04+00:00",
+      "fetchedAt": "2026-12-05T01:26:29+00:00",
       "quoteTime": 1796381996,
       "currency": "AED",
       "quote": {
@@ -4345,7 +4347,7 @@
       "name": "카타르이슬람은행",
       "symbol": "QIBK.QA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:05+00:00",
+      "fetchedAt": "2026-12-05T01:26:29+00:00",
       "quoteTime": 1796292555,
       "currency": "QAR",
       "quote": {
@@ -4368,7 +4370,7 @@
       "name": "나이스",
       "symbol": "NICE.TA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:05+00:00",
+      "fetchedAt": "2026-12-05T01:26:30+00:00",
       "quoteTime": 1796384688,
       "currency": "ILA",
       "quote": {
@@ -4391,7 +4393,7 @@
       "name": "아셀산",
       "symbol": "ASELS.IS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:06+00:00",
+      "fetchedAt": "2026-12-05T01:26:31+00:00",
       "quoteTime": 1796396997,
       "currency": "TRY",
       "quote": {
@@ -4414,7 +4416,7 @@
       "name": "스탠다드은행",
       "symbol": "SBK.JO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:07+00:00",
+      "fetchedAt": "2026-12-05T01:26:32+00:00",
       "quoteTime": 1796396671,
       "currency": "ZAc",
       "quote": {
@@ -4437,13 +4439,13 @@
       "name": "텔레콤이집트",
       "symbol": "ETEL.CA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:07+00:00",
+      "fetchedAt": "2026-12-05T01:26:32+00:00",
       "quoteTime": 1721764800,
       "currency": "EGP",
       "quote": {
         "price": 32.77,
-        "change": null,
-        "percent": null,
+        "change": 0.31999923706055,
+        "percent": 0.9861301372479943,
         "currency": "EGP",
         "timestamp": 1721764800,
         "date": "2024-07-23 20:00 UTC",
@@ -4460,16 +4462,16 @@
       "name": "알파벳",
       "symbol": "GOOGL",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:08+00:00",
-      "quoteTime": 1796408887,
+      "fetchedAt": "2026-12-05T01:26:33+00:00",
+      "quoteTime": 1796418001,
       "currency": "USD",
       "quote": {
-        "price": 285.04,
-        "change": -6.6699914550781045,
-        "percent": -2.2865145694213393,
+        "price": 285.39,
+        "change": -6.319991455078139,
+        "percent": -2.166532391829776,
         "currency": "USD",
-        "timestamp": 1796408887,
-        "date": "2026-12-04 18:28 UTC",
+        "timestamp": 1796418001,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -4483,7 +4485,7 @@
       "name": "NAVER",
       "symbol": "035420.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:08+00:00",
+      "fetchedAt": "2026-12-05T01:26:34+00:00",
       "quoteTime": 1796365817,
       "currency": "KRW",
       "quote": {
@@ -4506,7 +4508,7 @@
       "name": "도쿄일렉트론",
       "symbol": "8035.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:09+00:00",
+      "fetchedAt": "2026-12-05T01:26:35+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -4529,16 +4531,16 @@
       "name": "유니레버",
       "symbol": "ULVR.L",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:10+00:00",
-      "quoteTime": 1796402192,
+      "fetchedAt": "2026-12-05T01:26:35+00:00",
+      "quoteTime": 1796408137,
       "currency": "GBp",
       "quote": {
         "price": 5108.0,
         "change": 73.0,
         "percent": 1.4498510427010924,
         "currency": "GBp",
-        "timestamp": 1796402192,
-        "date": "2026-12-04 16:36 UTC",
+        "timestamp": 1796408137,
+        "date": "2026-12-04 18:15 UTC",
         "open": null
       }
     },
@@ -4552,7 +4554,7 @@
       "name": "도이체텔레콤",
       "symbol": "DTE.DE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:10+00:00",
+      "fetchedAt": "2026-12-05T01:26:36+00:00",
       "quoteTime": 1796402116,
       "currency": "EUR",
       "quote": {
@@ -4575,7 +4577,7 @@
       "name": "슈나이더일렉트릭",
       "symbol": "SU.PA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:11+00:00",
+      "fetchedAt": "2026-12-05T01:26:37+00:00",
       "quoteTime": 1796402210,
       "currency": "EUR",
       "quote": {
@@ -4598,7 +4600,7 @@
       "name": "프로서스",
       "symbol": "PRX.AS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:11+00:00",
+      "fetchedAt": "2026-12-05T01:26:38+00:00",
       "quoteTime": 1796402313,
       "currency": "EUR",
       "quote": {
@@ -4621,7 +4623,7 @@
       "name": "UBS",
       "symbol": "UBSG.SW",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:12+00:00",
+      "fetchedAt": "2026-12-05T01:26:38+00:00",
       "quoteTime": 1796401879,
       "currency": "CHF",
       "quote": {
@@ -4644,7 +4646,7 @@
       "name": "유니크레디트",
       "symbol": "UCG.MI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:13+00:00",
+      "fetchedAt": "2026-12-05T01:26:39+00:00",
       "quoteTime": 1796402211,
       "currency": "EUR",
       "quote": {
@@ -4667,7 +4669,7 @@
       "name": "인디텍스",
       "symbol": "ITX.MC",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:13+00:00",
+      "fetchedAt": "2026-12-05T01:26:40+00:00",
       "quoteTime": 1796402552,
       "currency": "EUR",
       "quote": {
@@ -4690,7 +4692,7 @@
       "name": "인베스토르",
       "symbol": "INVE-B.ST",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:14+00:00",
+      "fetchedAt": "2026-12-05T01:26:40+00:00",
       "quoteTime": 1796401793,
       "currency": "SEK",
       "quote": {
@@ -4713,7 +4715,7 @@
       "name": "오르클라",
       "symbol": "ORK.OL",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:14+00:00",
+      "fetchedAt": "2026-12-05T01:26:41+00:00",
       "quoteTime": 1796398165,
       "currency": "NOK",
       "quote": {
@@ -4736,7 +4738,7 @@
       "name": "AIA그룹",
       "symbol": "1299.HK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:15+00:00",
+      "fetchedAt": "2026-12-05T01:26:41+00:00",
       "quoteTime": 1796371692,
       "currency": "HKD",
       "quote": {
@@ -4759,7 +4761,7 @@
       "name": "페트로차이나",
       "symbol": "601857.SS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:16+00:00",
+      "fetchedAt": "2026-12-05T01:26:42+00:00",
       "quoteTime": 1796367602,
       "currency": "CNY",
       "quote": {
@@ -4782,7 +4784,7 @@
       "name": "델타전자",
       "symbol": "2308.TW",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:16+00:00",
+      "fetchedAt": "2026-12-05T01:26:43+00:00",
       "quoteTime": 1796362208,
       "currency": "TWD",
       "quote": {
@@ -4805,7 +4807,7 @@
       "name": "ICICI은행",
       "symbol": "ICICIBANK.NS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:17+00:00",
+      "fetchedAt": "2026-12-05T01:26:43+00:00",
       "quoteTime": 1796378321,
       "currency": "INR",
       "quote": {
@@ -4828,7 +4830,7 @@
       "name": "싱텔",
       "symbol": "Z74.SI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:18+00:00",
+      "fetchedAt": "2026-12-05T01:26:44+00:00",
       "quoteTime": 1796375752,
       "currency": "SGD",
       "quote": {
@@ -4851,7 +4853,7 @@
       "name": "아스트라인터내셔널",
       "symbol": "ASII.JK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:18+00:00",
+      "fetchedAt": "2026-12-05T01:26:45+00:00",
       "quoteTime": 1796375661,
       "currency": "IDR",
       "quote": {
@@ -4874,7 +4876,7 @@
       "name": "어드밴스드인포서비스",
       "symbol": "ADVANC.BK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:19+00:00",
+      "fetchedAt": "2026-12-05T01:26:45+00:00",
       "quoteTime": 1796377155,
       "currency": "THB",
       "quote": {
@@ -4897,7 +4899,7 @@
       "name": "내셔널오스트레일리아은행",
       "symbol": "NAB.AX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:19+00:00",
+      "fetchedAt": "2026-12-05T01:26:46+00:00",
       "quoteTime": 1796361357,
       "currency": "AUD",
       "quote": {
@@ -4920,16 +4922,16 @@
       "name": "엔브리지",
       "symbol": "ENB.TO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:20+00:00",
-      "quoteTime": 1796408882,
+      "fetchedAt": "2026-12-05T01:26:47+00:00",
+      "quoteTime": 1796418000,
       "currency": "CAD",
       "quote": {
-        "price": 69.12,
-        "change": -0.04000366210937045,
-        "percent": -0.05784219200567686,
+        "price": 69.22,
+        "change": 0.05999633789062386,
+        "percent": 0.08675005019338078,
         "currency": "CAD",
-        "timestamp": 1796408882,
-        "date": "2026-12-04 18:28 UTC",
+        "timestamp": 1796418000,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -4943,16 +4945,16 @@
       "name": "WEG",
       "symbol": "WEGE3.SA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:21+00:00",
-      "quoteTime": 1796407980,
+      "fetchedAt": "2026-12-05T01:26:47+00:00",
+      "quoteTime": 1796418332,
       "currency": "BRL",
       "quote": {
-        "price": 49.65,
-        "change": 0.6999992370605455,
-        "percent": 1.4300290626155046,
+        "price": 49.59,
+        "change": 0.6399992370605503,
+        "percent": 1.3074550093676407,
         "currency": "BRL",
-        "timestamp": 1796407980,
-        "date": "2026-12-04 18:13 UTC",
+        "timestamp": 1796418332,
+        "date": "2026-12-04 21:05 UTC",
         "open": null
       }
     },
@@ -4966,7 +4968,7 @@
       "name": "사우디내셔널은행",
       "symbol": "1180.SR",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:21+00:00",
+      "fetchedAt": "2026-12-05T01:26:48+00:00",
       "quoteTime": 1796300236,
       "currency": "SAR",
       "quote": {
@@ -4989,7 +4991,7 @@
       "name": "가란티BBVA",
       "symbol": "GARAN.IS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:22+00:00",
+      "fetchedAt": "2026-12-05T01:26:48+00:00",
       "quoteTime": 1796396987,
       "currency": "TRY",
       "quote": {
@@ -5012,7 +5014,7 @@
       "name": "MTN그룹",
       "symbol": "MTN.JO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:23+00:00",
+      "fetchedAt": "2026-12-05T01:26:49+00:00",
       "quoteTime": 1796396429,
       "currency": "ZAc",
       "quote": {
@@ -5035,16 +5037,16 @@
       "name": "아마존",
       "symbol": "AMZN",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:23+00:00",
-      "quoteTime": 1796408901,
+      "fetchedAt": "2026-12-05T01:26:50+00:00",
+      "quoteTime": 1796418001,
       "currency": "USD",
       "quote": {
-        "price": 253.065,
-        "change": -5.714998779296877,
-        "percent": -2.2084391399085566,
+        "price": 254.52,
+        "change": -4.259998779296865,
+        "percent": -1.6461854855057974,
         "currency": "USD",
-        "timestamp": 1796408901,
-        "date": "2026-12-04 18:28 UTC",
+        "timestamp": 1796418001,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -5058,7 +5060,7 @@
       "name": "카카오",
       "symbol": "035720.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:24+00:00",
+      "fetchedAt": "2026-12-05T01:26:50+00:00",
       "quoteTime": 1796365817,
       "currency": "KRW",
       "quote": {
@@ -5081,16 +5083,16 @@
       "name": "BP",
       "symbol": "BP.L",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:24+00:00",
-      "quoteTime": 1796402765,
+      "fetchedAt": "2026-12-05T01:26:51+00:00",
+      "quoteTime": 1796408137,
       "currency": "GBp",
       "quote": {
         "price": 566.5,
         "change": -3.0,
         "percent": -0.5267778753292361,
         "currency": "GBp",
-        "timestamp": 1796402765,
-        "date": "2026-12-04 16:46 UTC",
+        "timestamp": 1796408137,
+        "date": "2026-12-04 18:15 UTC",
         "open": null
       }
     },
@@ -5104,7 +5106,7 @@
       "name": "메르세데스벤츠",
       "symbol": "MBG.DE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:25+00:00",
+      "fetchedAt": "2026-12-05T01:26:52+00:00",
       "quoteTime": 1796402254,
       "currency": "EUR",
       "quote": {
@@ -5127,7 +5129,7 @@
       "name": "토탈에너지",
       "symbol": "TTE.PA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:26+00:00",
+      "fetchedAt": "2026-12-05T01:26:52+00:00",
       "quoteTime": 1796402284,
       "currency": "EUR",
       "quote": {
@@ -5150,7 +5152,7 @@
       "name": "하이네켄",
       "symbol": "HEIA.AS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:26+00:00",
+      "fetchedAt": "2026-12-05T01:26:53+00:00",
       "quoteTime": 1796402123,
       "currency": "EUR",
       "quote": {
@@ -5173,7 +5175,7 @@
       "name": "ABB",
       "symbol": "ABBN.SW",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:27+00:00",
+      "fetchedAt": "2026-12-05T01:26:54+00:00",
       "quoteTime": 1796401879,
       "currency": "CHF",
       "quote": {
@@ -5196,7 +5198,7 @@
       "name": "페라리",
       "symbol": "RACE.MI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:27+00:00",
+      "fetchedAt": "2026-12-05T01:26:54+00:00",
       "quoteTime": 1796402127,
       "currency": "EUR",
       "quote": {
@@ -5219,7 +5221,7 @@
       "name": "렙솔",
       "symbol": "REP.MC",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:28+00:00",
+      "fetchedAt": "2026-12-05T01:26:55+00:00",
       "quoteTime": 1796402262,
       "currency": "EUR",
       "quote": {
@@ -5242,7 +5244,7 @@
       "name": "SEB",
       "symbol": "SEB-A.ST",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:29+00:00",
+      "fetchedAt": "2026-12-05T01:26:56+00:00",
       "quoteTime": 1796401784,
       "currency": "SEK",
       "quote": {
@@ -5265,7 +5267,7 @@
       "name": "미쓰비시UFJ금융",
       "symbol": "8306.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:29+00:00",
+      "fetchedAt": "2026-12-05T01:26:56+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -5288,7 +5290,7 @@
       "name": "HSBC 홍콩",
       "symbol": "0005.HK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:30+00:00",
+      "fetchedAt": "2026-12-05T01:26:57+00:00",
       "quoteTime": 1796371692,
       "currency": "HKD",
       "quote": {
@@ -5311,7 +5313,7 @@
       "name": "초상은행",
       "symbol": "600036.SS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:31+00:00",
+      "fetchedAt": "2026-12-05T01:26:57+00:00",
       "quoteTime": 1796367600,
       "currency": "CNY",
       "quote": {
@@ -5334,7 +5336,7 @@
       "name": "푸본금융",
       "symbol": "2881.TW",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:31+00:00",
+      "fetchedAt": "2026-12-05T01:26:58+00:00",
       "quoteTime": 1796362215,
       "currency": "TWD",
       "quote": {
@@ -5357,7 +5359,7 @@
       "name": "인포시스",
       "symbol": "INFY.NS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:32+00:00",
+      "fetchedAt": "2026-12-05T01:26:59+00:00",
       "quoteTime": 1796378321,
       "currency": "INR",
       "quote": {
@@ -5380,7 +5382,7 @@
       "name": "웨스트팩",
       "symbol": "WBC.AX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:32+00:00",
+      "fetchedAt": "2026-12-05T01:27:00+00:00",
       "quoteTime": 1796361157,
       "currency": "AUD",
       "quote": {
@@ -5403,16 +5405,16 @@
       "name": "캐나다내셔널철도",
       "symbol": "CNR.TO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:33+00:00",
-      "quoteTime": 1796408912,
+      "fetchedAt": "2026-12-05T01:27:00+00:00",
+      "quoteTime": 1796418000,
       "currency": "CAD",
       "quote": {
-        "price": 183.47,
-        "change": -0.25000122070312614,
-        "percent": -0.13607730189528972,
+        "price": 183.4,
+        "change": -0.3200012207031193,
+        "percent": -0.17417876038368918,
         "currency": "CAD",
-        "timestamp": 1796408912,
-        "date": "2026-12-04 18:28 UTC",
+        "timestamp": 1796418000,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -5426,16 +5428,16 @@
       "name": "암베브",
       "symbol": "ABEV3.SA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:34+00:00",
-      "quoteTime": 1796408012,
+      "fetchedAt": "2026-12-05T01:27:01+00:00",
+      "quoteTime": 1796418335,
       "currency": "BRL",
       "quote": {
-        "price": 16.18,
-        "change": 0.20999973297119112,
-        "percent": 1.3149638663735677,
+        "price": 16.24,
+        "change": 0.26999973297118984,
+        "percent": 1.6906683059274792,
         "currency": "BRL",
-        "timestamp": 1796408012,
-        "date": "2026-12-04 18:13 UTC",
+        "timestamp": 1796418335,
+        "date": "2026-12-04 21:05 UTC",
         "open": null
       }
     },
@@ -5449,7 +5451,7 @@
       "name": "사우디텔레콤",
       "symbol": "7010.SR",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:34+00:00",
+      "fetchedAt": "2026-12-05T01:27:01+00:00",
       "quoteTime": 1796300389,
       "currency": "SAR",
       "quote": {
@@ -5472,7 +5474,7 @@
       "name": "앵글로아메리칸",
       "symbol": "AGL.JO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:35+00:00",
+      "fetchedAt": "2026-12-05T01:27:02+00:00",
       "quoteTime": 1796396547,
       "currency": "ZAc",
       "quote": {
@@ -5495,16 +5497,16 @@
       "name": "메타 플랫폼스",
       "symbol": "META",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:35+00:00",
-      "quoteTime": 1796408915,
+      "fetchedAt": "2026-12-05T01:27:03+00:00",
+      "quoteTime": 1796418001,
       "currency": "USD",
       "quote": {
-        "price": 630.23,
-        "change": 2.719990234375018,
-        "percent": 0.4334576647456085,
+        "price": 625.7,
+        "change": -1.8100097656249545,
+        "percent": -0.28844317022145877,
         "currency": "USD",
-        "timestamp": 1796408915,
-        "date": "2026-12-04 18:28 UTC",
+        "timestamp": 1796418001,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -5518,7 +5520,7 @@
       "name": "LG에너지솔루션",
       "symbol": "373220.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:36+00:00",
+      "fetchedAt": "2026-12-05T01:27:03+00:00",
       "quoteTime": 1796365805,
       "currency": "KRW",
       "quote": {
@@ -5541,16 +5543,16 @@
       "name": "GSK",
       "symbol": "GSK.L",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:37+00:00",
-      "quoteTime": 1796402430,
+      "fetchedAt": "2026-12-05T01:27:04+00:00",
+      "quoteTime": 1796408136,
       "currency": "GBp",
       "quote": {
         "price": 2007.0,
         "change": 27.0,
         "percent": 1.3636363636363635,
         "currency": "GBp",
-        "timestamp": 1796402430,
-        "date": "2026-12-04 16:40 UTC",
+        "timestamp": 1796408136,
+        "date": "2026-12-04 18:15 UTC",
         "open": null
       }
     },
@@ -5564,7 +5566,7 @@
       "name": "BMW",
       "symbol": "BMW.DE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:37+00:00",
+      "fetchedAt": "2026-12-05T01:27:05+00:00",
       "quoteTime": 1796402121,
       "currency": "EUR",
       "quote": {
@@ -5587,7 +5589,7 @@
       "name": "사노피",
       "symbol": "SAN.PA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:38+00:00",
+      "fetchedAt": "2026-12-05T01:27:05+00:00",
       "quoteTime": 1796402260,
       "currency": "EUR",
       "quote": {
@@ -5610,7 +5612,7 @@
       "name": "ASM인터내셔널",
       "symbol": "ASM.AS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:38+00:00",
+      "fetchedAt": "2026-12-05T01:27:06+00:00",
       "quoteTime": 1796402120,
       "currency": "EUR",
       "quote": {
@@ -5633,7 +5635,7 @@
       "name": "취리히보험",
       "symbol": "ZURN.SW",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:39+00:00",
+      "fetchedAt": "2026-12-05T01:27:07+00:00",
       "quoteTime": 1796401879,
       "currency": "CHF",
       "quote": {
@@ -5656,7 +5658,7 @@
       "name": "레오나르도",
       "symbol": "LDO.MI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:40+00:00",
+      "fetchedAt": "2026-12-05T01:27:07+00:00",
       "quoteTime": 1796402129,
       "currency": "EUR",
       "quote": {
@@ -5679,7 +5681,7 @@
       "name": "아마데우스IT",
       "symbol": "AMS.MC",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:40+00:00",
+      "fetchedAt": "2026-12-05T01:27:08+00:00",
       "quoteTime": 1796402123,
       "currency": "EUR",
       "quote": {
@@ -5702,7 +5704,7 @@
       "name": "NTT",
       "symbol": "9432.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:41+00:00",
+      "fetchedAt": "2026-12-05T01:27:09+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -5725,7 +5727,7 @@
       "name": "홍콩거래소",
       "symbol": "0388.HK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:41+00:00",
+      "fetchedAt": "2026-12-05T01:27:09+00:00",
       "quoteTime": 1796371692,
       "currency": "HKD",
       "quote": {
@@ -5748,7 +5750,7 @@
       "name": "중국핑안",
       "symbol": "601318.SS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:42+00:00",
+      "fetchedAt": "2026-12-05T01:27:10+00:00",
       "quoteTime": 1796367601,
       "currency": "CNY",
       "quote": {
@@ -5771,7 +5773,7 @@
       "name": "바르티에어텔",
       "symbol": "BHARTIARTL.NS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:43+00:00",
+      "fetchedAt": "2026-12-05T01:27:10+00:00",
       "quoteTime": 1796378326,
       "currency": "INR",
       "quote": {
@@ -5794,7 +5796,7 @@
       "name": "웨스파머스",
       "symbol": "WES.AX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:43+00:00",
+      "fetchedAt": "2026-12-05T01:27:11+00:00",
       "quoteTime": 1796361277,
       "currency": "AUD",
       "quote": {
@@ -5817,16 +5819,16 @@
       "name": "브룩필드자산운용",
       "symbol": "BAM.TO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:44+00:00",
-      "quoteTime": 1796408914,
+      "fetchedAt": "2026-12-05T01:27:12+00:00",
+      "quoteTime": 1796418000,
       "currency": "CAD",
       "quote": {
-        "price": 77.83,
-        "change": -1.2299975585937517,
-        "percent": -1.5557773799349834,
+        "price": 76.96,
+        "change": -2.0999975585937563,
+        "percent": -2.6562074670409452,
         "currency": "CAD",
-        "timestamp": 1796408914,
-        "date": "2026-12-04 18:28 UTC",
+        "timestamp": 1796418000,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -5840,16 +5842,16 @@
       "name": "테슬라",
       "symbol": "TSLA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:45+00:00",
-      "quoteTime": 1796408923,
+      "fetchedAt": "2026-12-05T01:27:12+00:00",
+      "quoteTime": 1796418001,
       "currency": "USD",
       "quote": {
-        "price": 411.0,
-        "change": -13.760009765625,
-        "percent": -3.2394786348219378,
+        "price": 410.65,
+        "change": -14.110009765625023,
+        "percent": -3.3218781055708786,
         "currency": "USD",
-        "timestamp": 1796408923,
-        "date": "2026-12-04 18:28 UTC",
+        "timestamp": 1796418001,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -5863,7 +5865,7 @@
       "name": "KB금융",
       "symbol": "105560.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:45+00:00",
+      "fetchedAt": "2026-12-05T01:27:13+00:00",
       "quoteTime": 1796365817,
       "currency": "KRW",
       "quote": {
@@ -5886,16 +5888,16 @@
       "name": "렐엑스",
       "symbol": "REL.L",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:46+00:00",
-      "quoteTime": 1796402430,
+      "fetchedAt": "2026-12-05T01:27:14+00:00",
+      "quoteTime": 1796408136,
       "currency": "GBp",
       "quote": {
         "price": 3241.0,
         "change": 142.0,
         "percent": 4.582123265569538,
         "currency": "GBp",
-        "timestamp": 1796402430,
-        "date": "2026-12-04 16:40 UTC",
+        "timestamp": 1796408136,
+        "date": "2026-12-04 18:15 UTC",
         "open": null
       }
     },
@@ -5909,7 +5911,7 @@
       "name": "BASF",
       "symbol": "BAS.DE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:46+00:00",
+      "fetchedAt": "2026-12-05T01:27:14+00:00",
       "quoteTime": 1796402113,
       "currency": "EUR",
       "quote": {
@@ -5932,7 +5934,7 @@
       "name": "BNP파리바",
       "symbol": "BNP.PA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:47+00:00",
+      "fetchedAt": "2026-12-05T01:27:15+00:00",
       "quoteTime": 1796402280,
       "currency": "EUR",
       "quote": {
@@ -5955,7 +5957,7 @@
       "name": "리치몬트",
       "symbol": "CFR.SW",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:48+00:00",
+      "fetchedAt": "2026-12-05T01:27:16+00:00",
       "quoteTime": 1796401879,
       "currency": "CHF",
       "quote": {
@@ -5978,7 +5980,7 @@
       "name": "제네랄리",
       "symbol": "G.MI",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:48+00:00",
+      "fetchedAt": "2026-12-05T01:27:16+00:00",
       "quoteTime": 1796402245,
       "currency": "EUR",
       "quote": {
@@ -6001,7 +6003,7 @@
       "name": "히타치",
       "symbol": "6501.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:49+00:00",
+      "fetchedAt": "2026-12-05T01:27:17+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -6024,7 +6026,7 @@
       "name": "차이나모바일",
       "symbol": "0941.HK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:49+00:00",
+      "fetchedAt": "2026-12-05T01:27:18+00:00",
       "quoteTime": 1796371692,
       "currency": "HKD",
       "quote": {
@@ -6047,7 +6049,7 @@
       "name": "우량예",
       "symbol": "000858.SZ",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:50+00:00",
+      "fetchedAt": "2026-12-05T01:27:18+00:00",
       "quoteTime": 1796367867,
       "currency": "CNY",
       "quote": {
@@ -6070,7 +6072,7 @@
       "name": "ITC",
       "symbol": "ITC.NS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:51+00:00",
+      "fetchedAt": "2026-12-05T01:27:19+00:00",
       "quoteTime": 1796378324,
       "currency": "INR",
       "quote": {
@@ -6093,7 +6095,7 @@
       "name": "포테스큐",
       "symbol": "FMG.AX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:51+00:00",
+      "fetchedAt": "2026-12-05T01:27:19+00:00",
       "quoteTime": 1796361259,
       "currency": "AUD",
       "quote": {
@@ -6116,16 +6118,16 @@
       "name": "캐나다내추럴리소시스",
       "symbol": "CNQ.TO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:52+00:00",
-      "quoteTime": 1796408896,
+      "fetchedAt": "2026-12-05T01:27:20+00:00",
+      "quoteTime": 1796417999,
       "currency": "CAD",
       "quote": {
-        "price": 66.835,
-        "change": -0.35500244140625625,
-        "percent": -0.5283560477852934,
+        "price": 67.0,
+        "change": -0.19000244140625,
+        "percent": -0.2827837989319075,
         "currency": "CAD",
-        "timestamp": 1796408896,
-        "date": "2026-12-04 18:28 UTC",
+        "timestamp": 1796417999,
+        "date": "2026-12-04 20:59 UTC",
         "open": null
       }
     },
@@ -6139,16 +6141,16 @@
       "name": "브로드컴",
       "symbol": "AVGO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:52+00:00",
-      "quoteTime": 1796408931,
+      "fetchedAt": "2026-12-05T01:27:21+00:00",
+      "quoteTime": 1796418000,
       "currency": "USD",
       "quote": {
-        "price": 317.541,
-        "change": -26.538986572265628,
-        "percent": -7.713028251555038,
+        "price": 317.18,
+        "change": -26.899986572265618,
+        "percent": -7.817945716705012,
         "currency": "USD",
-        "timestamp": 1796408931,
-        "date": "2026-12-04 18:28 UTC",
+        "timestamp": 1796418000,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -6162,7 +6164,7 @@
       "name": "셀트리온",
       "symbol": "068270.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:53+00:00",
+      "fetchedAt": "2026-12-05T01:27:21+00:00",
       "quoteTime": 1796365822,
       "currency": "KRW",
       "quote": {
@@ -6185,16 +6187,16 @@
       "name": "런던증권거래소그룹",
       "symbol": "LSEG.L",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:54+00:00",
-      "quoteTime": 1796402765,
+      "fetchedAt": "2026-12-05T01:27:22+00:00",
+      "quoteTime": 1796408136,
       "currency": "GBp",
       "quote": {
         "price": 10560.0,
         "change": 230.0,
         "percent": 2.2265246853823815,
         "currency": "GBp",
-        "timestamp": 1796402765,
-        "date": "2026-12-04 16:46 UTC",
+        "timestamp": 1796408136,
+        "date": "2026-12-04 18:15 UTC",
         "open": null
       }
     },
@@ -6208,7 +6210,7 @@
       "name": "라인메탈",
       "symbol": "RHM.DE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:54+00:00",
+      "fetchedAt": "2026-12-05T01:27:22+00:00",
       "quoteTime": 1796402170,
       "currency": "EUR",
       "quote": {
@@ -6231,7 +6233,7 @@
       "name": "사프란",
       "symbol": "SAF.PA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:55+00:00",
+      "fetchedAt": "2026-12-05T01:27:23+00:00",
       "quoteTime": 1796402250,
       "currency": "EUR",
       "quote": {
@@ -6254,7 +6256,7 @@
       "name": "닌텐도",
       "symbol": "7974.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:56+00:00",
+      "fetchedAt": "2026-12-05T01:27:24+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -6277,7 +6279,7 @@
       "name": "메이퇀",
       "symbol": "3690.HK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:56+00:00",
+      "fetchedAt": "2026-12-05T01:27:24+00:00",
       "quoteTime": 1796371692,
       "currency": "HKD",
       "quote": {
@@ -6300,7 +6302,7 @@
       "name": "CATL",
       "symbol": "300750.SZ",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:57+00:00",
+      "fetchedAt": "2026-12-05T01:27:25+00:00",
       "quoteTime": 1796367859,
       "currency": "CNY",
       "quote": {
@@ -6323,7 +6325,7 @@
       "name": "라르센앤드투브로",
       "symbol": "LT.NS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:57+00:00",
+      "fetchedAt": "2026-12-05T01:27:26+00:00",
       "quoteTime": 1796378321,
       "currency": "INR",
       "quote": {
@@ -6346,16 +6348,16 @@
       "name": "TSMC ADR",
       "symbol": "TSM",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:58+00:00",
-      "quoteTime": 1796408936,
+      "fetchedAt": "2026-12-05T01:27:26+00:00",
+      "quoteTime": 1796418002,
       "currency": "USD",
       "quote": {
-        "price": 360.68,
-        "change": -15.369987792968743,
-        "percent": -4.087219330380769,
+        "price": 358.41,
+        "change": -17.639987792968725,
+        "percent": -4.6908624825379,
         "currency": "USD",
-        "timestamp": 1796408936,
-        "date": "2026-12-04 18:28 UTC",
+        "timestamp": 1796418002,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -6369,7 +6371,7 @@
       "name": "기아",
       "symbol": "000270.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:59+00:00",
+      "fetchedAt": "2026-12-05T01:27:27+00:00",
       "quoteTime": 1796365807,
       "currency": "KRW",
       "quote": {
@@ -6392,16 +6394,16 @@
       "name": "리오틴토",
       "symbol": "RIO.L",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:28:59+00:00",
-      "quoteTime": 1796405249,
+      "fetchedAt": "2026-12-05T01:27:27+00:00",
+      "quoteTime": 1796408138,
       "currency": "GBp",
       "quote": {
         "price": 6171.0,
         "change": -1.0,
         "percent": -0.016202203499675955,
         "currency": "GBp",
-        "timestamp": 1796405249,
-        "date": "2026-12-04 17:27 UTC",
+        "timestamp": 1796408138,
+        "date": "2026-12-04 18:15 UTC",
         "open": null
       }
     },
@@ -6415,7 +6417,7 @@
       "name": "인피니언",
       "symbol": "IFX.DE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:00+00:00",
+      "fetchedAt": "2026-12-05T01:27:28+00:00",
       "quoteTime": 1796402348,
       "currency": "EUR",
       "quote": {
@@ -6438,7 +6440,7 @@
       "name": "에어리퀴드",
       "symbol": "AI.PA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:00+00:00",
+      "fetchedAt": "2026-12-05T01:27:29+00:00",
       "quoteTime": 1796402390,
       "currency": "EUR",
       "quote": {
@@ -6461,7 +6463,7 @@
       "name": "키엔스",
       "symbol": "6861.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:01+00:00",
+      "fetchedAt": "2026-12-05T01:27:29+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -6484,7 +6486,7 @@
       "name": "샤오미",
       "symbol": "1810.HK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:02+00:00",
+      "fetchedAt": "2026-12-05T01:27:30+00:00",
       "quoteTime": 1796371692,
       "currency": "HKD",
       "quote": {
@@ -6507,7 +6509,7 @@
       "name": "BYD A주",
       "symbol": "002594.SZ",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:02+00:00",
+      "fetchedAt": "2026-12-05T01:27:31+00:00",
       "quoteTime": 1796367858,
       "currency": "CNY",
       "quote": {
@@ -6530,16 +6532,16 @@
       "name": "버크셔 해서웨이 B",
       "symbol": "BRK-B",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:03+00:00",
-      "quoteTime": 1796408942,
+      "fetchedAt": "2026-12-05T01:27:31+00:00",
+      "quoteTime": 1796418035,
       "currency": "USD",
       "quote": {
-        "price": 579.98,
-        "change": 5.519978027343768,
-        "percent": 0.9608985510233669,
+        "price": 581.95,
+        "change": 7.4899780273437955,
+        "percent": 1.3038292902652695,
         "currency": "USD",
-        "timestamp": 1796408942,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418035,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -6553,7 +6555,7 @@
       "name": "삼성바이오로직스",
       "symbol": "207940.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:04+00:00",
+      "fetchedAt": "2026-12-05T01:27:32+00:00",
       "quoteTime": 1796365814,
       "currency": "KRW",
       "quote": {
@@ -6576,16 +6578,16 @@
       "name": "내셔널그리드",
       "symbol": "NG.L",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:04+00:00",
-      "quoteTime": 1796402128,
+      "fetchedAt": "2026-12-05T01:27:33+00:00",
+      "quoteTime": 1796408139,
       "currency": "GBp",
       "quote": {
         "price": 1282.0,
         "change": 14.5,
         "percent": 1.143984220907298,
         "currency": "GBp",
-        "timestamp": 1796402128,
-        "date": "2026-12-04 16:35 UTC",
+        "timestamp": 1796408139,
+        "date": "2026-12-04 18:15 UTC",
         "open": null
       }
     },
@@ -6599,7 +6601,7 @@
       "name": "도이체뵈르제",
       "symbol": "DB1.DE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:05+00:00",
+      "fetchedAt": "2026-12-05T01:27:34+00:00",
       "quoteTime": 1796402125,
       "currency": "EUR",
       "quote": {
@@ -6622,7 +6624,7 @@
       "name": "에르메스",
       "symbol": "RMS.PA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:05+00:00",
+      "fetchedAt": "2026-12-05T01:27:34+00:00",
       "quoteTime": 1796402101,
       "currency": "EUR",
       "quote": {
@@ -6645,7 +6647,7 @@
       "name": "패스트리테일링",
       "symbol": "9983.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:06+00:00",
+      "fetchedAt": "2026-12-05T01:27:35+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -6668,7 +6670,7 @@
       "name": "핑안보험",
       "symbol": "2318.HK",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:07+00:00",
+      "fetchedAt": "2026-12-05T01:27:36+00:00",
       "quoteTime": 1796371692,
       "currency": "HKD",
       "quote": {
@@ -6691,7 +6693,7 @@
       "name": "메이디그룹",
       "symbol": "000333.SZ",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:07+00:00",
+      "fetchedAt": "2026-12-05T01:27:37+00:00",
       "quoteTime": 1796367894,
       "currency": "CNY",
       "quote": {
@@ -6714,16 +6716,16 @@
       "name": "JP모건 체이스",
       "symbol": "JPM",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:08+00:00",
-      "quoteTime": 1796408947,
+      "fetchedAt": "2026-12-05T01:27:37+00:00",
+      "quoteTime": 1796418002,
       "currency": "USD",
       "quote": {
-        "price": 318.085,
-        "change": -2.8250036621093955,
-        "percent": -0.8803102520555517,
+        "price": 317.85,
+        "change": -3.0600036621093523,
+        "percent": -0.9535395055279339,
         "currency": "USD",
-        "timestamp": 1796408947,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418002,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -6737,7 +6739,7 @@
       "name": "포스코홀딩스",
       "symbol": "005490.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:08+00:00",
+      "fetchedAt": "2026-12-05T01:27:38+00:00",
       "quoteTime": 1796365804,
       "currency": "KRW",
       "quote": {
@@ -6760,7 +6762,7 @@
       "name": "리크루트홀딩스",
       "symbol": "6098.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:09+00:00",
+      "fetchedAt": "2026-12-05T01:27:39+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -6783,16 +6785,16 @@
       "name": "비자",
       "symbol": "V",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:10+00:00",
-      "quoteTime": 1796408943,
+      "fetchedAt": "2026-12-05T01:27:39+00:00",
+      "quoteTime": 1796418002,
       "currency": "USD",
       "quote": {
-        "price": 430.61,
-        "change": 0.28001342773438864,
-        "percent": 0.06506946679797918,
+        "price": 430.97,
+        "change": 0.6400134277344023,
+        "percent": 0.1487261979655058,
         "currency": "USD",
-        "timestamp": 1796408943,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418002,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -6806,7 +6808,7 @@
       "name": "삼성물산",
       "symbol": "028260.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:10+00:00",
+      "fetchedAt": "2026-12-05T01:27:40+00:00",
       "quoteTime": 1796365811,
       "currency": "KRW",
       "quote": {
@@ -6829,7 +6831,7 @@
       "name": "주가이제약",
       "symbol": "4519.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:11+00:00",
+      "fetchedAt": "2026-12-05T01:27:40+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -6852,16 +6854,16 @@
       "name": "월마트",
       "symbol": "WMT",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:11+00:00",
-      "quoteTime": 1796408950,
+      "fetchedAt": "2026-12-05T01:27:41+00:00",
+      "quoteTime": 1796418001,
       "currency": "USD",
       "quote": {
-        "price": 126.62,
-        "change": 0.5799990844726608,
-        "percent": 0.4601706444459479,
+        "price": 126.76,
+        "change": 0.7199990844726614,
+        "percent": 0.5712464925759628,
         "currency": "USD",
-        "timestamp": 1796408950,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418001,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -6875,7 +6877,7 @@
       "name": "LG화학",
       "symbol": "051910.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:12+00:00",
+      "fetchedAt": "2026-12-05T01:27:42+00:00",
       "quoteTime": 1796365813,
       "currency": "KRW",
       "quote": {
@@ -6898,7 +6900,7 @@
       "name": "도쿄해상홀딩스",
       "symbol": "8766.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:13+00:00",
+      "fetchedAt": "2026-12-05T01:27:42+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -6921,16 +6923,16 @@
       "name": "일라이 릴리",
       "symbol": "LLY",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:13+00:00",
-      "quoteTime": 1796408950,
+      "fetchedAt": "2026-12-05T01:27:43+00:00",
+      "quoteTime": 1796418177,
       "currency": "USD",
       "quote": {
-        "price": 1419.0,
-        "change": 28.050048828125,
-        "percent": 2.0166109358926136,
+        "price": 1424.07,
+        "change": 33.120048828124936,
+        "percent": 2.381110032048335,
         "currency": "USD",
-        "timestamp": 1796408950,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418177,
+        "date": "2026-12-04 21:02 UTC",
         "open": null
       }
     },
@@ -6944,7 +6946,7 @@
       "name": "현대모비스",
       "symbol": "012330.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:14+00:00",
+      "fetchedAt": "2026-12-05T01:27:44+00:00",
       "quoteTime": 1796365817,
       "currency": "KRW",
       "quote": {
@@ -6967,7 +6969,7 @@
       "name": "미쓰비시상사",
       "symbol": "8058.T",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:15+00:00",
+      "fetchedAt": "2026-12-05T01:27:44+00:00",
       "quoteTime": 1796365800,
       "currency": "JPY",
       "quote": {
@@ -6990,16 +6992,16 @@
       "name": "엑슨모빌",
       "symbol": "XOM",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:15+00:00",
-      "quoteTime": 1796408952,
+      "fetchedAt": "2026-12-05T01:27:45+00:00",
+      "quoteTime": 1796418159,
       "currency": "USD",
       "quote": {
-        "price": 162.31,
-        "change": 0.9400048828125023,
-        "percent": 0.5825152824289714,
+        "price": 162.3,
+        "change": 0.9300048828125114,
+        "percent": 0.576318343529191,
         "currency": "USD",
-        "timestamp": 1796408952,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418159,
+        "date": "2026-12-04 21:02 UTC",
         "open": null
       }
     },
@@ -7013,7 +7015,7 @@
       "name": "신한지주",
       "symbol": "055550.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:16+00:00",
+      "fetchedAt": "2026-12-05T01:27:46+00:00",
       "quoteTime": 1796365805,
       "currency": "KRW",
       "quote": {
@@ -7036,16 +7038,16 @@
       "name": "넷플릭스",
       "symbol": "NFLX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:17+00:00",
-      "quoteTime": 1796408952,
+      "fetchedAt": "2026-12-05T01:27:46+00:00",
+      "quoteTime": 1796418001,
       "currency": "USD",
       "quote": {
-        "price": 58.625,
-        "change": -1.154998779296875,
-        "percent": -1.9320823065939512,
+        "price": 57.98,
+        "change": -1.7999987792968781,
+        "percent": -3.011038501259149,
         "currency": "USD",
-        "timestamp": 1796408952,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418001,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7059,7 +7061,7 @@
       "name": "HD한국조선해양",
       "symbol": "009540.KS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:17+00:00",
+      "fetchedAt": "2026-12-05T01:27:47+00:00",
       "quoteTime": 1796365823,
       "currency": "KRW",
       "quote": {
@@ -7082,16 +7084,16 @@
       "name": "AMD",
       "symbol": "AMD",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:18+00:00",
-      "quoteTime": 1796408956,
+      "fetchedAt": "2026-12-05T01:27:47+00:00",
+      "quoteTime": 1796418000,
       "currency": "USD",
       "quote": {
-        "price": 450.63,
-        "change": -39.799992675781255,
-        "percent": -8.115325993549636,
+        "price": 451.14,
+        "change": -39.289992675781264,
+        "percent": -8.011335616203946,
         "currency": "USD",
-        "timestamp": 1796408956,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418000,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7105,16 +7107,16 @@
       "name": "코스트코",
       "symbol": "COST",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:18+00:00",
-      "quoteTime": 1796408940,
+      "fetchedAt": "2026-12-05T01:27:48+00:00",
+      "quoteTime": 1796418001,
       "currency": "USD",
       "quote": {
-        "price": 1105.71,
-        "change": 10.449990234375036,
-        "percent": 0.954110452422273,
+        "price": 1105.04,
+        "change": 9.779990234374964,
+        "percent": 0.8929377633780116,
         "currency": "USD",
-        "timestamp": 1796408940,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418001,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7128,16 +7130,16 @@
       "name": "팔란티어",
       "symbol": "PLTR",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:19+00:00",
-      "quoteTime": 1796408954,
+      "fetchedAt": "2026-12-05T01:27:49+00:00",
+      "quoteTime": 1796418000,
       "currency": "USD",
       "quote": {
-        "price": 179.225,
-        "change": -2.545004272460943,
-        "percent": -1.4001233496403258,
+        "price": 177.92,
+        "change": -3.85000427246095,
+        "percent": -2.118063586932668,
         "currency": "USD",
-        "timestamp": 1796408954,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418000,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7151,16 +7153,16 @@
       "name": "코카콜라",
       "symbol": "KO",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:20+00:00",
-      "quoteTime": 1796408957,
+      "fetchedAt": "2026-12-05T01:27:49+00:00",
+      "quoteTime": 1796418002,
       "currency": "USD",
       "quote": {
-        "price": 95.165,
-        "change": 0.3150015258789125,
-        "percent": 0.3321049351043033,
+        "price": 95.72,
+        "change": 0.8700015258789051,
+        "percent": 0.9172393672903185,
         "currency": "USD",
-        "timestamp": 1796408957,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418002,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7174,16 +7176,16 @@
       "name": "인베스코 QQQ ETF",
       "symbol": "QQQ",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:20+00:00",
-      "quoteTime": 1796408958,
+      "fetchedAt": "2026-12-05T01:27:50+00:00",
+      "quoteTime": 1796418000,
       "currency": "USD",
       "quote": {
-        "price": 656.07,
-        "change": -16.0899731445312,
-        "percent": -2.3937713918397,
+        "price": 654.41,
+        "change": -17.749973144531282,
+        "percent": -2.640736410038298,
         "currency": "USD",
-        "timestamp": 1796408958,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418000,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7197,16 +7199,16 @@
       "name": "SPDR S&P 500 ETF",
       "symbol": "SPY",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:21+00:00",
-      "quoteTime": 1796408959,
+      "fetchedAt": "2026-12-05T01:27:51+00:00",
+      "quoteTime": 1796418000,
       "currency": "USD",
       "quote": {
-        "price": 728.9,
-        "change": -10.279992675781273,
-        "percent": -1.3907292915989784,
+        "price": 728.08,
+        "change": -11.099992675781209,
+        "percent": -1.5016630300828342,
         "currency": "USD",
-        "timestamp": 1796408959,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418000,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7220,16 +7222,16 @@
       "name": "오라클",
       "symbol": "ORCL",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:21+00:00",
-      "quoteTime": 1796408960,
+      "fetchedAt": "2026-12-05T01:27:51+00:00",
+      "quoteTime": 1796418194,
       "currency": "USD",
       "quote": {
-        "price": 97.37,
-        "change": -10.320002441406245,
-        "percent": -9.583064544010316,
+        "price": 97.52,
+        "change": -10.170002441406254,
+        "percent": -9.443775848124544,
         "currency": "USD",
-        "timestamp": 1796408960,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418194,
+        "date": "2026-12-04 21:03 UTC",
         "open": null
       }
     },
@@ -7243,16 +7245,16 @@
       "name": "세일즈포스",
       "symbol": "CRM",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:22+00:00",
-      "quoteTime": 1796408960,
+      "fetchedAt": "2026-12-05T01:27:52+00:00",
+      "quoteTime": 1796418002,
       "currency": "USD",
       "quote": {
-        "price": 182.477,
-        "change": -0.40300488281249613,
-        "percent": -0.22036574368572293,
+        "price": 180.23,
+        "change": -2.6500048828125102,
+        "percent": -1.449040251563097,
         "currency": "USD",
-        "timestamp": 1796408960,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418002,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7266,16 +7268,16 @@
       "name": "IBM",
       "symbol": "IBM",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:23+00:00",
-      "quoteTime": 1796408950,
+      "fetchedAt": "2026-12-05T01:27:53+00:00",
+      "quoteTime": 1796418003,
       "currency": "USD",
       "quote": {
-        "price": 273.61,
-        "change": -1.0600134277343614,
-        "percent": -0.3859225164428991,
+        "price": 270.61,
+        "change": -4.060013427734361,
+        "percent": -1.4781422176624133,
         "currency": "USD",
-        "timestamp": 1796408950,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418003,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7289,16 +7291,16 @@
       "name": "GE 에어로스페이스",
       "symbol": "GE",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:23+00:00",
-      "quoteTime": 1796408961,
+      "fetchedAt": "2026-12-05T01:27:53+00:00",
+      "quoteTime": 1796418003,
       "currency": "USD",
       "quote": {
-        "price": 336.725,
-        "change": -2.8150085449218523,
-        "percent": -0.8290653454906245,
+        "price": 336.82,
+        "change": -2.720008544921882,
+        "percent": -0.8010863157417925,
         "currency": "USD",
-        "timestamp": 1796408961,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418003,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7312,16 +7314,16 @@
       "name": "캐터필러",
       "symbol": "CAT",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:24+00:00",
-      "quoteTime": 1796408952,
+      "fetchedAt": "2026-12-05T01:27:54+00:00",
+      "quoteTime": 1796418002,
       "currency": "USD",
       "quote": {
-        "price": 591.32,
-        "change": -4.78998535156245,
-        "percent": -0.8035405326648744,
+        "price": 586.44,
+        "change": -9.669985351562445,
+        "percent": -1.6221814076574248,
         "currency": "USD",
-        "timestamp": 1796408952,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418002,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7335,16 +7337,16 @@
       "name": "유나이티드헬스",
       "symbol": "UNH",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:25+00:00",
-      "quoteTime": 1796408964,
+      "fetchedAt": "2026-12-05T01:27:55+00:00",
+      "quoteTime": 1796418002,
       "currency": "USD",
       "quote": {
-        "price": 365.93,
-        "change": 2.959998779296882,
-        "percent": 0.8154940544238147,
+        "price": 362.16,
+        "change": -0.8100012207031,
+        "percent": -0.22315927431440277,
         "currency": "USD",
-        "timestamp": 1796408964,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418002,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7358,16 +7360,16 @@
       "name": "존슨앤드존슨",
       "symbol": "JNJ",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:25+00:00",
-      "quoteTime": 1796408952,
+      "fetchedAt": "2026-12-05T01:27:55+00:00",
+      "quoteTime": 1796418002,
       "currency": "USD",
       "quote": {
-        "price": 267.105,
-        "change": 2.724995117187518,
-        "percent": 1.0307115011951766,
+        "price": 268.29,
+        "change": 3.9099951171875205,
+        "percent": 1.4789299663265538,
         "currency": "USD",
-        "timestamp": 1796408952,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418002,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7381,16 +7383,16 @@
       "name": "P&G",
       "symbol": "PG",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:26+00:00",
-      "quoteTime": 1796408949,
+      "fetchedAt": "2026-12-05T01:27:56+00:00",
+      "quoteTime": 1796418120,
       "currency": "USD",
       "quote": {
-        "price": 175.93,
-        "change": 0.7800061035156318,
-        "percent": 0.4453360723361625,
+        "price": 175.88,
+        "change": 0.7300061035156205,
+        "percent": 0.416789111592583,
         "currency": "USD",
-        "timestamp": 1796408949,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418120,
+        "date": "2026-12-04 21:02 UTC",
         "open": null
       }
     },
@@ -7404,16 +7406,16 @@
       "name": "디즈니",
       "symbol": "DIS",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:27+00:00",
-      "quoteTime": 1796408966,
+      "fetchedAt": "2026-12-05T01:27:57+00:00",
+      "quoteTime": 1796418151,
       "currency": "USD",
       "quote": {
-        "price": 130.015,
-        "change": 0.06500305175779886,
-        "percent": 0.05002158775247138,
+        "price": 130.03,
+        "change": 0.08000305175781364,
+        "percent": 0.0615644891393711,
         "currency": "USD",
-        "timestamp": 1796408966,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418151,
+        "date": "2026-12-04 21:02 UTC",
         "open": null
       }
     },
@@ -7427,16 +7429,16 @@
       "name": "보잉",
       "symbol": "BA",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:27+00:00",
-      "quoteTime": 1796408963,
+      "fetchedAt": "2026-12-05T01:27:57+00:00",
+      "quoteTime": 1796418002,
       "currency": "USD",
       "quote": {
-        "price": 171.08,
-        "change": -2.4900073242187375,
-        "percent": -1.4345838676883544,
+        "price": 169.49,
+        "change": -4.080007324218741,
+        "percent": -2.3506407513122487,
         "currency": "USD",
-        "timestamp": 1796408963,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418002,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     },
@@ -7450,16 +7452,16 @@
       "name": "셰브론",
       "symbol": "CVX",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:28+00:00",
-      "quoteTime": 1796408960,
+      "fetchedAt": "2026-12-05T01:27:58+00:00",
+      "quoteTime": 1796418096,
       "currency": "USD",
       "quote": {
-        "price": 212.11,
-        "change": -0.22000183105467386,
-        "percent": -0.10361316307514726,
+        "price": 212.31,
+        "change": -0.020001831054685226,
+        "percent": -0.00942016242744638,
         "currency": "USD",
-        "timestamp": 1796408960,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418096,
+        "date": "2026-12-04 21:01 UTC",
         "open": null
       }
     },
@@ -7473,19 +7475,19 @@
       "name": "뱅크오브아메리카",
       "symbol": "BAC",
       "status": "ok",
-      "fetchedAt": "2026-12-04T18:29:28+00:00",
-      "quoteTime": 1796408966,
+      "fetchedAt": "2026-12-05T01:27:59+00:00",
+      "quoteTime": 1796418002,
       "currency": "USD",
       "quote": {
-        "price": 46.535,
-        "change": -0.9550016784668003,
-        "percent": -2.010953136899599,
+        "price": 46.8,
+        "change": -0.6900016784667997,
+        "percent": -1.4529409435242544,
         "currency": "USD",
-        "timestamp": 1796408966,
-        "date": "2026-12-04 18:29 UTC",
+        "timestamp": 1796418002,
+        "date": "2026-12-04 21:00 UTC",
         "open": null
       }
     }
   },
-  "successful": 319
+  "successful": 318
 }
